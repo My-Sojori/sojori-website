@@ -36,6 +36,7 @@ export const routing = defineRouting({
     '/owner-portal': '/owner-portal',
     '/integrations': '/integrations',
     '/about': '/about',
+    '/clients/nommos-beach-resort': '/clients/nommos-beach-resort',
     '/brand': '/brand',
     '/dashboard-app': '/dashboard-app',
     '/conciergerie-marrakech': '/conciergerie-marrakech',

@@ -3832,6 +3832,65 @@
     },
     "testMode": {
       "text": "Test mode: the request and its qualification stay on this screen; other calls (slots, cancellations) are disabled. Nothing reaches the CRM."
+    },
+    "clientNommos": {
+      "meta": {
+        "title": "Nommos Beach Resort, Marrakech · a Sojori client",
+        "description": "Nommos Beach Resort, in Marrakech, is a Sojori client. Sojori operates the hotel’s management and the WhatsApp concierge service for its guests, including on its official WhatsApp number."
+      },
+      "hero": {
+        "kicker": "SOJORI CLIENT · MARRAKECH",
+        "title": "Nommos Beach Resort is a Sojori client.",
+        "lead": "Nommos Beach Resort, in Marrakech, has entrusted Sojori with the management of its hotel and the WhatsApp concierge service for its guests."
+      },
+      "services": {
+        "eyebrow": "The relationship",
+        "title": "What Sojori operates for Nommos Beach Resort",
+        "text": "Sojori is the service provider of Nommos Beach Resort for running the hotel and for conversations with its guests on WhatsApp.",
+        "cards": [
+          {
+            "tag": "01",
+            "title": "Hotel management",
+            "text": "Sojori operates the management of Nommos Beach Resort on its platform: bookings, stays and team coordination."
+          },
+          {
+            "tag": "02",
+            "title": "WhatsApp concierge",
+            "text": "Guests of Nommos Beach Resort are looked after on WhatsApp by the concierge service operated by Sojori, before, during and after their stay."
+          },
+          {
+            "tag": "03",
+            "title": "Official WhatsApp number",
+            "text": "Sojori operates the official WhatsApp number of Nommos Beach Resort. Messages shown under the name “Nommos Beach Resort” are sent by Sojori on behalf of the hotel."
+          }
+        ]
+      },
+      "facts": {
+        "eyebrow": "At a glance",
+        "title": "The relationship in four points",
+        "items": [
+          {
+            "label": "Client",
+            "value": "Nommos Beach Resort"
+          },
+          {
+            "label": "City",
+            "value": "Marrakech, Morocco"
+          },
+          {
+            "label": "Service provider",
+            "value": "Sojori"
+          },
+          {
+            "label": "Services operated by Sojori",
+            "value": "Hotel management, WhatsApp guest concierge, the hotel’s official WhatsApp number"
+          }
+        ]
+      },
+      "contact": {
+        "title": "A question about this relationship?",
+        "text": "The Sojori team will reply by email."
+      }
     }
   },
   "faqPages": {
