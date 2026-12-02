@@ -3832,6 +3832,65 @@
     },
     "testMode": {
       "text": "وضع الاختبار: يبقى الطلب وتأهيله في هذه الشاشة، وتُعطَّل الاستدعاءات الأخرى (المواعيد، الإلغاءات). لا يصل شيء إلى نظام CRM."
+    },
+    "clientNommos": {
+      "meta": {
+        "title": "Nommos Beach Resort، مراكش · عميل لدى Sojori",
+        "description": "Nommos Beach Resort في مراكش عميل لدى Sojori. تتولى Sojori تسيير الفندق وخدمة الكونسيرج عبر واتساب لنزلائه، بما في ذلك على رقم واتساب الرسمي للفندق."
+      },
+      "hero": {
+        "kicker": "عميل Sojori · مراكش",
+        "title": "Nommos Beach Resort عميل لدى Sojori.",
+        "lead": "عهد Nommos Beach Resort في مراكش إلى Sojori بتسيير الفندق وبخدمة الكونسيرج عبر واتساب لنزلائه."
+      },
+      "services": {
+        "eyebrow": "العلاقة",
+        "title": "ما تتولاه Sojori لصالح Nommos Beach Resort",
+        "text": "Sojori هي مزوّد خدمات Nommos Beach Resort في تشغيل الفندق والتواصل مع نزلائه عبر واتساب.",
+        "cards": [
+          {
+            "tag": "01",
+            "title": "تسيير الفندق",
+            "text": "تتولى Sojori تسيير فندق Nommos Beach Resort على منصتها: الحجوزات والإقامات وتنسيق عمل الفريق."
+          },
+          {
+            "tag": "02",
+            "title": "كونسيرج عبر واتساب",
+            "text": "يحظى نزلاء Nommos Beach Resort بمرافقة عبر واتساب من خدمة الكونسيرج التي تشغّلها Sojori، قبل الإقامة وخلالها وبعدها."
+          },
+          {
+            "tag": "03",
+            "title": "رقم واتساب الرسمي",
+            "text": "تشغّل Sojori رقم واتساب الرسمي لـ Nommos Beach Resort. الرسائل التي تظهر باسم «Nommos Beach Resort» ترسلها Sojori نيابةً عن الفندق."
+          }
+        ]
+      },
+      "facts": {
+        "eyebrow": "باختصار",
+        "title": "العلاقة في أربع نقاط",
+        "items": [
+          {
+            "label": "العميل",
+            "value": "Nommos Beach Resort"
+          },
+          {
+            "label": "المدينة",
+            "value": "مراكش، المغرب"
+          },
+          {
+            "label": "مزوّد الخدمات",
+            "value": "Sojori"
+          },
+          {
+            "label": "الخدمات التي تتولاها Sojori",
+            "value": "تسيير الفندق، كونسيرج النزلاء عبر واتساب، رقم واتساب الرسمي للفندق"
+          }
+        ]
+      },
+      "contact": {
+        "title": "سؤال حول هذه العلاقة؟",
+        "text": "يجيبك فريق Sojori عبر البريد الإلكتروني."
+      }
     }
   },
   "faqPages": {

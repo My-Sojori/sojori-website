@@ -3832,6 +3832,65 @@
     },
     "testMode": {
       "text": "Modo de teste: o pedido e a sua qualificação ficam neste ecrã; as outras chamadas (horários, cancelamentos) estão desativadas. Nada chega ao CRM."
+    },
+    "clientNommos": {
+      "meta": {
+        "title": "Nommos Beach Resort, Marraquexe · cliente da Sojori",
+        "description": "Nommos Beach Resort, em Marraquexe, é cliente da Sojori. A Sojori opera a gestão do hotel e a concierge por WhatsApp dos seus hóspedes, incluindo no seu número oficial de WhatsApp."
+      },
+      "hero": {
+        "kicker": "CLIENTE SOJORI · MARRAQUEXE",
+        "title": "Nommos Beach Resort é cliente da Sojori.",
+        "lead": "Nommos Beach Resort, em Marraquexe, confiou à Sojori a gestão do seu hotel e a concierge por WhatsApp dos seus hóspedes."
+      },
+      "services": {
+        "eyebrow": "A relação",
+        "title": "O que a Sojori opera para Nommos Beach Resort",
+        "text": "A Sojori é o prestador de serviços de Nommos Beach Resort para a exploração do hotel e a conversa com os seus hóspedes no WhatsApp.",
+        "cards": [
+          {
+            "tag": "01",
+            "title": "Gestão do hotel",
+            "text": "A Sojori opera a gestão do hotel Nommos Beach Resort na sua plataforma: reservas, estadias e coordenação da equipa."
+          },
+          {
+            "tag": "02",
+            "title": "Concierge por WhatsApp",
+            "text": "Os hóspedes de Nommos Beach Resort são acompanhados no WhatsApp pela concierge operada pela Sojori, antes, durante e depois da estadia."
+          },
+          {
+            "tag": "03",
+            "title": "Número oficial de WhatsApp",
+            "text": "A Sojori opera o número oficial de WhatsApp de Nommos Beach Resort. As mensagens apresentadas com o nome «Nommos Beach Resort» são enviadas pela Sojori em nome do hotel."
+          }
+        ]
+      },
+      "facts": {
+        "eyebrow": "Em resumo",
+        "title": "A relação em quatro pontos",
+        "items": [
+          {
+            "label": "Cliente",
+            "value": "Nommos Beach Resort"
+          },
+          {
+            "label": "Cidade",
+            "value": "Marraquexe, Marrocos"
+          },
+          {
+            "label": "Prestador de serviços",
+            "value": "Sojori"
+          },
+          {
+            "label": "Serviços operados pela Sojori",
+            "value": "Gestão do hotel, concierge por WhatsApp dos hóspedes, número oficial de WhatsApp do hotel"
+          }
+        ]
+      },
+      "contact": {
+        "title": "Uma pergunta sobre esta relação?",
+        "text": "A equipa Sojori responde por e-mail."
+      }
     }
   },
   "faqPages": {

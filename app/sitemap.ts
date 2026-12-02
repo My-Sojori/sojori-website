@@ -29,6 +29,8 @@ const PATHS = [
   // '/taxe-de-sejour-maroc' : hors sitemap tant que ses champs « à confirmer » sont ouverts.
   '/integrations',
   '/about',
+  // 2026-12-02 : page client — rend évidente, pour Meta, la relation entre Sojori et le nom WhatsApp affiché.
+  '/clients/nommos-beach-resort',
   '/demo',
   '/offre-conciergeries',
   '/gestion-locative-marrakech',
