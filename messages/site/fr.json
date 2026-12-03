@@ -16,7 +16,7 @@
       {
         "id": "resorts",
         "titre": "Resorts",
-        "texte": "Plusieurs lieux, un seul dossier client"
+        "texte": "Plusieurs lieux, un même séjour"
       },
       {
         "id": "riads",
@@ -144,7 +144,7 @@
     "hero": {
       "surtitre": "Logiciel hôtelier · Palaces, resorts et riads",
       "titre": "Votre art de recevoir, orchestré à chaque instant du séjour.",
-      "texte": "Sojori relie la réservation, l’accueil, les services, le restaurant et la facturation en un seul fil. À chaque étape, une IA prépare et vos équipes décident.",
+      "texte": "Sojori est un logiciel hôtelier : il relie la réservation, l’accueil, les services, le restaurant et la facturation en un seul fil. À chaque étape, une IA prépare et vos équipes décident.",
       "legende": [
         {
           "tag": "ia",
@@ -159,7 +159,7 @@
         {
           "tag": "sojori",
           "label": "Sojori relie",
-          "texte": "PMS, messages, restaurant et paiements dans un même dossier"
+          "texte": "PMS, messages, restaurant et paiements reliés au même séjour"
         }
       ],
       "etages": "Ouvrir les étages de l’hôtel",
@@ -273,7 +273,7 @@
     "vues": {
       "surtitre": "L’orchestration de l’expérience client",
       "titre": "Sojori relie chaque moment du parcours client.",
-      "texte": "La salle IA, le calendrier, les messages, la caisse et WhatsApp travaillent comme un seul moteur. Chambres, restaurant, services et équipes partagent le même dossier client, en temps réel.",
+      "texte": "La salle IA, le calendrier, les messages, la caisse et WhatsApp travaillent comme un seul moteur. Chambres, restaurant, services et équipes partagent les informations du séjour, en temps réel.",
       "groupe": "Les vues de Sojori",
       "precedente": "Vue précédente",
       "suivante": "Vue suivante",
@@ -683,8 +683,8 @@
       "titre": "Ce qui change quand tout est relié.",
       "trio": [
         {
-          "titre": "Une seule mémoire du client",
-          "texte": "Le numéro WhatsApp du client devient son identité. Le PMS, la caisse et les messages parlent du même séjour : personne ne redemande ce que l’hôtel sait déjà."
+          "titre": "Le séjour, connu de toute l’équipe",
+          "texte": "Réservation, demandes, restaurant et paiements sont reliés au séjour, quel que soit le canal : personne ne redemande ce que l’hôtel sait déjà."
         },
         {
           "titre": "Une IA dans chaque métier",
@@ -738,7 +738,7 @@
         {
           "id": "resorts",
           "titre": "Resorts",
-          "texte": "Piscine, spa, restaurant, événements : plusieurs lieux, un seul dossier client et des équipes coordonnées."
+          "texte": "Piscine, spa, restaurant, événements : plusieurs lieux, un même séjour suivi et des équipes coordonnées."
         },
         {
           "id": "riads",
@@ -775,7 +775,8 @@
       "lieu": "Nommos Beach Resort, Marrakech",
       "logoAlt": "Logo Nommos Beach Resort & Pool Club Restaurant",
       "nom": "Nommos Beach Resort",
-      "texte": "Resort à Marrakech. Déploiement de Sojori en cours depuis décembre 2026."
+      "texte": "Resort à Marrakech. Déploiement de Sojori en cours depuis décembre 2026.",
+      "lien": "Lire la page client"
     },
     "final": {
       "titre": "Voyez Sojori orchestrer un séjour de votre maison.",
@@ -787,11 +788,11 @@
       "items": [
         {
           "q": "Qu’est-ce que Sojori ?",
-          "a": "Sojori est un logiciel hôtelier qui orchestre l’expérience client sur tout le séjour : PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée et agents IA, sur un même dossier client. À chaque étape, une IA prépare et vos équipes décident."
+          "a": "Sojori est un logiciel hôtelier qui orchestre l’expérience client sur tout le séjour : PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée et agents IA, autour du séjour. À chaque étape, une IA prépare et vos équipes décident."
         },
         {
           "q": "À qui s’adresse Sojori ?",
-          "a": "Aux palaces et hôtels haut de gamme, aux resorts, aux riads premium, ainsi qu’aux hôtels indépendants, maisons d’hôtes et locations premium. Sojori est basé à Marrakech et pensé pour le Maroc d’abord."
+          "a": "Aux palaces et hôtels haut de gamme, aux resorts, aux riads premium, ainsi qu’aux hôtels indépendants, maisons d’hôtes et locations premium."
         },
         {
           "q": "Faut-il remplacer mon PMS ?",
@@ -1074,7 +1075,7 @@
     "socle": {
       "surtitre": "Le socle Sojori comprend",
       "titre": "Tout l’hôtel dans un seul cœur.",
-      "texte": "De la réservation au dernier service, chaque équipe travaille sur le même dossier client.",
+      "texte": "De la réservation au dernier service, chaque équipe travaille sur le même séjour.",
       "items": [
         {
           "titre": "Calendrier unifié",
@@ -1355,7 +1356,7 @@
     "solutions": {
       "surtitre": "Les solutions en détail",
       "titre": "Chaque brique, et ce qu’elle fait pour vous.",
-      "texte": "Le socle Sojori, brique par brique. Chacune fonctionne seule et se relie aux autres sur le même dossier client.",
+      "texte": "Le socle Sojori, brique par brique. Chacune fonctionne seule et se relie aux autres autour du séjour.",
       "enSavoirPlus": "En savoir plus",
       "capReelle": "Capture réelle de la caisse Sojori.",
       "capIllustrative": "Vue illustrative, avec des noms et des données d’exemple.",
@@ -1656,7 +1657,7 @@
         "accroche": "Piscine, spa, restaurant, événements : plusieurs lieux, plusieurs équipes, un seul client.",
         "items": [
           {
-            "titre": "Tous les points de vente sur un seul dossier",
+            "titre": "Tous les points de vente reliés au séjour",
             "texte": "La caisse du restaurant et du bar est reliée au compte du client."
           },
           {
@@ -1720,7 +1721,7 @@
       "title": "Le salon privé Sojori — Demander une démo privée",
       "description": "Cinq réponses pour composer votre invitation : une démo privée de Sojori, en tête-à-tête, avec vos services et vos règles."
     },
-    "surtitre": "Le salon privé Sojori",
+    "surtitre": "Le salon privé · Demande de démo",
     "aide": "Cinq réponses suffisent. Votre invitation se compose à mesure que vous écrivez.",
     "continuer": "Continuer",
     "etapes": [
@@ -1772,7 +1773,7 @@
     "envoyer": "Envoyer ma demande",
     "envoi": "Envoi…",
     "modifier": "Modifier mes réponses",
-    "mention": "Vos coordonnées servent uniquement à organiser votre démo privée.",
+    "mention": "Vos coordonnées servent uniquement à organiser votre démo privée. Après la démo, un conseiller vous adresse une proposition adaptée à votre établissement.",
     "erreur": "L’envoi n’a pas abouti. Réessayez dans un instant, ou écrivez-nous à commercial@sojori.com.",
     "merci": "Merci, {prenom}. Votre demande est envoyée.",
     "suite": "Un conseiller vous écrit très vite pour fixer votre démo privée.",

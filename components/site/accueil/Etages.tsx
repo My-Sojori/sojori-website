@@ -13,7 +13,8 @@ export function Etages({ etages, libelles }: {
   etages: Etage[];
   libelles: { etage: string; ia: string; equipe: string; resultat: string; demander: string };
 }) {
-  const [ouvert, setOuvert] = useState(etages[0]?.n ?? 7);
+  // La réception (étage 4) ouverte d'abord : c'est l'étage que reconnaît tout directeur d'hôtel.
+  const [ouvert, setOuvert] = useState(etages.find((e) => e.n === 4)?.n ?? etages[0]?.n ?? 7);
   const [auto, setAuto] = useState(true);
 
   useEffect(() => {

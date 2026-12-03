@@ -16,7 +16,7 @@
       {
         "id": "resorts",
         "titre": "Resorts",
-        "texte": "Many venues, one guest record"
+        "texte": "Many venues, one stay"
       },
       {
         "id": "riads",
@@ -144,7 +144,7 @@
     "hero": {
       "surtitre": "Hotel software · Palaces, resorts and riads",
       "titre": "Your art of hospitality, orchestrated at every moment of the stay.",
-      "texte": "Sojori connects booking, welcome, services, restaurant and billing in a single thread. At every step, an AI prepares and your teams decide.",
+      "texte": "Sojori is hotel software: it connects booking, welcome, services, restaurant and billing in a single thread. At every step, an AI prepares and your teams decide.",
       "legende": [
         {
           "tag": "ia",
@@ -159,7 +159,7 @@
         {
           "tag": "sojori",
           "label": "Sojori connects",
-          "texte": "PMS, messages, restaurant and payments in one record"
+          "texte": "PMS, messages, restaurant and payments connected to the same stay"
         }
       ],
       "etages": "Open the hotel’s floors",
@@ -273,7 +273,7 @@
     "vues": {
       "surtitre": "Orchestrating the guest experience",
       "titre": "Sojori connects every moment of the guest journey.",
-      "texte": "The AI room, the calendar, messages, the POS and WhatsApp work as a single engine. Rooms, restaurant, services and teams share the same guest record, in real time.",
+      "texte": "The AI room, the calendar, messages, the POS and WhatsApp work as a single engine. Rooms, restaurant, services and teams share the stay’s information, in real time.",
       "groupe": "Sojori’s views",
       "precedente": "Previous view",
       "suivante": "Next view",
@@ -683,8 +683,8 @@
       "titre": "What changes when everything is connected.",
       "trio": [
         {
-          "titre": "One single memory of the guest",
-          "texte": "The guest’s WhatsApp number becomes their identity. The PMS, the POS and messages talk about the same stay: nobody asks again what the hotel already knows."
+          "titre": "The stay, known to the whole team",
+          "texte": "Booking, requests, restaurant and payments are connected to the stay, whatever the channel: nobody asks again what the hotel already knows."
         },
         {
           "titre": "An AI in every role",
@@ -738,7 +738,7 @@
         {
           "id": "resorts",
           "titre": "Resorts",
-          "texte": "Pool, spa, restaurant, events: many venues, one guest record and coordinated teams."
+          "texte": "Pool, spa, restaurant, events: many venues, one stay followed across them and coordinated teams."
         },
         {
           "id": "riads",
@@ -775,7 +775,8 @@
       "lieu": "Nommos Beach Resort, Marrakech",
       "logoAlt": "Nommos Beach Resort & Pool Club Restaurant logo",
       "nom": "Nommos Beach Resort",
-      "texte": "Resort in Marrakech. Sojori roll-out under way since December 2026."
+      "texte": "Resort in Marrakech. Sojori roll-out under way since December 2026.",
+      "lien": "Read the client page"
     },
     "final": {
       "titre": "See Sojori orchestrate a stay in your house.",
@@ -787,11 +788,11 @@
       "items": [
         {
           "q": "What is Sojori?",
-          "a": "Sojori is hotel software that orchestrates the guest experience across the whole stay: PMS, channel manager, restaurant and bar POS, stock, unified inbox and AI agents, on one guest record. At every step, an AI prepares and your teams decide."
+          "a": "Sojori is hotel software that orchestrates the guest experience across the whole stay: PMS, channel manager, restaurant and bar POS, stock, unified inbox and AI agents, around the stay. At every step, an AI prepares and your teams decide."
         },
         {
           "q": "Who is Sojori for?",
-          "a": "Palaces and luxury hotels, resorts, premium riads, as well as independent hotels, guesthouses and premium rentals. Sojori is based in Marrakech and built for Morocco first."
+          "a": "Palaces and luxury hotels, resorts, premium riads, as well as independent hotels, guesthouses and premium rentals."
         },
         {
           "q": "Do I have to replace my PMS?",
@@ -1074,7 +1075,7 @@
     "socle": {
       "surtitre": "The Sojori foundation includes",
       "titre": "The whole hotel in one core.",
-      "texte": "From booking to the last service, every team works on the same guest record.",
+      "texte": "From booking to the last service, every team works on the same stay.",
       "items": [
         {
           "titre": "Unified calendar",
@@ -1355,7 +1356,7 @@
     "solutions": {
       "surtitre": "The solutions in detail",
       "titre": "Every building block, and what it does for you.",
-      "texte": "The Sojori foundation, block by block. Each one works on its own and connects to the others on the same guest record.",
+      "texte": "The Sojori foundation, block by block. Each one works on its own and connects to the others around the stay.",
       "enSavoirPlus": "Learn more",
       "capReelle": "Real screenshot of the Sojori POS.",
       "capIllustrative": "Illustrative view, with sample names and data.",
@@ -1656,7 +1657,7 @@
         "accroche": "Pool, spa, restaurant, events: many venues, many teams, one guest.",
         "items": [
           {
-            "titre": "Every outlet on one record",
+            "titre": "Every outlet connected to the stay",
             "texte": "The restaurant and bar POS is linked to the guest’s account."
           },
           {
@@ -1720,7 +1721,7 @@
       "title": "The Sojori private salon — Request a private demo",
       "description": "Five answers to compose your invitation: a private, one-to-one demo of Sojori, with your services and your rules."
     },
-    "surtitre": "The Sojori private salon",
+    "surtitre": "The private salon · Demo request",
     "aide": "Five answers are enough. Your invitation takes shape as you type.",
     "continuer": "Continue",
     "etapes": [
@@ -1772,7 +1773,7 @@
     "envoyer": "Send my request",
     "envoi": "Sending…",
     "modifier": "Edit my answers",
-    "mention": "Your details are only used to arrange your private demo.",
+    "mention": "Your details are only used to arrange your private demo. After the demo, an advisor sends you a proposal tailored to your property.",
     "erreur": "Sending failed. Please try again in a moment, or write to us at commercial@sojori.com.",
     "merci": "Thank you, {prenom}. Your request has been sent.",
     "suite": "An advisor will write to you very soon to schedule your private demo.",

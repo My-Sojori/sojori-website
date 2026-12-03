@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Link } from '@/i18n/routing';
 import { getTranslations } from 'next-intl/server';
 import { Bouton, Carte, Etiquette, Section, TeteSection } from '../ui';
 import { Faq, type Question } from '../Faq';
@@ -58,22 +59,24 @@ export async function Accueil() {
         <VideoAccueil aria={t('hero.videoAria')} legende={t('hero.videoLegende')} lire={t('hero.lire')} arreter={t('hero.arreter')} />
       </div>
 
-      {/* 2. Les trois générations */}
-      <Section id="generation" trait>
-        <p className="eyebrow">{t('generations.surtitre')}</p>
-        <h2 className="sec-titre">{t('generations.titre')}</h2>
-        <div className="gens">
-          {gens.map((g, k) => (
-            <article key={g.k} className={k === 2 ? 'gen gen--now' : 'gen'}>
-              {k === 2 ? <MarqueEncre /> : null}
-              <span className="big" aria-hidden="true">{k + 1}</span>
-              <p className="k">{g.k}</p>
-              <h3>{g.titre}</h3>
-              <p>{g.texte}</p>
-            </article>
-          ))}
+      {/* Preuve tout de suite après la promesse : témoignage Nommos (seul client cité, avec son accord) */}
+      <Section id="clients">
+        <p className="eyebrow">{t('clients.surtitre')}</p>
+        <h2 className="sec-titre">{t('clients.titre')}</h2>
+        <div className="proofs">
+          <figure className="quote">
+            <blockquote>{t('clients.citation')}</blockquote>
+            <figcaption><b>{t('clients.auteur')}</b> · {t('clients.role')}<br />{t('clients.lieu')}</figcaption>
+          </figure>
+          <div className="ref">
+            <div className="logo-box">
+              <Image src="/site/nommos-logo.png" alt={t('clients.logoAlt')} width={472} height={82} sizes="320px" />
+            </div>
+            <p className="big">{t('clients.nom')}</p>
+            <p>{t('clients.texte')}</p>
+            <Link className="go" href="/clients/nommos-beach-resort" prefetch={false}>{t('clients.lien')} →</Link>
+          </div>
         </div>
-        <p className="climb"><span>{t('generations.avant')}</span><i aria-hidden="true" /><span>{t('generations.apres')}</span></p>
       </Section>
 
       {/* Ce que Sojori change pour votre maison : quatre onglets (revenus, équipes, clients, réservations directes) */}
@@ -99,6 +102,24 @@ export async function Accueil() {
           ecrans={[<EcranSalle key="s" />, <EcranCalendrier key="c" />, <EcranMessages key="m" />, <EcranCaisse key="k" />, <EcranWhatsapp key="w" />, <EcranEquipes key="e" />]}
           libelles={{ groupe: t('vues.groupe'), precedente: t('vues.precedente'), suivante: t('vues.suivante'), dansLeParcours: t('vues.dansLeParcours'), illustrative: t('vues.illustrative') }}
         />
+      </Section>
+
+      {/* 2. Les trois générations */}
+      <Section id="generation" trait>
+        <p className="eyebrow">{t('generations.surtitre')}</p>
+        <h2 className="sec-titre">{t('generations.titre')}</h2>
+        <div className="gens">
+          {gens.map((g, k) => (
+            <article key={g.k} className={k === 2 ? 'gen gen--now' : 'gen'}>
+              {k === 2 ? <MarqueEncre /> : null}
+              <span className="big" aria-hidden="true">{k + 1}</span>
+              <p className="k">{g.k}</p>
+              <h3>{g.titre}</h3>
+              <p>{g.texte}</p>
+            </article>
+          ))}
+        </div>
+        <p className="climb"><span>{t('generations.avant')}</span><i aria-hidden="true" /><span>{t('generations.apres')}</span></p>
       </Section>
 
       {/* 5. Ce qui change quand tout est relié, les agents, les deux modes */}
@@ -143,25 +164,6 @@ export async function Accueil() {
         <h2 className="sec-titre">{t('commencer.titre')}</h2>
         <div className="grille grille--2">
           {commencer.map((b) => <Carte key={b.titre}><h3>{b.titre}</h3><p>{b.texte}</p></Carte>)}
-        </div>
-      </Section>
-
-      {/* 8. Témoignage Nommos (seul client cité, avec son accord) */}
-      <Section id="clients">
-        <p className="eyebrow">{t('clients.surtitre')}</p>
-        <h2 className="sec-titre">{t('clients.titre')}</h2>
-        <div className="proofs">
-          <figure className="quote">
-            <blockquote>{t('clients.citation')}</blockquote>
-            <figcaption><b>{t('clients.auteur')}</b> · {t('clients.role')}<br />{t('clients.lieu')}</figcaption>
-          </figure>
-          <div className="ref">
-            <div className="logo-box">
-              <Image src="/site/nommos-logo.png" alt={t('clients.logoAlt')} width={472} height={82} sizes="320px" />
-            </div>
-            <p className="big">{t('clients.nom')}</p>
-            <p>{t('clients.texte')}</p>
-          </div>
         </div>
       </Section>
 

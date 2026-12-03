@@ -1,13 +1,13 @@
 # Sojori
 
-> Sojori est un logiciel hôtelier qui orchestre l'expérience client sur tout le séjour : réservation, accueil, services, restaurant et facturation reliés sur un même dossier client. PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée, et un agent IA par métier (réception, réservations, coordination du séjour, étages, restaurant, tarification, marketing, commercial, comptabilité, reporting, courrier, configuration). Le PMS Sojori, ou le vôtre. Pour les palaces, resorts, riads premium, hôtels indépendants et locations premium, au Maroc d'abord. À chaque étape, une IA prépare et les équipes décident : chaque agent agit seul dans des limites fixées, ou prépare une action que l'équipe valide.
-> Sojori is hotel software that orchestrates the guest experience across the whole stay: booking, welcome, services, restaurant and billing connected on one guest record. PMS, channel manager, restaurant and bar POS, stock, unified inbox, and one AI agent per role (front desk, reservations, stay coordination, housekeeping, restaurant, pricing, marketing, sales, accounting, reporting, mail, configuration). The Sojori PMS, or yours. For palaces, resorts, premium riads, independent hotels and premium rentals, Morocco first. At every step, an AI prepares and teams decide: each agent acts alone within set limits, or prepares an action the team approves.
+> Sojori est un logiciel hôtelier qui orchestre l'expérience client sur tout le séjour : réservation, accueil, services, restaurant et facturation reliés autour du séjour. PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée, et un agent IA par métier (réception, réservations, coordination du séjour, étages, restaurant, tarification, marketing, commercial, comptabilité, reporting, courrier, configuration). Le PMS Sojori, ou le vôtre. Pour les palaces, resorts, riads premium, hôtels indépendants et locations premium. À chaque étape, une IA prépare et les équipes décident : chaque agent agit seul dans des limites fixées, ou prépare une action que l'équipe valide.
+> Sojori is hotel software that orchestrates the guest experience across the whole stay: booking, welcome, services, restaurant and billing connected around the stay. PMS, channel manager, restaurant and bar POS, stock, unified inbox, and one AI agent per role (front desk, reservations, stay coordination, housekeeping, restaurant, pricing, marketing, sales, accounting, reporting, mail, configuration). The Sojori PMS, or yours. For palaces, resorts, premium riads, independent hotels and premium rentals. At every step, an AI prepares and teams decide: each agent acts alone within set limits, or prepares an action the team approves.
 
 Sojori ne publie aucun prix : un conseiller envoie une proposition chiffrée, adaptée au parc et aux agents choisis.
 Sojori publishes no prices: an advisor sends a quote tailored to the portfolio and the agents chosen.
 
-Sojori s'adresse aux hôtels, riads, maisons d'hôtes et résidences — au Maroc d'abord
-(Marrakech, Casablanca, Rabat, Tanger, Agadir) et en France.
+Sojori s'adresse aux hôtels, riads, maisons d'hôtes et résidences, au Maroc
+(Marrakech, Casablanca, Rabat, Tanger, Agadir) comme en Europe.
 
 La distinction qui définit le produit : un PMS enregistre l'état d'un séjour
 (réservations, chambres, factures, canaux) ; un moteur d'orchestration déclenche ce

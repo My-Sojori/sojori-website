@@ -606,3 +606,4 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
   .sj3 .benef__items p { margin-inline-start: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .sj3 .benef__carte { animation: none; } }
+.sj3 .ref .go { font-weight: 700; color: var(--amber-deep); text-decoration: none; margin-top: auto; }
