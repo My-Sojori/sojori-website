@@ -23,7 +23,7 @@ function PriceCalendar() {
         <div style={{ fontSize: 16, fontWeight: 600 }}>{t('title')}</div>
         <div style={{ display: 'flex', gap: 6, fontSize: 11 }}>
           <span style={{ padding: '4px 8px', borderRadius: 5, background: 'rgba(239,68,68,0.15)', color: '#fca5a5' }}>● {t('labels.event')}</span>
-          <span style={{ padding: '4px 8px', borderRadius: 5, background: 'rgba(230,176,34,0.15)', color: '#f4cf5e' }}>● {t('labels.highDemand')}</span>
+          <span style={{ padding: '4px 8px', borderRadius: 5, background: 'rgba(230,176,34,0.15)', color: '#876119' }}>● {t('labels.highDemand')}</span>
           <span style={{ padding: '4px 8px', borderRadius: 5, background: 'rgba(59,130,246,0.15)', color: '#93c5fd' }}>● {t('labels.lowDemand')}</span>
         </div>
       </div>
@@ -71,7 +71,7 @@ function PriceFactors() {
               <div style={{ flex: 1, minWidth: 0 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
                   <div style={{ fontSize: 15, fontWeight: 600 }}>{f.label}</div>
-                  <div style={{ fontSize: 11, color: '#f4cf5e', fontFamily: 'var(--font-mono)', fontWeight: 600 }}>{f.impact}</div>
+                  <div style={{ fontSize: 11, color: '#876119', fontFamily: 'var(--font-mono)', fontWeight: 600 }}>{f.impact}</div>
                 </div>
                 <div style={{ fontSize: 12, color: 'var(--text-3)', lineHeight: 1.5 }}>{f.description}</div>
               </div>
@@ -108,7 +108,7 @@ function RevenueChart() {
         </div>
         <div style={{ display: 'flex', gap: 16, fontSize: 12, alignItems: 'flex-start' }}>
           <span style={{ color: 'var(--text-3)' }}>● {t('withoutSojori')}</span>
-          <span style={{ color: '#f4cf5e' }}>● {t('withSojori')}</span>
+          <span style={{ color: '#876119' }}>● {t('withSojori')}</span>
         </div>
       </div>
       <svg width="100%" viewBox={`0 0 ${w} ${h}`} style={{ overflow: 'visible' }}>
@@ -246,7 +246,7 @@ export default function DynamicPricingPage() {
             <div className="uppercase-sm" style={{ color: 'var(--text-3)', marginBottom: 12, textAlign: 'center' }}>{tCalSection('badge')}</div>
             <div style={{ fontSize: 32, fontWeight: 700, letterSpacing: '-0.02em', textAlign: 'center', maxWidth: 720, margin: '0 auto 12px' }}>
               {tCalSection('title').split(tCalSection('titleHighlight'))[0]}
-              <span style={{ color: '#f4cf5e' }}>{tCalSection('titleHighlight')}</span>
+              <span style={{ color: '#876119' }}>{tCalSection('titleHighlight')}</span>
               {tCalSection('title').split(tCalSection('titleHighlight'))[1]}.
             </div>
             <p style={{ textAlign: 'center', fontSize: 13, color: 'var(--text-3)', maxWidth: 560, margin: '0 auto 32px' }}>{tCalSection('subtitle')}</p>
@@ -296,7 +296,7 @@ export default function DynamicPricingPage() {
 
         <InFlow
           domain={tb('k001')}
-          domainColor="#10b981"
+          domainColor="#E6B022"
           self={tb('k002')}
           upstream={[{ label: tb('k003'), href: '/pms' }, { label: tb('k004'), href: '/analytics' }, { label: tb('k005') }]}
           downstream={[{ label: tb('k006'), href: '/channel-manager' }, { label: tb('k007'), href: '/analytics' }]}

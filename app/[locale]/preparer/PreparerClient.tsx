@@ -126,7 +126,7 @@ export function PreparerClient() {
                 <div style={{ marginBottom: 28 }}>
                   <div
                     className="uppercase-sm"
-                    style={{ color: '#e6b022', marginBottom: 12, fontSize: 11, letterSpacing: '0.16em' }}
+                    style={{ color: '#876119', marginBottom: 12, fontSize: 11, letterSpacing: '0.16em' }}
                   >
                     ● Votre créneau est réservé
                   </div>

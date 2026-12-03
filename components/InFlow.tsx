@@ -104,7 +104,7 @@ export function InFlow({
 
         <p style={{ fontSize: 13.5, color: 'var(--text-3)', marginTop: 18, lineHeight: 1.65 }}>
           {tf('note')}{' '}
-          <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>
+          <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>
             {tf('learn')}
           </Link>
         </p>

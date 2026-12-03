@@ -87,7 +87,7 @@ const titreCarte: React.CSSProperties = {
   fontWeight: 700,
   letterSpacing: '0.08em',
   textTransform: 'uppercase',
-  color: '#a8a29e',
+  color: '#6E695F',
   margin: '0 0 16px',
 };
 const champ: React.CSSProperties = {
@@ -265,8 +265,8 @@ export function ContratAbonnement({
       )}
 
       {signe ? (
-        <div style={{ ...carte, background: '#f0f9f7', borderColor: '#1e5b57' }}>
-          <p style={{ fontSize: 16, fontWeight: 700, color: '#1e5b57', margin: '0 0 8px' }}>
+        <div style={{ ...carte, background: '#f0f9f7', borderColor: '#876119' }}>
+          <p style={{ fontSize: 16, fontWeight: 700, color: '#876119', margin: '0 0 8px' }}>
             {tx.signeParLabel(signePar)}
           </p>
           <p style={{ fontSize: 14, color: '#44403c', lineHeight: 1.6, margin: '0 0 14px' }}>
@@ -333,7 +333,7 @@ export function ContratAbonnement({
           >
             {enCours ? tx.signatureEnCours : tx.signer}
           </button>
-          <p style={{ fontSize: 12, color: '#a8a29e', textAlign: 'center', margin: '12px 0 0' }}>
+          <p style={{ fontSize: 12, color: '#6E695F', textAlign: 'center', margin: '12px 0 0' }}>
             {tx.lienPersonnel}
           </p>
         </div>

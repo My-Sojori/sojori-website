@@ -814,6 +814,234 @@
           "a": "Dans le salon privé, vous indiquez votre nom, votre établissement et vos coordonnées. Un conseiller vous recontacte pour une démo en tête-à-tête, sur un séjour type de votre établissement."
         }
       ]
+    },
+    "benefices": {
+      "surtitre": "Ce que Sojori change pour votre maison",
+      "titre": "Moins de tâches, plus d’accueil.",
+      "exemple": "Exemple",
+      "legende": "Vues illustratives, avec des données d’exemple.",
+      "liste": [
+        {
+          "id": "revenus",
+          "tab": "Faire progresser les revenus",
+          "icone": "revenus",
+          "titre": "Faire progresser les revenus",
+          "items": [
+            {
+              "t": "Tarification dynamique",
+              "d": "Chaque jour, des prix proposés selon la demande, les événements et l’occupation. Vous validez, ou l’agent agit dans vos limites."
+            },
+            {
+              "t": "Ventes additionnelles",
+              "d": "Transfert, dîner, spa : le bon service est proposé au bon moment de la conversation, et se paie sans la quitter."
+            },
+            {
+              "t": "Groupes et séminaires",
+              "d": "Chaque demande reçoit un devis et une prochaine étape, jusqu’au contrat."
+            }
+          ],
+          "agent": "Sojori · Agent Tarification",
+          "message": "Événement en ville samedi et forte demande. J’ai préparé une hausse des tarifs des suites, prête à partir vers les plateformes. À valider ?",
+          "dash": {
+            "a": {
+              "titre": "Prix conseillés · semaine",
+              "jours": [
+                "L",
+                "M",
+                "M",
+                "J",
+                "V",
+                "S",
+                "D"
+              ],
+              "barres": [
+                38,
+                40,
+                52,
+                58,
+                80,
+                100,
+                66
+              ]
+            },
+            "b": {
+              "titre": "Services proposés aujourd’hui",
+              "lignes": [
+                "Transfert aéroport",
+                "Dîner en terrasse",
+                "Massage au spa",
+                "Départ tardif"
+              ],
+              "etat": "Proposé"
+            }
+          }
+        },
+        {
+          "id": "equipes",
+          "tab": "Libérer vos équipes",
+          "icone": "equipes",
+          "titre": "Libérer du temps à vos équipes",
+          "items": [
+            {
+              "t": "Les tâches se créent seules",
+              "d": "Une demande client devient une tâche pour le bon service, avec la chambre déjà identifiée."
+            },
+            {
+              "t": "Une journée replanifiée",
+              "d": "Un départ avancé, une absence : l’agent réorganise la journée et prévient les équipes."
+            },
+            {
+              "t": "Des messages déjà prêts",
+              "d": "Les réponses arrivent préparées ; votre équipe relit, ajuste et valide d’un geste."
+            }
+          ],
+          "agent": "Sojori · Agent Gouvernante",
+          "message": "La chambre 14 libère à 11 h et l’arrivée est prévue à 14 h. J’ai avancé le ménage et prévenu l’équipe des étages.",
+          "dash": {
+            "a": {
+              "titre": "Tâches par heure · aujourd’hui",
+              "jours": [
+                "8h",
+                "10h",
+                "12h",
+                "14h",
+                "16h",
+                "18h",
+                "20h"
+              ],
+              "barres": [
+                30,
+                64,
+                48,
+                82,
+                56,
+                40,
+                22
+              ]
+            },
+            "b": {
+              "titre": "Tâches du jour",
+              "lignes": [
+                "Ménage chambre 14",
+                "Lit bébé suite 02",
+                "Climatisation villa",
+                "Table terrasse 22 h"
+              ],
+              "etat": "Assignée"
+            }
+          }
+        },
+        {
+          "id": "clients",
+          "tab": "Enchanter vos clients",
+          "icone": "clients",
+          "titre": "Enchanter vos clients",
+          "items": [
+            {
+              "t": "Une réponse dans leur langue",
+              "d": "Jour et nuit, sur WhatsApp, Booking, Expedia et par e-mail, dans la langue du client."
+            },
+            {
+              "t": "Un séjour qui se souvient",
+              "d": "Préférences, demandes et historique suivent le client d’un service à l’autre."
+            },
+            {
+              "t": "Le bon geste au bon moment",
+              "d": "Une arrivée tardive, un anniversaire : l’équipe est prévenue avant que le client ne demande."
+            }
+          ],
+          "agent": "Sojori · Agent Réceptionniste",
+          "message": "M. et Mme Berrada arrivent vers 22 h. Le restaurant garde une table en terrasse : je leur ai confirmé sur WhatsApp.",
+          "dash": {
+            "a": {
+              "titre": "Conversations par langue",
+              "jours": [
+                "FR",
+                "EN",
+                "AR",
+                "ES",
+                "DE",
+                "IT",
+                "PT"
+              ],
+              "barres": [
+                90,
+                72,
+                44,
+                30,
+                18,
+                14,
+                10
+              ]
+            },
+            "b": {
+              "titre": "Demandes du jour",
+              "lignes": [
+                "Arrivée tardive",
+                "Lit bébé",
+                "Table au restaurant",
+                "Transfert aéroport"
+              ],
+              "etat": "Traitée"
+            }
+          }
+        },
+        {
+          "id": "direct",
+          "tab": "Plus de réservations en direct",
+          "icone": "direct",
+          "titre": "Plus de réservations en direct",
+          "items": [
+            {
+              "t": "Votre site et votre moteur",
+              "d": "Votre site et vos pages d’offres, pour vendre en direct sans commission de plateforme."
+            },
+            {
+              "t": "Réserver dans la conversation",
+              "d": "Par message ou note vocale : disponibilités, prix et lien de paiement dans la même conversation."
+            },
+            {
+              "t": "Vos anciens clients relancés",
+              "d": "Des offres préparées pour vos clients d’hier, au moment où le calendrier en a besoin."
+            }
+          ],
+          "agent": "Sojori · Agent Réservations",
+          "message": "Un client demande trois nuits en janvier pour deux personnes. J’ai envoyé les disponibilités et le lien de paiement.",
+          "dash": {
+            "a": {
+              "titre": "Réservations par canal",
+              "jours": [
+                "Direct",
+                "Booking",
+                "Expedia",
+                "WhatsApp",
+                "Site",
+                "Agences",
+                "Autres"
+              ],
+              "barres": [
+                70,
+                86,
+                40,
+                58,
+                62,
+                24,
+                12
+              ]
+            },
+            "b": {
+              "titre": "Offres en cours",
+              "lignes": [
+                "Trois nuits au calme",
+                "Séjour en famille",
+                "Week-end spa",
+                "Retour d’anciens clients"
+              ],
+              "etat": "En ligne"
+            }
+          }
+        }
+      ]
     }
   },
   "plateforme": {

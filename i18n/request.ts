@@ -12,12 +12,14 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   const messages = (await import(`../messages/${locale}.json`)).default;
   // Textes des pages claires (refonte des maquettes, décembre 2026) : un fichier par langue sous `messages/site/`,
-  // rangés sous `site`. Une langue pas encore traduite n'a pas de fichier : ses pages gardent l'ancienne version.
+  // rangés sous `site` (français et anglais).
   let site: Record<string, unknown> | undefined;
   try {
     site = (await import(`../messages/site/${locale}.json`)).default;
   } catch {
-    site = undefined;
+    // es, pt, ar : seules quelques pages de parcours (contrat, devis, rendez-vous…) y sont encore servies ; leur en-tête et
+    // leur pied de page clairs prennent les textes anglais.
+    site = (await import('../messages/site/en.json')).default;
   }
 
   return {

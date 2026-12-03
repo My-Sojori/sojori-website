@@ -36,7 +36,7 @@ export default function NotFound() {
             style={{
               display: 'inline-block',
               padding: '12px 28px',
-              background: '#1a1a1a',
+              background: '#F6F5F1',
               color: '#fff',
               borderRadius: 10,
               textDecoration: 'none',

@@ -267,7 +267,7 @@ function ContratContent() {
             </p>
 
             <div style={{ ...card, marginBottom: 16 }}>
-              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 16px' }}>
+              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 16px' }}>
                 Ce que vous souscrivez
               </h2>
 
@@ -323,7 +323,7 @@ function ContratContent() {
             */}
             {contract.lines?.length ? (
               <div style={{ ...card, marginBottom: 16 }}>
-                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 16px' }}>
+                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 16px' }}>
                   Le détail
                 </h2>
                 {contract.lines.map((l) => (
@@ -359,7 +359,7 @@ function ContratContent() {
             */}
             {contract.revenusPartages?.length ? (
               <div style={{ ...card, marginBottom: 16 }}>
-                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 16px' }}>
+                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 16px' }}>
                   Ce que vous gagnez
                 </h2>
                 {contract.revenusPartages.map((r) => (
@@ -388,7 +388,7 @@ function ContratContent() {
               et comment partir.
             */}
             <div style={{ ...card, marginBottom: 16 }}>
-              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 18px' }}>
+              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 18px' }}>
                 Conditions
               </h2>
 
@@ -407,8 +407,8 @@ function ContratContent() {
             </div>
 
             {signed ? (
-              <div style={{ ...card, background: '#f0f9f7', borderColor: '#1e5b57' }}>
-                <p style={{ fontSize: 16, fontWeight: 700, color: '#1e5b57', margin: '0 0 8px' }}>
+              <div style={{ ...card, background: '#f0f9f7', borderColor: '#876119' }}>
+                <p style={{ fontSize: 16, fontWeight: 700, color: '#876119', margin: '0 0 8px' }}>
                   Signé{contract.signedByName ? ` par ${contract.signedByName}` : ''}
                 </p>
                 <p style={{ fontSize: 14, color: '#44403c', lineHeight: 1.6, margin: 0 }}>
@@ -421,7 +421,7 @@ function ContratContent() {
               </div>
             ) : (
               <div style={card}>
-                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 16px' }}>
+                <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 16px' }}>
                   Signature
                 </h2>
 
@@ -494,7 +494,7 @@ function ContratContent() {
                   {signing ? 'Signature en cours…' : 'Signer le contrat'}
                 </button>
 
-                <p style={{ fontSize: 12, color: '#a8a29e', textAlign: 'center', margin: '12px 0 0' }}>
+                <p style={{ fontSize: 12, color: '#6E695F', textAlign: 'center', margin: '12px 0 0' }}>
                   Lien personnel — ne le transférez pas.
                 </p>
               </div>

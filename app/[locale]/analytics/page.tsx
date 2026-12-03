@@ -50,12 +50,12 @@ export default function AnalyticsPage() {
                 { l: tb('k008'), v: tb('k009'), d: "+24,6 %", c: "#f4cf5e" },
                 { l: "Occupation", v: "87,4 %", d: tb('k010'), c: "#06b6d4" },
                 { l: tb('k011'), v: tb('k012'), d: tb('k013'), c: "#a78bfa" },
-                { l: "RevPAR", v: tb('k014'), d: tb('k015'), c: "#10b981" },
+                { l: "RevPAR", v: tb('k014'), d: tb('k015'), c: "#E6B022" },
               ].map(s => (
                 <div key={s.l} className="card" style={{padding: 18, minWidth: 200, flexShrink: 0}}>
                   <div style={{fontSize: 11, color: "var(--text-3)", textTransform: "uppercase", letterSpacing: 1}}>{s.l}</div>
                   <div style={{fontSize: 26, fontWeight: 700, marginTop: 6, letterSpacing: "-0.02em", color: s.c}}>{s.v}</div>
-                  <div style={{fontSize: 12, color: "#10b981", marginTop: 2}}>↗ {s.d}</div>
+                  <div style={{fontSize: 12, color: "#876119", marginTop: 2}}>↗ {s.d}</div>
                 </div>
               ))}
             </div>
@@ -82,7 +82,7 @@ export default function AnalyticsPage() {
 
         <InFlow
           domain={tb('k037')}
-          domainColor="#10b981"
+          domainColor="#E6B022"
           self={tb('k038')}
           upstream={[{ label: tb('k039'), href: '/pms' }, { label: tb('k040'), href: '/guest-experience' }, { label: tb('k041'), href: '/channel-manager' }]}
           downstream={[{ label: tb('k042'), href: '/dynamic-pricing' }, { label: tb('k043'), href: '/channel-manager' }]}

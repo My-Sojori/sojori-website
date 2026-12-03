@@ -37,8 +37,8 @@ export default function IntegrationsPage() {
   const CATEGORIES: Category[] = [
     { id: 'all', l: t('categories.all'), n: 17 },
     { id: 'core', l: t('categories.core'), n: 6, c: '#f4cf5e' },
-    { id: 'msg', l: t('categories.msg'), n: 3, c: '#25D366' },
-    { id: 'pay', l: t('categories.pay'), n: 1, c: '#10b981' },
+    { id: 'msg', l: t('categories.msg'), n: 3, c: '#E6B022' },
+    { id: 'pay', l: t('categories.pay'), n: 1, c: '#E6B022' },
     { id: 'data', l: t('categories.data'), n: 3, c: '#8b5cf6' },
     { id: 'ai', l: t('categories.ai'), n: 4, c: '#ec4899' },
   ];
@@ -53,7 +53,7 @@ export default function IntegrationsPage() {
     { n: 'Hostaway', cat: 'core', s: t('integrationDescriptions.hostaway'), logo: 'H', color: '#4a90e2' },
 
     // Messagerie
-    { n: 'WhatsApp Business', cat: 'msg', s: t('integrationDescriptions.whatsapp'), logo: 'W', color: '#25D366', popular: true },
+    { n: 'WhatsApp Business', cat: 'msg', s: t('integrationDescriptions.whatsapp'), logo: 'W', color: '#876119', popular: true },
     { n: 'SMS / Twilio', cat: 'msg', s: t('integrationDescriptions.sms'), logo: 'T', color: '#F22F46' },
     { n: 'Email', cat: 'msg', s: t('integrationDescriptions.email'), logo: '•', color: '#6366f1' },
 
@@ -74,8 +74,8 @@ export default function IntegrationsPage() {
 
   function footerForMode(mode: ConnectMode | undefined): { label: string; detail: string; color: string } {
     if (mode === 'automatable') return { label: t('connectModes.automatable.label'), detail: t('connectModes.automatable.detail'), color: '#60a5fa' };
-    if (mode === 'config') return { label: t('connectModes.config.label'), detail: t('connectModes.config.detail'), color: '#fbbf24' };
-    return { label: t('connectModes.native.label'), detail: t('connectModes.native.detail'), color: '#10b981' };
+    if (mode === 'config') return { label: t('connectModes.config.label'), detail: t('connectModes.config.detail'), color: '#876119' };
+    return { label: t('connectModes.native.label'), detail: t('connectModes.native.detail'), color: '#876119' };
   }
 
   interface CardProps {
@@ -94,7 +94,7 @@ export default function IntegrationsPage() {
             fontSize: 9,
             padding: '2px 6px',
             background: 'rgba(244,207,94,0.18)',
-            color: '#f4cf5e',
+            color: '#876119',
             borderRadius: 4,
             fontWeight: 700,
             letterSpacing: 0.5
@@ -258,7 +258,7 @@ export default function IntegrationsPage() {
               </div>
             </div>
             <div className="integrations-api-code" style={{
-              background: '#0a0a10',
+              background: '#F6F5F1',
               border: '1px solid var(--glass-border)',
               borderRadius: 12,
               overflow: 'hidden',

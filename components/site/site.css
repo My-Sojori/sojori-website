@@ -547,3 +547,62 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 .sj3 .faq details[open] summary::after { content: '–'; }
 .sj3 .faq details p { color: var(--muted); padding-bottom: 18px; }
 @media (max-width: 860px) { .sj3 .faq { grid-template-columns: 1fr; } }
+
+/* En-tête et pied de page clairs posés dans les anciennes pages : la boîte disparaît, ses variables restent. */
+.sj3--chrome { display: contents; }
+/* Contenu des pages de la refonte d'octobre (.sj2) dans la coque claire */
+.sj3 .sj2--contenu { min-height: 0; }
+
+/* ---------- Accueil · ce que Sojori change (bloc à onglets, inspiré de dextr.ai) ---------- */
+.sj3 .benef { margin-top: 40px; }
+.sj3 .benef__onglets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.sj3 .benef__onglet { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 4px 10px; background: none; border: 0; padding: 0 0 4px; text-align: start; cursor: pointer; color: var(--soft); }
+.sj3 .benef__onglet[aria-selected='true'] { color: var(--ink); }
+.sj3 .benef__num { font-size: 1rem; font-variant-numeric: tabular-nums; }
+.sj3 .benef__nom { font-size: clamp(1.05rem, 1.6vw, 1.45rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+.sj3 .benef__piste { grid-column: 1 / -1; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 14px; }
+.sj3 .benef__piste i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #D9B95A, var(--ink)); border-radius: 3px; }
+.sj3 .benef__piste i.plein { width: 100%; }
+.sj3 .benef__piste i.en-cours { animation: sj3-piste linear forwards; }
+@keyframes sj3-piste { from { width: 0; } to { width: 100%; } }
+.sj3 .benef__carte { position: relative; overflow: hidden; margin-top: 32px; border-radius: 32px; padding: clamp(28px, 5vw, 72px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; min-height: 560px; animation: sj3-rise .5s ease-out;
+  background: radial-gradient(70% 90% at 95% 110%, rgba(230,176,34,.38) 0%, rgba(230,176,34,0) 60%), radial-gradient(60% 60% at 70% 80%, rgba(244,207,94,.35) 0%, rgba(244,207,94,0) 70%), linear-gradient(140deg, #FFFDF8 0%, #FBF1D3 100%); }
+.sj3 .benef__carte--equipes { background: radial-gradient(70% 90% at 95% 110%, rgba(184,136,26,.30) 0%, rgba(184,136,26,0) 60%), radial-gradient(60% 60% at 70% 80%, rgba(233,217,168,.6) 0%, rgba(233,217,168,0) 70%), linear-gradient(140deg, #FFFFFF 0%, #F3EEE2 100%); }
+.sj3 .benef__carte--clients { background: radial-gradient(70% 90% at 95% 110%, rgba(201,138,43,.30) 0%, rgba(201,138,43,0) 60%), radial-gradient(60% 60% at 70% 80%, rgba(242,205,180,.55) 0%, rgba(242,205,180,0) 70%), linear-gradient(140deg, #FFFDFB 0%, #FBEDE6 100%); }
+.sj3 .benef__carte--direct { background: radial-gradient(70% 90% at 95% 110%, rgba(91,127,209,.28) 0%, rgba(91,127,209,0) 60%), radial-gradient(60% 60% at 70% 80%, rgba(220,229,238,.9) 0%, rgba(220,229,238,0) 70%), linear-gradient(140deg, #FFFFFF 0%, #EEF2F7 100%); }
+.sj3 .benef__texte { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 20px; }
+.sj3 .benef__icone { color: var(--ink); }
+.sj3 .benef__texte h3 { font-size: clamp(2rem, 4vw, 3.4rem) !important; line-height: 1.05 !important; letter-spacing: -.035em; }
+.sj3 .benef__items { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
+.sj3 .benef__items button { display: flex; gap: 14px; align-items: baseline; background: none; border: 0; padding: 0; cursor: pointer; text-align: start; color: var(--soft); }
+.sj3 .benef__items .n { font-size: .95rem; font-variant-numeric: tabular-nums; }
+.sj3 .benef__items .t { font-size: clamp(1.15rem, 1.8vw, 1.6rem); font-weight: 600; letter-spacing: -.02em; }
+.sj3 .benef__items li.ouvert button { color: var(--ink); }
+.sj3 .benef__items p { margin: 10px 0 0 32px; font-size: 1.08rem; color: var(--muted); max-width: 32em; }
+.sj3 .benef__visuel { position: relative; min-height: 420px; }
+.sj3 .benef__bulle { position: absolute; top: 0; inset-inline-end: 0; width: min(380px, 92%); background: var(--white); border-radius: 18px; padding: 16px 20px; box-shadow: 0 18px 40px -24px rgba(20,17,10,.45); z-index: 3; }
+.sj3 .benef__agent { display: block; font-size: .8rem; color: var(--soft); margin-bottom: 4px; }
+.sj3 .benef__bulle p { font-size: .98rem; line-height: 1.45; color: var(--ink); }
+.sj3 .benef__marque { position: absolute; inset-inline-start: -14px; bottom: -10px; width: 30px; height: 30px; border-radius: 50%; background: var(--gold-grad); box-shadow: 0 6px 14px -6px rgba(120,84,10,.6); }
+.sj3 .benef__dash { position: absolute; background: var(--white); border-radius: 16px; padding: 16px 18px; box-shadow: 0 24px 50px -28px rgba(20,17,10,.5); }
+.sj3 .benef__dash--a { top: 150px; inset-inline-start: 0; width: 62%; z-index: 1; }
+.sj3 .benef__dash--b { top: 250px; inset-inline-end: 0; width: 52%; z-index: 2; }
+.sj3 .benef__dash-tete { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; font-size: .88rem; }
+.sj3 .benef__ex { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--amber-deep); background: var(--amber-pale); border-radius: 99px; padding: 2px 8px; }
+.sj3 .benef__barres { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; height: 150px; align-items: end; }
+.sj3 .benef__barres div { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 6px; }
+.sj3 .benef__barres i { width: 100%; border-radius: 6px 6px 2px 2px; background: #F2DFA6; }
+.sj3 .benef__barres i.fort { background: var(--amber); }
+.sj3 .benef__barres small { font-size: .66rem; color: var(--soft); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.sj3 .benef__dash ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.sj3 .benef__dash li { display: flex; justify-content: space-between; gap: 10px; font-size: .88rem; padding: 8px 10px; border-radius: 10px; background: var(--cream); }
+.sj3 .benef__dash li em { font-style: normal; font-weight: 700; font-size: .75rem; color: var(--amber-deep); }
+.sj3 .benef__legende { margin-top: 12px; font-size: .82rem; color: var(--soft); text-align: end; }
+@media (max-width: 960px) {
+  .sj3 .benef__onglets { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sj3 .benef__carte { grid-template-columns: 1fr; min-height: 0; }
+  .sj3 .benef__visuel { min-height: 0; display: flex; flex-direction: column; gap: 14px; }
+  .sj3 .benef__bulle, .sj3 .benef__dash { position: relative; inset: auto; width: 100%; top: auto; }
+  .sj3 .benef__items p { margin-inline-start: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .sj3 .benef__carte { animation: none; } }

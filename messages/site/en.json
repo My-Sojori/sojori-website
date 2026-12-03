@@ -814,6 +814,234 @@
           "a": "In the private salon, you give your name, your property and your contact details. An advisor gets back to you for a one-to-one demo, on a typical stay at your property."
         }
       ]
+    },
+    "benefices": {
+      "surtitre": "What Sojori changes for your house",
+      "titre": "Fewer tasks, more hospitality.",
+      "exemple": "Example",
+      "legende": "Illustrative views, with sample data.",
+      "liste": [
+        {
+          "id": "revenus",
+          "tab": "Grow revenue",
+          "icone": "revenus",
+          "titre": "Grow revenue",
+          "items": [
+            {
+              "t": "Dynamic pricing",
+              "d": "Every day, prices proposed according to demand, events and occupancy. You approve, or the agent acts within your limits."
+            },
+            {
+              "t": "Upselling",
+              "d": "Transfer, dinner, spa: the right service is offered at the right moment of the conversation, and paid without leaving it."
+            },
+            {
+              "t": "Groups and seminars",
+              "d": "Every request gets a quote and a next step, all the way to the contract."
+            }
+          ],
+          "agent": "Sojori · Pricing agent",
+          "message": "Event in town on Saturday and strong demand. I’ve prepared a rate increase for the suites, ready to go to the platforms. Approve?",
+          "dash": {
+            "a": {
+              "titre": "Recommended prices · week",
+              "jours": [
+                "M",
+                "T",
+                "W",
+                "T",
+                "F",
+                "S",
+                "S"
+              ],
+              "barres": [
+                38,
+                40,
+                52,
+                58,
+                80,
+                100,
+                66
+              ]
+            },
+            "b": {
+              "titre": "Services offered today",
+              "lignes": [
+                "Airport transfer",
+                "Dinner on the terrace",
+                "Spa massage",
+                "Late check-out"
+              ],
+              "etat": "Offered"
+            }
+          }
+        },
+        {
+          "id": "equipes",
+          "tab": "Free up your teams",
+          "icone": "equipes",
+          "titre": "Free up your teams’ time",
+          "items": [
+            {
+              "t": "Tasks create themselves",
+              "d": "A guest request becomes a task for the right department, with the room already identified."
+            },
+            {
+              "t": "A day rescheduled",
+              "d": "An early check-out, an absence: the agent reorganises the day and tells the teams."
+            },
+            {
+              "t": "Messages already prepared",
+              "d": "Replies arrive ready; your team reviews, adjusts and approves in one gesture."
+            }
+          ],
+          "agent": "Sojori · Head housekeeper agent",
+          "message": "Room 14 checks out at 11 am and the next arrival is at 2 pm. I’ve moved the cleaning earlier and told the housekeeping team.",
+          "dash": {
+            "a": {
+              "titre": "Tasks per hour · today",
+              "jours": [
+                "8am",
+                "10am",
+                "12pm",
+                "2pm",
+                "4pm",
+                "6pm",
+                "8pm"
+              ],
+              "barres": [
+                30,
+                64,
+                48,
+                82,
+                56,
+                40,
+                22
+              ]
+            },
+            "b": {
+              "titre": "Today’s tasks",
+              "lignes": [
+                "Clean room 14",
+                "Baby cot suite 02",
+                "Villa air conditioning",
+                "Terrace table 10 pm"
+              ],
+              "etat": "Assigned"
+            }
+          }
+        },
+        {
+          "id": "clients",
+          "tab": "Delight your guests",
+          "icone": "clients",
+          "titre": "Delight your guests",
+          "items": [
+            {
+              "t": "A reply in their language",
+              "d": "Day and night, on WhatsApp, Booking, Expedia and e-mail, in the guest’s language."
+            },
+            {
+              "t": "A stay that remembers",
+              "d": "Preferences, requests and history follow the guest from one service to the next."
+            },
+            {
+              "t": "The right gesture at the right time",
+              "d": "A late arrival, a birthday: the team is told before the guest has to ask."
+            }
+          ],
+          "agent": "Sojori · Receptionist agent",
+          "message": "Mr & Mrs Berrada arrive around 10 pm. The restaurant is holding a terrace table: I’ve confirmed it to them on WhatsApp.",
+          "dash": {
+            "a": {
+              "titre": "Conversations by language",
+              "jours": [
+                "FR",
+                "EN",
+                "AR",
+                "ES",
+                "DE",
+                "IT",
+                "PT"
+              ],
+              "barres": [
+                90,
+                72,
+                44,
+                30,
+                18,
+                14,
+                10
+              ]
+            },
+            "b": {
+              "titre": "Today’s requests",
+              "lignes": [
+                "Late arrival",
+                "Baby cot",
+                "Restaurant table",
+                "Airport transfer"
+              ],
+              "etat": "Handled"
+            }
+          }
+        },
+        {
+          "id": "direct",
+          "tab": "More direct bookings",
+          "icone": "direct",
+          "titre": "More direct bookings",
+          "items": [
+            {
+              "t": "Your website and engine",
+              "d": "Your website and offer pages, to sell direct with no platform commission."
+            },
+            {
+              "t": "Book in the conversation",
+              "d": "By message or voice note: availability, price and payment link in the same conversation."
+            },
+            {
+              "t": "Past guests brought back",
+              "d": "Offers prepared for yesterday’s guests, when the calendar needs them."
+            }
+          ],
+          "agent": "Sojori · Reservations agent",
+          "message": "A guest is asking for three nights in January for two. I’ve sent the availability and the payment link.",
+          "dash": {
+            "a": {
+              "titre": "Bookings by channel",
+              "jours": [
+                "Direct",
+                "Booking",
+                "Expedia",
+                "WhatsApp",
+                "Website",
+                "Agencies",
+                "Other"
+              ],
+              "barres": [
+                70,
+                86,
+                40,
+                58,
+                62,
+                24,
+                12
+              ]
+            },
+            "b": {
+              "titre": "Live offers",
+              "lignes": [
+                "Three quiet nights",
+                "Family stay",
+                "Spa weekend",
+                "Past guests return"
+              ],
+              "etat": "Live"
+            }
+          }
+        }
+      ]
     }
   },
   "plateforme": {

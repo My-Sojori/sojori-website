@@ -1,4 +1,4 @@
-import { getTranslations } from 'next-intl/server';
+import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { SojoriMark } from '@/components/Logo';
 import { Langues } from './Langues';
@@ -7,11 +7,11 @@ const LINKEDIN = 'https://www.linkedin.com/company/108488739';
 const INSTAGRAM = 'https://instagram.com/sojoriapp';
 const EMAIL = 'commercial@sojori.com';
 
-/** Pied de page clair : mêmes liens que celui de la version nuit (référencement), textes de `refonte.footer`. */
-export async function PiedDePage() {
-  const s = await getTranslations('site');
-  const t = await getTranslations('refonte.footer');
-  const p = await getTranslations('refonte.pages.common.links');
+/** Pied de page clair de tout le site (synchrone : pages serveur et composants client) : mêmes liens que celui de la version nuit (référencement), textes de `refonte.footer`. */
+export function PiedDePage() {
+  const s = useTranslations('site');
+  const t = useTranslations('refonte.footer');
+  const p = useTranslations('refonte.pages.common.links');
   return (
     <footer className="site-f">
       <div className="wrap">

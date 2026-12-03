@@ -109,7 +109,7 @@ export default async function AltNozoul({ params }: { params: Promise<{ locale: 
                 <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--text-3)' }}>{tb('k027')}</p>
               </div>
               <div className="card" style={{ padding: 24 }}>
-                <div style={{ fontSize: 13, fontWeight: 700, color: '#f4cf5e', marginBottom: 10, textTransform: 'uppercase', letterSpacing: 1 }}>{tb('k028')}</div>
+                <div style={{ fontSize: 13, fontWeight: 700, color: '#876119', marginBottom: 10, textTransform: 'uppercase', letterSpacing: 1 }}>{tb('k028')}</div>
                 <p style={{ fontSize: 15, lineHeight: 1.7, color: 'var(--text-3)' }}>{tb('k029')}</p>
               </div>
             </div>
@@ -120,32 +120,32 @@ export default async function AltNozoul({ params }: { params: Promise<{ locale: 
           <div style={{ maxWidth: 1000, margin: '0 auto' }}>
             <div className="uppercase-sm" style={{ color: 'var(--text-3)', marginBottom: 14 }}>{tb('k030')}</div>
             <div style={{ fontSize: 14, color: 'var(--text-3)', lineHeight: 2 }}>
-              <Link href={'/comparatif-pms-maroc' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k031')}</Link>
+              <Link href={'/comparatif-pms-maroc' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k031')}</Link>
               {' · '}
-              <Link href={'/go-siyaha' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k032')}</Link>
+              <Link href={'/go-siyaha' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k032')}</Link>
               {' · '}
-              <Link href={'/pms' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k033')}</Link>
+              <Link href={'/pms' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k033')}</Link>
               <br />
               {tb('k034')}{' '}
-              <Link href={'/alternative-cloudbeds' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k035')}</Link>
+              <Link href={'/alternative-cloudbeds' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k035')}</Link>
               {' · '}
-              <Link href={'/alternative-pluriel' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k036')}</Link>
+              <Link href={'/alternative-pluriel' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k036')}</Link>
               {' · '}
-              <Link href={'/alternative-welcomax' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k037')}</Link>
+              <Link href={'/alternative-welcomax' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k037')}</Link>
               <br />
               <br />
               {tb('k038')}{' '}
-              <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k039')}</Link>
+              <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k039')}</Link>
               {tb('k040')}{' '}
-              <Link href={'/pms-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Marrakech</Link>
+              <Link href={'/pms-marrakech' as const} style={{ color: '#876119', textDecoration: 'none' }}>Marrakech</Link>
               {' · '}
-              <Link href={'/pms-casablanca' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Casablanca</Link>
+              <Link href={'/pms-casablanca' as const} style={{ color: '#876119', textDecoration: 'none' }}>Casablanca</Link>
               {' · '}
-              <Link href={'/pms-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Rabat</Link>
+              <Link href={'/pms-rabat' as const} style={{ color: '#876119', textDecoration: 'none' }}>Rabat</Link>
               {' · '}
-              <Link href={'/pms-tanger' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Tanger</Link>
+              <Link href={'/pms-tanger' as const} style={{ color: '#876119', textDecoration: 'none' }}>Tanger</Link>
               {' · '}
-              <Link href={'/pms-agadir' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Agadir</Link>
+              <Link href={'/pms-agadir' as const} style={{ color: '#876119', textDecoration: 'none' }}>Agadir</Link>
             </div>
           </div>
         </section>

@@ -25,11 +25,11 @@ export function MainChart() {
             <div style={{fontSize: 11, color: "var(--text-3)", textTransform: "uppercase", letterSpacing: 1}}>Revenue · 30 derniers jours</div>
             <div style={{display: "flex", alignItems: "baseline", gap: 12, marginTop: 4}}>
               <span style={{fontSize: 28, fontWeight: 700, letterSpacing: "-0.02em"}}>1,51 M MAD</span>
-              <span style={{fontSize: 13, color: "#10b981", fontWeight: 600}}>↗ +24.6%</span>
+              <span style={{fontSize: 13, color: "#876119", fontWeight: 600}}>↗ +24.6%</span>
             </div>
           </div>
           <div style={{display: "flex", gap: 14, fontSize: 12}}>
-            <span style={{color: "#f4cf5e"}}>● Revenue</span>
+            <span style={{color: "#876119"}}>● Revenue</span>
             <span style={{color: "#06b6d4"}}>● Occupation</span>
           </div>
         </div>

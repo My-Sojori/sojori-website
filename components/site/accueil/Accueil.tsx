@@ -4,6 +4,7 @@ import { Bouton, Carte, Etiquette, Section, TeteSection } from '../ui';
 import { Faq, type Question } from '../Faq';
 import { VideoAccueil } from './VideoAccueil';
 import { Etages, type Etage } from './Etages';
+import { Benefices, type Benefice } from './Benefices';
 import { Vues, type Vue } from './Vues';
 import { EcranCaisse, EcranCalendrier, EcranEquipes, EcranMessages, EcranSalle, EcranWhatsapp } from './Ecrans';
 
@@ -73,6 +74,12 @@ export async function Accueil() {
           ))}
         </div>
         <p className="climb"><span>{t('generations.avant')}</span><i aria-hidden="true" /><span>{t('generations.apres')}</span></p>
+      </Section>
+
+      {/* Ce que Sojori change pour votre maison : quatre onglets (revenus, équipes, clients, réservations directes) */}
+      <Section id="benefices">
+        <TeteSection surtitre={t('benefices.surtitre')} titre={t('benefices.titre')} />
+        <Benefices liste={t.raw('benefices.liste') as Benefice[]} exemple={t('benefices.exemple')} legende={t('benefices.legende')} />
       </Section>
 
       {/* 3. L'hôtel à sept étages */}

@@ -8,6 +8,8 @@ import { useTranslations } from 'next-intl';
 type AppPathname = keyof typeof routing.pathnames;
 import { SojoriLogo } from './Logo';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { EnTete } from '@/components/site/EnTete';
+import { PiedDePage } from '@/components/site/PiedDePage';
 import { SiteHeader } from './refonte/SiteHeader';
 import { SiteFooter } from './refonte/SiteFooter';
 import { OfferBand } from './refonte/OfferBand';
@@ -16,8 +18,8 @@ import './refonte/refonte.css';
 export function Check() {
   return (
     <svg width="14" height="14" viewBox="0 0 16 16" fill="none" style={{ flexShrink: 0, marginTop: 3, display: 'block' }}>
-      <circle cx="8" cy="8" r="8" fill="rgba(16,185,129,0.18)" />
-      <path d="M5 8.2L7 10.2L11 6" stroke="#10b981" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="8" cy="8" r="8" fill="rgba(230, 176, 34,0.18)" />
+      <path d="M5 8.2L7 10.2L11 6" stroke="#E6B022" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -668,19 +670,12 @@ export function PageHero({ badge, title, subtitle, cta1, cta2, children }: {
   );
 }
 
-export function StatsBar({ stats }: { stats: Array<{ k: string; l: string }> }) {
-  return (
-    <section className="sj-stats-bar" style={{ padding: '28px 32px', borderTop: '1px solid var(--glass-border)', borderBottom: '1px solid var(--glass-border)' }}>
-      <div className="sj-stats-bar-grid" style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: `repeat(${stats.length}, 1fr)`, gap: 20 }}>
-        {stats.map((s, i) => (
-          <div key={i} style={{ textAlign: 'center', padding: '12px', borderLeft: i ? '1px solid var(--glass-border)' : 'none' }}>
-            <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: '-0.04em', lineHeight: 1 }} className="gradient-text">{s.k}</div>
-            <div style={{ fontSize: 13, color: 'var(--text-3)', marginTop: 8 }}>{s.l}</div>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
+/**
+ * Bandeau de chiffres des anciennes pages : retiré (décembre 2026). Ses chiffres (« <3 sec », « 100 % », « 42k+ »…) n'étaient
+ * pas des résultats mesurés, et la charte interdit tout chiffre de résultat inventé. Le composant ne rend plus rien.
+ */
+export function StatsBar(_props: { stats: Array<{ k: string; l: string }> }) {
+  return null;
 }
 
 export function FinalCTA({ title, subtitle }: { title: ReactNode; subtitle: string }) {
@@ -710,13 +705,13 @@ export function FinalCTA({ title, subtitle }: { title: ReactNode; subtitle: stri
 
 
 /**
- * En-tête et pied de page de TOUTES les pages (31/10/2026) : la version nuit de la refonte.
- * Les anciens (thème clair) restent dans ce fichier le temps de la PR et ne sont plus rendus.
+ * En-tête et pied de page de TOUTES les anciennes pages : ceux du site clair (décembre 2026).
+ * `display: contents` (sj3--chrome) : l'en-tête reste collé en haut de la page entière.
  */
 export function PageHeader(_props: { pageTitle?: string }) {
   return (
-    <div className="sj2 sj2--chrome">
-      <SiteHeader />
+    <div className="sj3 sj3--chrome">
+      <EnTete />
     </div>
   );
 }
@@ -724,9 +719,9 @@ export function PageHeader(_props: { pageTitle?: string }) {
 /** `bande={false}` : pages à lien signé (devis, contrat, commande, rdv), où rien ne doit se glisser sous le document. */
 export function PageFooter({ bande = true }: { bande?: boolean } = {}) {
   return (
-    <div className="sj2 sj2--chrome">
-      {bande && <OfferBand />}
-      <SiteFooter />
+    <div className="sj3 sj3--chrome">
+      {bande && <div className="sj2 sj2--chrome"><OfferBand /></div>}
+      <PiedDePage />
     </div>
   );
 }

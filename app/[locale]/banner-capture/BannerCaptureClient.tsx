@@ -30,7 +30,7 @@ function Domains({ fontSize = 12, gap = 22 }: { fontSize?: number; gap?: number 
   const items = [
     { label: 'EXPÉRIENCE CLIENT', color: '#06b6d4' },
     { label: 'OPÉRATIONS', color: '#8b5cf6' },
-    { label: 'REVENU', color: '#10b981' },
+    { label: 'REVENU', color: '#876119' },
   ];
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap }}>

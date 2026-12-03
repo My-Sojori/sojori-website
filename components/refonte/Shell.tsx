@@ -1,17 +1,20 @@
 import { useTranslations } from 'next-intl';
-import { SiteHeader } from './SiteHeader';
-import { SiteFooter } from './SiteFooter';
+import { EnTete } from '@/components/site/EnTete';
+import { PiedDePage } from '@/components/site/PiedDePage';
 import './refonte.css';
 
-/** Coque de la version nuit : en-tête, contenu, pied de page. Tout ce qui est dedans est sous .sj2. */
+/**
+ * Coque des pages de la refonte d'octobre (guides, à propos, client, offre) : en-tête et pied de page clairs du site,
+ * contenu sous .sj2 (ses variables sont passées en clair, décembre 2026).
+ */
 export function Shell({ children }: { children: React.ReactNode }) {
-  const t = useTranslations('refonte.nav');
+  const t = useTranslations('site.nav');
   return (
-    <div className="sj2">
-      <a className="sj2-skip" href="#contenu">{t('skip')}</a>
-      <SiteHeader />
-      <main id="contenu">{children}</main>
-      <SiteFooter />
+    <div className="sj3">
+      <a className="skip" href="#contenu">{t('skip')}</a>
+      <EnTete />
+      <main id="contenu" className="sj2 sj2--contenu">{children}</main>
+      <PiedDePage />
     </div>
   );
 }

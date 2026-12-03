@@ -532,7 +532,7 @@ export default function DemoRdvPage() {
   return (
     <Suspense
       fallback={
-        <div style={{ padding: 48, textAlign: 'center', color: '#a8a29e' }}>
+        <div style={{ padding: 48, textAlign: 'center', color: '#6E695F' }}>
           Chargement...
         </div>
       }

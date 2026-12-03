@@ -74,7 +74,7 @@ export default function GestionLocativeMarrakechPage() {
                   <div aria-hidden="true" style={{ width: 28, height: 3, borderRadius: 2, background: 'var(--primary)', marginBottom: 14 }} />
                   <div style={{ fontSize: 16, fontWeight: 600, marginBottom: 4 }}>{c.t}</div>
                   <div style={{ fontSize: 13, color: 'var(--text-3)', lineHeight: 1.55, marginBottom: 12 }}>{c.d}</div>
-                  <Link href={{ pathname: c.link, query: { source: 'seo-gestion-locative-marrakech' } }} style={{ fontSize: 12, color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k032')}</Link>
+                  <Link href={{ pathname: c.link, query: { source: 'seo-gestion-locative-marrakech' } }} style={{ fontSize: 12, color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k032')}</Link>
                 </div>
               ))}
             </div>
@@ -91,21 +91,21 @@ export default function GestionLocativeMarrakechPage() {
           <div style={{ maxWidth: 1000, margin: '0 auto' }}>
             <div className="uppercase-sm" style={{ color: 'var(--text-3)', marginBottom: 14 }}>{tb('k043')}</div>
             <div style={{ fontSize: 14, color: 'var(--text-3)', lineHeight: 2 }}>
-              <Link href={'/pms-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k044')}</Link>
+              <Link href={'/pms-marrakech' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k044')}</Link>
               {' · '}
-              <Link href={'/conciergerie-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k045')}</Link>
+              <Link href={'/conciergerie-marrakech' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k045')}</Link>
               <br />
               <br />
               {tb('k046')}{' '}
-              <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k047')}</Link>
+              <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k047')}</Link>
               {tb('k048')}{' '}
-              <Link href={'/pms-casablanca' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k049')}</Link>
+              <Link href={'/pms-casablanca' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k049')}</Link>
               {' · '}
-              <Link href={'/pms-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k050')}</Link>
+              <Link href={'/pms-rabat' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k050')}</Link>
               {' · '}
-              <Link href={'/pms-tanger' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k051')}</Link>
+              <Link href={'/pms-tanger' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k051')}</Link>
               {' · '}
-              <Link href={'/pms-agadir' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k052')}</Link>
+              <Link href={'/pms-agadir' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k052')}</Link>
             </div>
           </div>
         </section>

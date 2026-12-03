@@ -544,7 +544,7 @@ export function HeroAnimationJourney() {
           { id: 'booking', name: 'Booking', color: '#0066ff', mark: 'B', activeAt: 0.06 },
           { id: 'airbnb',  name: 'Airbnb',  color: '#ff5a5f', mark: 'A', activeAt: 0.95 },
           { id: 'vrbo',    name: 'Vrbo',    color: '#0d6df0', mark: 'V', activeAt: 0.95 },
-          { id: 'direct',  name: ui.channelDirect,  color: '#10b981', mark: 'D', activeAt: 0.95 },
+          { id: 'direct',  name: ui.channelDirect,  color: '#876119', mark: 'D', activeAt: 0.95 },
         ];
         return (
           <div

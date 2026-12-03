@@ -97,7 +97,7 @@ function Dashboard({ dark = true }: { dark: boolean }) {
               { k: '3', l: m('kpi.arrivals'), trend: '+1', c: '#06b6d4', icon: '' },
               { k: '7', l: m('kpi.tasks'), trend: m('kpi.urgent', { n: 2 }), c: '#e6b022', icon: '✓' },
               { k: '12', l: m('kpi.messages'), trend: m('kpi.newMsgs', { n: 4 }), c: '#8b5cf6', icon: '' },
-              { k: '2 340 MAD', l: m('kpi.revenue'), trend: '+18%', c: '#10b981', icon: '↗' },
+              { k: '2 340 MAD', l: m('kpi.revenue'), trend: '+18%', c: '#E6B022', icon: '↗' },
             ].map(s => (
               <div key={s.l} style={{ background: card, border: `1px solid ${border}`, borderRadius: 8, padding: 10 }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
@@ -115,10 +115,10 @@ function Dashboard({ dark = true }: { dark: boolean }) {
             <div style={{ background: card, border: `1px solid ${border}`, borderRadius: 8, padding: 12 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 10 }}>
                 <div style={{ fontSize: 11, fontWeight: 600 }}>{m('activity.title')}</div>
-                <Link href={{ pathname: '/inbox', query: { source: 'dashboard-app-mock-activity' } }} style={{ fontSize: 9, color: '#e6b022', textDecoration: 'none' }}>{m('activity.all')}</Link>
+                <Link href={{ pathname: '/inbox', query: { source: 'dashboard-app-mock-activity' } }} style={{ fontSize: 9, color: '#876119', textDecoration: 'none' }}>{m('activity.all')}</Link>
               </div>
               {[
-                { t: m('activity.min', { n: 2 }), i: '✓', c: '#10b981', text: m('activity.a1', { who: 'Sarah J.', prop: 'Riad Dar Zellige' }) },
+                { t: m('activity.min', { n: 2 }), i: '✓', c: '#E6B022', text: m('activity.a1', { who: 'Sarah J.', prop: 'Riad Dar Zellige' }) },
                 { t: m('activity.min', { n: 14 }), i: '', c: '#06b6d4', text: m('activity.a2', { who: 'Marco' }) },
                 { t: m('activity.min', { n: 38 }), i: '', c: '#8b5cf6', text: m('activity.a3', { who: 'Sophie', prop: 'Hôtel Tafoukt' }) },
                 { t: m('activity.hour', { n: 1 }), i: '', c: '#e6b022', text: m('activity.a4', { amount: '840 MAD' }) },
@@ -143,7 +143,7 @@ function Dashboard({ dark = true }: { dark: boolean }) {
                     <div style={{ fontSize: 10, fontWeight: 600 }}>{g.name}</div>
                     <div dir="auto" style={{ fontSize: 8, color: text3, lineHeight: 1.3 }}>{g.prop} · {g.n}</div>
                   </div>
-                  <div style={{ fontSize: 9, fontFamily: 'var(--font-mono)', color: '#e6b022', whiteSpace: 'nowrap' }}>{g.time}</div>
+                  <div style={{ fontSize: 9, fontFamily: 'var(--font-mono)', color: '#876119', whiteSpace: 'nowrap' }}>{g.time}</div>
                 </div>
               ))}
             </div>

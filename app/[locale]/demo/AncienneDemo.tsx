@@ -954,7 +954,7 @@ function DemoPageContent() {
                     {t('step3.subtitle')}
                   </p>
                   {selectedSlot && (
-                    <p style={{ fontSize: 14, color: '#f4cf5e', marginTop: 16 }}>
+                    <p style={{ fontSize: 14, color: '#876119', marginTop: 16 }}>
                       {t('step3.appointmentLabel')}{' '}
                       {formatBookingDateShort(selectedSlot.date)}{' '}
                       · {selectedSlot.startTime} – {selectedSlot.endTime}
@@ -1101,10 +1101,10 @@ function DemoPageContent() {
                     </h2>
                     <p style={{ fontSize: 17, color: 'var(--text-2)', marginBottom: 12, maxWidth: 520, margin: '0 auto 12px' }}>
                       {t('step4.confirmed.message')}{' '}
-                      <strong style={{ color: '#f4cf5e' }}>{t('step4.confirmed.contactTime')}</strong> {t('step4.confirmed.ifNeeded')}
+                      <strong style={{ color: '#876119' }}>{t('step4.confirmed.contactTime')}</strong> {t('step4.confirmed.ifNeeded')}
                     </p>
                     {selectedSlot && (
-                      <p style={{ fontSize: 15, color: '#f4cf5e', marginBottom: 16, maxWidth: 480, margin: '0 auto 16px' }}>
+                      <p style={{ fontSize: 15, color: '#876119', marginBottom: 16, maxWidth: 480, margin: '0 auto 16px' }}>
                         {t('step4.confirmed.appointmentLabel')}{' '}
                         {formatBookingDateFull(selectedSlot.date)}{' '}
                         {t('step4.confirmed.appointmentAt')} {selectedSlot.startTime}

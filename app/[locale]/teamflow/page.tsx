@@ -36,7 +36,7 @@ function StaffBoard() {
       { who: t('kpis.staff.marc.name'), avatar: '#8b5cf6', task: t('board.tasks.task3'), time: '13:42 · 18 min', progress: 68, urgent: false },
       { who: t('kpis.staff.julie.name'), avatar: '#ec4899', task: t('board.tasks.task4'), time: '11:30 · 1h22', progress: 84, urgent: false },
     ] },
-    { t: t('board.columns.done'), c: '#10b981', cards: [
+    { t: t('board.columns.done'), c: '#E6B022', cards: [
       { who: t('kpis.staff.sophie.name'), avatar: '#f59e0b', task: t('board.tasks.task5'), time: '✓ 10:48', photos: 12 },
       { who: t('kpis.staff.lucas.name'), avatar: '#06b6d4', task: t('board.tasks.task6'), time: '✓ 11:00', photos: 8 },
       { who: t('kpis.staff.marc.name'), avatar: '#8b5cf6', task: t('board.tasks.task7'), time: '✓ 09:30', photos: 4 },
@@ -95,10 +95,10 @@ function StaffKPIs() {
   const t = useTranslations('teamflow');
 
   const staff: StaffMember[] = [
-    { name: t('kpis.staff.sophie.name'), role: t('kpis.staff.sophie.role'), avatar: '#f59e0b', tasks: 47, rating: '4.9★', time: '52 min', color: '#10b981' },
-    { name: t('kpis.staff.lucas.name'), role: t('kpis.staff.lucas.role'), avatar: '#06b6d4', tasks: 38, rating: '4.8★', time: '12 min', color: '#10b981' },
-    { name: t('kpis.staff.marc.name'), role: t('kpis.staff.marc.role'), avatar: '#8b5cf6', tasks: 22, rating: '4.7★', time: '34 min', color: '#f4cf5e' },
-    { name: t('kpis.staff.julie.name'), role: t('kpis.staff.julie.role'), avatar: '#ec4899', tasks: 41, rating: '4.9★', time: '48 min', color: '#10b981' },
+    { name: t('kpis.staff.sophie.name'), role: t('kpis.staff.sophie.role'), avatar: '#f59e0b', tasks: 47, rating: '4.9★', time: '52 min', color: '#876119' },
+    { name: t('kpis.staff.lucas.name'), role: t('kpis.staff.lucas.role'), avatar: '#06b6d4', tasks: 38, rating: '4.8★', time: '12 min', color: '#876119' },
+    { name: t('kpis.staff.marc.name'), role: t('kpis.staff.marc.role'), avatar: '#8b5cf6', tasks: 22, rating: '4.7★', time: '34 min', color: '#876119' },
+    { name: t('kpis.staff.julie.name'), role: t('kpis.staff.julie.role'), avatar: '#ec4899', tasks: 41, rating: '4.9★', time: '48 min', color: '#876119' },
   ];
 
   return (
@@ -119,7 +119,7 @@ function StaffKPIs() {
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12 }}>
               <span style={{ color: 'var(--text-3)' }}>{t('kpis.labels.rating')}</span>
-              <span style={{ color: '#fbbf24', fontWeight: 600 }}>{s.rating}</span>
+              <span style={{ color: '#876119', fontWeight: 600 }}>{s.rating}</span>
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12 }}>
               <span style={{ color: 'var(--text-3)' }}>{t('kpis.labels.avgTime')}</span>

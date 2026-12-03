@@ -1,9 +1,13 @@
-import { getTranslations } from 'next-intl/server';
+import { useTranslations } from 'next-intl';
 import { EnTeteMenus, type TextesEnTete } from './EnTeteMenus';
+import './site.css';
 
-/** En-tête : textes lus côté serveur, menus déroulants dans le navigateur. */
-export async function EnTete() {
-  const t = await getTranslations('site.nav');
+/**
+ * En-tête clair de tout le site. `useTranslations` (synchrone) : utilisable dans une page serveur comme dans un composant
+ * client (anciennes pages) — `site.nav` est gardé dans les messages envoyés au navigateur (lib/messagesClient.ts).
+ */
+export function EnTete() {
+  const t = useTranslations('site.nav');
   const textes: TextesEnTete = {
     main: t('main'),
     homeAria: t('homeAria'),
