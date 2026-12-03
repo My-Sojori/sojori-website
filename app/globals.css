@@ -19,32 +19,32 @@
   --accent-rgb: 6, 182, 212;
   --accent-soft: #67e8f9;
 
-  /* Semantic */
-  --success: #10b981;
+  /* Semantic — pas de vert sur le site (charte, 12/2026) : « succès » en or foncé */
+  --success: #876119;
   --warning: #f59e0b;
   --error:   #ef4444;
 
-  /* Surfaces (nuit — refonte 31/10/2026 : tout le site passe en version nuit) */
-  --bg-0: #0c0b09;
-  --bg-1: #12110d;
-  --bg-2: #14130f;
-  --bg-3: #1c1a15;
-  --bg-elevated: #14130f;
+  /* Surfaces (claires — refonte 12/2026 d'après les maquettes : tout le site repasse en clair, charte Sojori) */
+  --bg-0: #FFFFFF;
+  --bg-1: #FFFFFF;
+  --bg-2: #F6F5F1;
+  --bg-3: #ECE8DE;
+  --bg-elevated: #FFFFFF;
 
-  /* Text (clair sur nuit) */
-  --text:        #f4f1ea;
-  --text-1:      #f4f1ea;
-  --text-2:      #d4cec1;
-  --text-3:      #a39c8e;
-  --text-muted:  #8f887a;
-  --text-faint:  #6b6455;
+  /* Text (encre sur clair) */
+  --text:        #14110A;
+  --text-1:      #14110A;
+  --text-2:      #55504A;
+  --text-3:      #6E695F;
+  --text-muted:  #8A8170;
+  --text-faint:  #C9C3B6;
 
   /* Borders / Glass */
-  --border:        rgba(244,241,234,0.10);
-  --border-strong: rgba(244,241,234,0.18);
-  --glass:         rgba(18,17,13,0.78);
-  --glass-strong:  rgba(18,17,13,0.92);
-  --glass-border:  rgba(244,241,234,0.10);
+  --border:        rgba(20,17,10,0.09);
+  --border-strong: rgba(20,17,10,0.16);
+  --glass:         rgba(255,255,255,0.86);
+  --glass-strong:  rgba(255,255,255,0.96);
+  --glass-border:  rgba(20,17,10,0.10);
 
   /* Tints */
   --tint-ai:     rgba(139,92,246,0.08);
@@ -59,9 +59,9 @@
   --r-sm: 8px;  --r-md: 12px;  --r-lg: 16px;
   --r-xl: 20px; --r-2xl: 24px; --r-full: 999px;
 
-  /* Shadows (nuit) */
+  /* Shadows (clair) */
   --shadow-glow:   0 4px 12px rgba(230,176,34,0.30);
-  --shadow-card:   0 1px 2px rgba(0,0,0,0.4), 0 8px 24px -12px rgba(0,0,0,0.5);
+  --shadow-card:   0 1px 2px rgba(20,17,10,0.04), 0 8px 24px -12px rgba(20,17,10,0.10);
   --shadow-deep:   0 20px 40px -16px rgba(230,176,34,0.18);
   --shadow-button: 0 1px 0 rgba(255,255,255,0.4) inset, 0 4px 12px rgba(230,176,34,0.30);
 }
@@ -106,7 +106,7 @@
     -webkit-backdrop-filter: blur(20px) saturate(150%);
     border: 1px solid var(--glass-border);
     border-radius: var(--r-xl);
-    box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset, 0 4px 20px rgba(0,0,0,0.3);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.9) inset, 0 4px 20px rgba(20,17,10,0.05);
     color: var(--text);
   }
 
@@ -145,9 +145,9 @@
   .btn-ghost {
     background: transparent;
     color: var(--text);
-    border-color: #3a362c;
+    border-color: var(--text);
   }
-  .btn-ghost:hover { background: #16140f; border-color: #6b6455; }
+  .btn-ghost:hover { background: var(--text); color: #fff; border-color: var(--text); }
 
   .btn-lg { padding: 14px 28px; font-size: 15px; }
   .btn-xl { padding: 18px 36px; font-size: 16px; }
@@ -1567,10 +1567,10 @@ html.sj-mobile-menu-scroll-lock {
 .pnl-result {
   margin-top: 12px;
   padding: 16px 18px;
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+  border: 1px solid rgba(230, 176, 34, 0.3);
+  border-bottom: 1px solid rgba(230, 176, 34, 0.3);
   border-radius: 13px;
-  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(16, 185, 129, 0.025));
+  background: linear-gradient(135deg, rgba(230, 176, 34, 0.1), rgba(230, 176, 34, 0.025));
 }
 
 .pnl-result .pnl-name {
@@ -1581,12 +1581,12 @@ html.sj-mobile-menu-scroll-lock {
 .pnl-result .pnl-amount {
   font-size: 23px;
   font-weight: 800;
-  color: #10b981;
+  color: #876119;
   letter-spacing: -0.025em;
 }
 
 .pnl-result .pnl-cur {
-  color: rgba(16, 185, 129, 0.7);
+  color: rgba(230, 176, 34, 0.7);
   font-size: 11px;
 }
 
@@ -1786,8 +1786,8 @@ html.sj-mobile-menu-scroll-lock {
   padding: 11px 18px;
   border-radius: 999px;
   border: 1px solid var(--glass-border);
-  background: rgba(255, 255, 255, 0.03);
-  color: #f4f1ea;
+  background: #fff;
+  color: var(--text);
   min-height: 44px;
   font-size: 15px;
   font-weight: 700;
@@ -1805,7 +1805,7 @@ html.sj-mobile-menu-scroll-lock {
 .qf-pill-on:hover {
   background: rgba(230, 176, 34, 0.16);
   border-color: #e6b022;
-  color: #f4cf5e;
+  color: #876119;
   font-weight: 600;
 }
 
@@ -1864,7 +1864,7 @@ html.sj-mobile-menu-scroll-lock {
 }
 
 .qf-seg-on .qf-seg-title {
-  color: #f4cf5e;
+  color: #876119;
 }
 
 .qf-seg-desc {
@@ -1887,7 +1887,7 @@ html.sj-mobile-menu-scroll-lock {
   padding: 12px 15px;
   border-radius: 10px;
   border: 1px solid var(--glass-border);
-  background: rgba(255, 255, 255, 0.03);
+  background: #fff;
   color: var(--text);
   font-size: 14px;
   font-family: inherit;
@@ -2066,7 +2066,7 @@ html.sj-mobile-menu-scroll-lock {
 /* Petit formulaire de démo : sur le fond nuit, le choix retenu est en or clair (contraste ≥ 4,5:1), les autres en texte clair. */
 .demo-mini .qf-pill-on,
 .demo-mini .qf-pill-on:hover {
-  color: #f4cf5e;
+  color: #876119;
 }
 
 /* ── Page /rdv : 15 jours (2 lignes) puis créneaux compacts côte à côte ─ */
@@ -2245,9 +2245,9 @@ html.sj-mobile-menu-scroll-lock {
 }
 
 
-/* La version nuit n'a pas d'aurore : les décors de l'ancien thème clair sont coupés. */
+/* Pas d'aurore ni de halos violets : les décors de l'ancien thème sont coupés. Tout le site est clair (12/2026). */
 .bg-stage, .bg-noise, .orb { display: none !important; }
-html { color-scheme: dark; }
+html { color-scheme: light; }
 
 /* Bouton d'envoi désactivé (page pas encore active, envoi en cours) : lisible, jamais « fantôme » */
-.demo-mini .btn:disabled { opacity: 1; background: #2a271f; border-color: #4a4538; color: #e4ddd0; box-shadow: none; cursor: progress; }
+.demo-mini .btn:disabled { opacity: 1; background: #ECE8DE; border-color: #CFCBC0; color: #55504A; box-shadow: none; cursor: progress; }

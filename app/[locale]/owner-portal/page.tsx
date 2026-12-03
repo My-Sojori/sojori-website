@@ -28,7 +28,7 @@ function OwnerPhone() {
       background: "linear-gradient(180deg, #1a1a1f, #0a0a0d)",
       boxShadow: "0 30px 60px -10px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.1) inset",
     }}>
-      <div style={{ width: "100%", height: "100%", borderRadius: 32, background: "#0a0a10", overflow: "hidden", position: "relative", display: "flex", flexDirection: "column" }}>
+      <div style={{ width: "100%", height: "100%", borderRadius: 32, background: "#F6F5F1", overflow: "hidden", position: "relative", display: "flex", flexDirection: "column" }}>
         <div style={{ position: "absolute", top: 8, left: "50%", transform: "translateX(-50%)", width: 110, height: 26, borderRadius: 13, background: "#000", zIndex: 10 }} />
         <div style={{ display: "flex", justifyContent: "space-between", padding: "14px 24px 8px", fontSize: 11, color: "#fff", fontWeight: 600, fontFamily: "Geist Mono" }}>
           <span>09:42</span><span>5G </span>
@@ -49,7 +49,7 @@ function OwnerPhone() {
         <div style={{ margin: "0 16px", padding: 16, borderRadius: 14, background: "linear-gradient(135deg, rgba(244,207,94,0.18), rgba(244,207,94,0.05))", border: "1px solid rgba(244,207,94,0.3)" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <div style={{ fontSize: 10, color: "rgba(255,255,255,0.6)", textTransform: "uppercase", letterSpacing: 1 }}>{tb('k040')}</div>
-            <div style={{ fontSize: 10, color: "#10b981", fontWeight: 600 }}>{tb('k041')}</div>
+            <div style={{ fontSize: 10, color: "#876119", fontWeight: 600 }}>{tb('k041')}</div>
           </div>
           <div style={{ fontSize: 30, fontWeight: 700, color: "#fff", marginTop: 6, letterSpacing: "-0.02em" }}>{tb('k042')}</div>
           <div style={{ fontSize: 11, color: "rgba(255,255,255,0.55)", marginTop: 2 }}>{tb('k043')}</div>
@@ -67,7 +67,7 @@ function OwnerPhone() {
         {/* Stats grid */}
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, padding: "14px 16px 0" }}>
           {[
-            { l: "Occupation", v: "94%", s: "+6%", c: "#10b981" },
+            { l: "Occupation", v: "94%", s: "+6%", c: "#E6B022" },
             { l: "ADR", v: tb('k044'), s: "+120 MAD", c: "#06b6d4" },
             { l: "Note", v: "4.92★", s: "47 avis", c: "#fbbf24" },
             { l: "Bookings", v: "12", s: "mois", c: "#a78bfa" },
@@ -94,13 +94,13 @@ function OwnerPhone() {
                 <div style={{ fontSize: 12, color: "#fff", fontWeight: 600 }}>{b.name}</div>
                 <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)" }}>{b.date}</div>
               </div>
-              <div style={{ fontSize: 11, color: "#f4cf5e", fontWeight: 600, fontFamily: "Geist Mono" }}>{b.n}</div>
+              <div style={{ fontSize: 11, color: "#876119", fontWeight: 600, fontFamily: "Geist Mono" }}>{b.n}</div>
             </div>
           ))}
         </div>
 
         {/* Bottom nav */}
-        <div style={{ display: "flex", borderTop: "1px solid rgba(255,255,255,0.05)", padding: "10px 0 22px", background: "#070710" }}>
+        <div style={{ display: "flex", borderTop: "1px solid rgba(255,255,255,0.05)", padding: "10px 0 22px", background: "#F6F5F1" }}>
           {[{ i: "", l: "Home", a: 1 }, { i: "", l: "Stats" }, { i: "", l: "Revenus" }, { i: "", l: "Profil" }].map((t, i) => (
             <div key={i} style={{ flex: 1, textAlign: "center" }}>
               <div style={{ fontSize: 18, opacity: t.a ? 1 : 0.4 }}><Trait /></div>
@@ -146,7 +146,7 @@ function MonthlyStatement() {
           <div style={{ fontSize: 14, fontWeight: 600 }}>{tb('k069')}</div>
           <div className="gradient-text" style={{ fontSize: 24, fontWeight: 700, fontFamily: "Geist Mono", letterSpacing: "-0.02em" }}>{tb('k070')}</div>
         </div>
-        <div style={{ marginTop: 14, padding: 12, background: "rgba(16,185,129,0.08)", border: "1px solid rgba(16,185,129,0.2)", borderRadius: 8, fontSize: 12, color: "#86efac", display: "flex", alignItems: "center", gap: 8 }}>
+        <div style={{ marginTop: 14, padding: 12, background: "rgba(230, 176, 34,0.08)", border: "1px solid rgba(230, 176, 34,0.2)", borderRadius: 8, fontSize: 12, color: "#86efac", display: "flex", alignItems: "center", gap: 8 }}>
           <span>✓</span>{tb('k071')}</div>
       </div>
     </div>

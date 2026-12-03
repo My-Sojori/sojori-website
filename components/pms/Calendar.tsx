@@ -44,7 +44,7 @@ export function Calendar({ header, properties }: { header: string; properties: s
     <div className="pms-calendar-wrapper">
       <div className="pms-calendar-card card" style={{ padding: 0, overflowX: 'auto' }}>
         <div className="pms-calendar-inner" style={{ minWidth: headW + days.length * colW }}>
-        <div className="pms-calendar-header" style={{ display: 'flex', borderBottom: '1px solid var(--glass-border)', position: 'sticky', top: 0, background: 'rgba(20,20,28,0.95)', backdropFilter: 'blur(10px)', zIndex: 2 }}>
+        <div className="pms-calendar-header" style={{ display: 'flex', borderBottom: '1px solid var(--glass-border)', position: 'sticky', top: 0, background: '#F6F5F1', backdropFilter: 'blur(10px)', zIndex: 2 }}>
           <div className="pms-calendar-header-label" style={{ width: headW, padding: '14px 18px', fontSize: 11, fontWeight: 600, color: 'var(--text-3)', textTransform: 'uppercase', letterSpacing: 1 }}>{header}</div>
           {days.map((d) => (
             <div key={d} className="pms-calendar-day" style={{ width: colW, padding: '14px 0', textAlign: 'center', fontSize: 11, color: d === 12 ? '#f4cf5e' : 'var(--text-3)', fontFamily: 'Geist Mono', fontWeight: d === 12 ? 700 : 400, borderLeft: '1px solid rgba(255,255,255,0.04)' }}>{d}</div>
@@ -53,7 +53,7 @@ export function Calendar({ header, properties }: { header: string; properties: s
         {properties.map((p, i) => (
           <div key={p} className="pms-calendar-row" style={{ display: 'flex', borderBottom: i < properties.length - 1 ? '1px solid rgba(255,255,255,0.04)' : 'none', position: 'relative', height: rowH }}>
             <div className="pms-calendar-property-name" style={{ width: headW, padding: '14px 18px', fontSize: 13, fontWeight: 500, color: 'var(--text-1)', display: 'flex', alignItems: 'center', gap: 8 }}>
-              <div style={{ width: 6, height: 6, borderRadius: '50%', background: '#10b981', boxShadow: '0 0 8px rgba(16,185,129,0.4)' }} />
+              <div style={{ width: 6, height: 6, borderRadius: '50%', background: '#E6B022', boxShadow: '0 0 8px rgba(230, 176, 34,0.4)' }} />
               {p}
             </div>
             <div style={{ position: 'relative', flex: 1, height: rowH }}>

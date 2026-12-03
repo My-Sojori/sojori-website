@@ -122,21 +122,21 @@ export default function ConciergerieRabatPage() {
           <div style={{ maxWidth: 1000, margin: '0 auto' }}>
             <div className="uppercase-sm" style={{ color: 'var(--text-3)', marginBottom: 14 }}>{tb('k050')}</div>
             <div style={{ fontSize: 14, color: 'var(--text-3)', lineHeight: 2 }}>
-              <Link href={'/pms-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k051')}</Link>
+              <Link href={'/pms-rabat' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k051')}</Link>
               {' · '}
-              <Link href={'/gestion-locative-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k052')}</Link>
+              <Link href={'/gestion-locative-rabat' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k052')}</Link>
               <br />
               <br />
               {tb('k053')}{' '}
-              <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k054')}</Link>
+              <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k054')}</Link>
               {tb('k055')}{' '}
-              <Link href={'/pms-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k056')}</Link>
+              <Link href={'/pms-marrakech' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k056')}</Link>
               {' · '}
-              <Link href={'/pms-casablanca' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k057')}</Link>
+              <Link href={'/pms-casablanca' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k057')}</Link>
               {' · '}
-              <Link href={'/pms-tanger' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k058')}</Link>
+              <Link href={'/pms-tanger' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k058')}</Link>
               {' · '}
-              <Link href={'/pms-agadir' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k059')}</Link>
+              <Link href={'/pms-agadir' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k059')}</Link>
             </div>
           </div>
         </section>

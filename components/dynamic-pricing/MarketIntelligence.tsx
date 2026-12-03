@@ -14,7 +14,7 @@ export function MarketIntelligence() {
       currency: 'MAD',
       listings: 3847,
       growth: 12,
-      color: '#e6b022'
+      color: '#876119'
     },
     {
       name: 'Paris',
@@ -105,7 +105,7 @@ export function MarketIntelligence() {
                 </div>
                 <div>
                   <div style={{ fontSize: 10, color: 'var(--text-3)', marginBottom: 2 }}>{t('supplyGrowth')}</div>
-                  <div style={{ fontSize: 16, fontWeight: 600, fontFamily: 'var(--font-mono)', color: '#10b981' }}>+{city.growth}%</div>
+                  <div style={{ fontSize: 16, fontWeight: 600, fontFamily: 'var(--font-mono)', color: '#876119' }}>+{city.growth}%</div>
                 </div>
               </div>
             </div>

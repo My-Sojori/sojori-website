@@ -149,9 +149,6 @@ export async function generateMetadata({
       languages: {
         'fr': '/fr',
         'en': '/en',
-        'es': '/es',
-        'pt': '/pt',
-        'ar': '/ar',
       },
     },
     // 2026-09-12 : signale /llms.txt aux moteurs de réponse (ChatGPT,
@@ -210,8 +207,8 @@ export default async function LocaleLayout({
   // public, n'en est qu'un produit. 2026-09-11 : corrigé après la bascule
   // des domaines, ce commentaire décrivait encore l'ancienne architecture.
   const organizationDescriptionByLocale: Record<string, string> = {
-    fr: "Sojori est un PMS et un ensemble d'agents qui travaillent sur WhatsApp pour les locations courte durée, les conciergeries, les riads et les hôtels : réservation, service client, opérations, tarification dynamique, modules WhatsApp pour le voyageur, le staff, l'admin et le propriétaire. Sojori propose son propre PMS ou travaille avec celui du client. Basée à Marrakech, Casablanca et Paris, Sojori est pensée pour le Maroc.",
-    en: "Sojori is a PMS and a set of agents that work on WhatsApp for short-term rentals, concierge companies, riads and hotels: booking, guest service, operations, dynamic pricing, and WhatsApp modules for the guest, the staff, the admin and the owner. Sojori offers its own PMS or works with the customer's. Based in Marrakech, Casablanca and Paris, Sojori is built for Morocco.",
+    fr: "Sojori est un logiciel hôtelier qui orchestre l'expérience client sur tout le séjour : PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée et un agent IA par métier. Le PMS Sojori, ou celui de l'établissement. Pour les palaces, resorts, riads premium, hôtels indépendants et locations premium. À chaque étape, une IA prépare et les équipes décident.",
+    en: "Sojori is hotel software that orchestrates the guest experience across the whole stay: PMS, channel manager, restaurant and bar POS, stock, unified inbox and one AI agent per role. The Sojori PMS, or the property's own. For palaces, resorts, premium riads, independent hotels and premium rentals. At every step, an AI prepares and teams decide.",
     es: "Sojori es un PMS y un conjunto de agentes que trabajan en WhatsApp para alquileres de corta estancia, empresas de conserjería, riads y hoteles: reservas, atención al cliente, operaciones, precios dinámicos y módulos de WhatsApp para el huésped, el equipo, el administrador y el propietario. Sojori ofrece su propio PMS o trabaja con el del cliente. Con sede en Marrakech, Casablanca y París, Sojori está pensada para Marruecos.",
     pt: "A Sojori é um PMS e um conjunto de agentes que trabalham no WhatsApp para arrendamentos de curta duração, empresas de concierge, riads e hotéis: reservas, apoio ao cliente, operações, preços dinâmicos e módulos de WhatsApp para o hóspede, a equipa, o administrador e o proprietário. A Sojori oferece o seu próprio PMS ou trabalha com o do cliente. Sediada em Marraquexe, Casablanca e Paris, a Sojori foi pensada para Marrocos.",
     ar: "Sojori نظام إدارة وعدد من الوكلاء يعملون عبر واتساب للإيجار قصير الأجل وشركات الكونسييرج والرياض والفنادق: الحجوزات وخدمة العملاء والعمليات والتسعير الديناميكي ووحدات واتساب للنزيل والفريق والمسؤول والمالك. تقدّم Sojori نظامها الخاص أو تعمل مع نظام العميل. ومقرها مراكش والدار البيضاء وباريس، وقد صُمّمت للمغرب.",
@@ -266,7 +263,7 @@ export default async function LocaleLayout({
     '@type': 'WebSite',
     name: 'Sojori',
     url: SITE_URL,
-    inLanguage: ['fr', 'en', 'es', 'pt', 'ar'],
+    inLanguage: ['fr', 'en'],
     publisher: { '@type': 'Organization', name: 'Sojori', url: SITE_URL },
   };
 

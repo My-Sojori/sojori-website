@@ -53,11 +53,11 @@ function WhatsAppPhone({ title, subtitle, messages, time = "14:32", extra }: Wha
         </div>
 
         {/* WhatsApp Header */}
-        <div style={{background: "#075e54", padding: "14px 14px 12px", display: "flex", alignItems: "center", gap: 10, borderBottom: "1px solid rgba(0,0,0,0.1)"}}>
+        <div style={{background: "#F6F5F1", padding: "14px 14px 12px", display: "flex", alignItems: "center", gap: 10, borderBottom: "1px solid rgba(0,0,0,0.1)"}}>
           <span style={{color: "#fff", fontSize: 18}}>‹</span>
           <div style={{width: 38, height: 38, borderRadius: "50%", background: "linear-gradient(135deg, #f4cf5e, #e6b022)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 15, fontWeight: 700, color: "#1a1408", position: "relative"}}>
             S
-            <span style={{position: "absolute", bottom: 0, right: 0, width: 11, height: 11, borderRadius: "50%", background: "#10b981", border: "2px solid #075e54"}} />
+            <span style={{position: "absolute", bottom: 0, right: 0, width: 11, height: 11, borderRadius: "50%", background: "#E6B022", border: "2px solid #14110A"}} />
           </div>
           <div style={{flex: 1, lineHeight: 1.2}}>
             <div style={{color: "#fff", fontSize: 13.5, fontWeight: 600}}>{title}</div>
@@ -105,7 +105,7 @@ function Bubble({ from, text, time, type = "text", ext, status }: Message) {
     <div style={{
       alignSelf: isUser ? "flex-end" : "flex-start",
       maxWidth: "80%",
-      background: isUser ? "#dcf8c6" : "#fff",
+      background: isUser ? "#FBF1D3" : "#fff",
       borderRadius: isUser ? "13px 13px 2px 13px" : "13px 13px 13px 2px",
       padding: "8px 11px 5px",
       position: "relative",
@@ -149,7 +149,7 @@ function GuestMenuBlock() {
             const menuItem = t.raw(`details.guest.menu.${idx}`) as { key: string; label: string };
             return (
               <div key={key} className="wa-detail-card" style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 14px", background: "rgba(255,255,255,0.02)", border: "1px solid var(--glass-border)", borderRadius: 10 }}>
-                <div className="mono" style={{ fontSize: 12, fontWeight: 700, color: "#25D366", width: 20 }}>{menuItem.key}</div>
+                <div className="mono" style={{ fontSize: 12, fontWeight: 700, color: "#876119", width: 20 }}>{menuItem.key}</div>
                 <div style={{ fontSize: 16 }}><Trait /></div>
                 <div style={{ fontSize: 13.5, color: "var(--text-2)" }}>{menuItem.label}</div>
               </div>
@@ -191,12 +191,12 @@ function GuestMenuBlock() {
                   alignItems: "center",
                   gap: 12,
                   padding: "12px 14px",
-                  background: "rgba(37,211,102,0.07)",
-                  border: "1px solid rgba(37,211,102,0.28)",
+                  background: "rgba(230, 176, 34,0.07)",
+                  border: "1px solid rgba(230, 176, 34,0.28)",
                   borderRadius: 12,
                 }}
               >
-                <div className="mono" style={{ fontSize: 12, fontWeight: 700, color: "#25D366", width: 20 }}>{menuItem.key}</div>
+                <div className="mono" style={{ fontSize: 12, fontWeight: 700, color: "#876119", width: 20 }}>{menuItem.key}</div>
                 <div style={{ fontSize: 16 }}><Trait /></div>
                 <div style={{ fontSize: 13.5, color: "var(--text-2)" }}>{menuItem.label}</div>
               </div>
@@ -287,7 +287,7 @@ function NonGuestDetails({ systemId }: { systemId: "staff" | "admin" | "booking"
             {["T", "D", "R", "M", "V", "L"].map((key, idx) => {
               const menuItem = t.raw(`details.admin.menu.${idx}`) as { key: string; label: string };
               const icons = ["", "", "", "", "", ""];
-              const colors = ["#10b981", "#3b82f6", "#8b5cf6", "#f59e0b", "#f4cf5e", "#ec4899"];
+              const colors = ["#E6B022", "#3b82f6", "#8b5cf6", "#f59e0b", "#f4cf5e", "#ec4899"];
               return (
                 <div key={key} className="wa-detail-card" style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 14px", background: `${colors[idx]}08`, border: `1px solid ${colors[idx]}30`, borderRadius: 10 }}>
                   <div className="mono" style={{ fontSize: 13, fontWeight: 700, color: colors[idx], width: 20 }}>{menuItem.key}</div>
@@ -332,7 +332,7 @@ function NonGuestDetails({ systemId }: { systemId: "staff" | "admin" | "booking"
           {[0, 1, 2, 3, 4, 5].map((idx) => {
             const advantage = t.raw(`details.booking.advantages.${idx}`) as { label: string; detail: string };
             const icons = ["", "", "", "", "", ""];
-            const colors = ["#10b981", "#3b82f6", "#8b5cf6", "#f59e0b", "#ec4899", "#f4cf5e"];
+            const colors = ["#E6B022", "#3b82f6", "#8b5cf6", "#f59e0b", "#ec4899", "#f4cf5e"];
             return (
               <div key={idx} className="wa-detail-card" style={{ display: "flex", gap: 12, padding: "12px 14px", background: `${colors[idx]}08`, border: `1px solid ${colors[idx]}30`, borderRadius: 10 }}>
                 <div style={{ fontSize: 18 }}><Trait /></div>
@@ -377,7 +377,7 @@ export default function WhatsAppPage() {
       label: t("systems.guest.label"),
       badge: t("systems.guest.badge"),
       icon: "",
-      color: "#25D366",
+      color: "#876119",
       stat: t("systems.guest.stat")
     },
     {
@@ -385,7 +385,7 @@ export default function WhatsAppPage() {
       label: t("systems.staff.label"),
       badge: t("systems.staff.badge"),
       icon: "",
-      color: "#34d399",
+      color: "#876119",
       stat: t("systems.staff.stat")
     },
     {
@@ -726,7 +726,7 @@ export default function WhatsAppPage() {
                 padding: "20px 32px 40px",
                 borderTop: sectionIdx === 0 ? "1px solid var(--glass-border)" : "1px solid var(--glass-border)",
                 background: sid === "guest"
-                  ? "linear-gradient(180deg, rgba(37,211,102,0.04), transparent 55%)"
+                  ? "linear-gradient(180deg, rgba(230, 176, 34,0.04), transparent 55%)"
                   : sectionIdx % 2 === 1
                     ? "linear-gradient(180deg, transparent, rgba(139,92,246,0.03) 45%, transparent)"
                     : undefined,
@@ -802,7 +802,7 @@ export default function WhatsAppPage() {
             }}>
               {[0, 1, 2, 3].map(caseIdx => {
                 const useCase = t.raw(`useCases.cases.${caseIdx}`);
-                const colors = ["#25D366", "#3b82f6", "#f59e0b", "#10b981"];
+                const colors = ["#E6B022", "#3b82f6", "#f59e0b", "#E6B022"];
                 return (
                   <div key={caseIdx} className="glass" style={{padding: 24, borderRadius: 14, border: `1px solid ${colors[caseIdx]}30`}}>
                     <div style={{fontSize: 18, fontWeight: 700, marginBottom: 16, color: "var(--text-1)"}}>{useCase.title}</div>
@@ -856,7 +856,7 @@ export default function WhatsAppPage() {
                   left: "5%",
                   right: "5%",
                   height: 3,
-                  background: "linear-gradient(90deg, #FF5A5F, #8b5cf6, #25D366, #f4cf5e, #06b6d4, #8b5cf6, #FF5A5F)",
+                  background: "linear-gradient(90deg, #FF5A5F, #8b5cf6, #E6B022, #f4cf5e, #06b6d4, #8b5cf6, #FF5A5F)",
                   opacity: 0.35,
                   borderRadius: 2,
                   pointerEvents: "none",
@@ -866,7 +866,7 @@ export default function WhatsAppPage() {
               <ScrollPaginationDots itemCount={7} gap={10} peekCarousel className="sj-peek-sm wa-fullcycle-steps">
                 {[0, 1, 2, 3, 4, 5, 6].map(idx => {
                   const step = t.raw(`fullCycle.steps.${idx}`);
-                  const colors = ["#FF5A5F", "#8b5cf6", "#25D366", "#f4cf5e", "#06b6d4", "#8b5cf6", "#FF5A5F"];
+                  const colors = ["#FF5A5F", "#8b5cf6", "#E6B022", "#f4cf5e", "#06b6d4", "#8b5cf6", "#FF5A5F"];
                   const icons = ["", "", "", "", "", "", ""];
                   return (
                     <div key={idx} data-carousel-slide style={{position: "relative", zIndex: 1, flexShrink: 0}}>

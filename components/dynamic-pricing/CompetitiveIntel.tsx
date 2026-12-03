@@ -86,7 +86,7 @@ export function CompetitiveIntel() {
               <div className="comp-metrics" style={{ marginBottom: 20, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
                 <div style={{ padding: 16, background: 'rgba(255,255,255,0.03)', borderRadius: 8 }}>
                   <div style={{ fontSize: 11, color: 'var(--text-3)', marginBottom: 4 }}>{t('avgCompADR')}</div>
-                  <div style={{ fontSize: 24, fontWeight: 700, color: '#e6b022', fontFamily: 'var(--font-mono)' }}>
+                  <div style={{ fontSize: 24, fontWeight: 700, color: '#876119', fontFamily: 'var(--font-mono)' }}>
                     {avgCompAdr} MAD
                   </div>
                 </div>
@@ -124,7 +124,7 @@ export function CompetitiveIntel() {
                       </div>
                       <div style={{ textAlign: 'right' }}>
                         <div style={{ color: 'var(--text-3)', fontSize: 10, marginBottom: 2 }}>OCC</div>
-                        <div style={{ fontWeight: 600, color: comp.occ > avgCompOcc ? '#10b981' : '#f59e0b' }}>
+                        <div style={{ fontWeight: 600, color: comp.occ > avgCompOcc ? '#E6B022' : '#f59e0b' }}>
                           {comp.occ}%
                         </div>
                       </div>
@@ -142,10 +142,10 @@ export function CompetitiveIntel() {
                 </div>
 
                 <div style={{ display: 'grid', gap: 14 }}>
-                  <div style={{ padding: 14, background: 'rgba(34,197,94,0.08)', border: '1px solid rgba(34,197,94,0.25)', borderRadius: 8 }}>
+                  <div style={{ padding: 14, background: 'rgba(230, 176, 34,0.08)', border: '1px solid rgba(230, 176, 34,0.25)', borderRadius: 8 }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, flexWrap: 'wrap', gap: 8 }}>
                       <span style={{ fontSize: 13, fontWeight: 500 }}>{t('adrPosition')}</span>
-                      <span style={{ fontSize: 18, fontWeight: 700, color: '#10b981' }}>+8%</span>
+                      <span style={{ fontSize: 18, fontWeight: 700, color: '#876119' }}>+8%</span>
                     </div>
                     <div style={{ fontSize: 11, color: 'var(--text-3)' }}>
                       {t('adrAboveMarket')}
@@ -155,7 +155,7 @@ export function CompetitiveIntel() {
                   <div style={{ padding: 14, background: 'rgba(230,176,34,0.08)', border: '1px solid rgba(230,176,34,0.25)', borderRadius: 8 }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, flexWrap: 'wrap', gap: 8 }}>
                       <span style={{ fontSize: 13, fontWeight: 500 }}>{t('occPosition')}</span>
-                      <span style={{ fontSize: 18, fontWeight: 700, color: '#e6b022' }}>-3%</span>
+                      <span style={{ fontSize: 18, fontWeight: 700, color: '#876119' }}>-3%</span>
                     </div>
                     <div style={{ fontSize: 11, color: 'var(--text-3)' }}>
                       {t('occBelowMarket')}

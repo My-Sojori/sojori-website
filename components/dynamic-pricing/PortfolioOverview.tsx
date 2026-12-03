@@ -47,7 +47,7 @@ export function PortfolioOverview() {
 
   const portfolioListings = [
     { name: 'Riad Atlas Prestige', city: 'Marrakech', zone: 'Hivernage', adr: 1450, occ: 58, revenue: 42300, color: '#ef4444' },
-    { name: 'Villa Jardin Secret', city: 'Marrakech', zone: 'Palmeraie', adr: 2100, occ: 51, revenue: 53900, color: '#10b981' },
+    { name: 'Villa Jardin Secret', city: 'Marrakech', zone: 'Palmeraie', adr: 2100, occ: 51, revenue: 53900, color: '#876119' },
     { name: 'Hôtel Tafoukt', city: 'Agadir', zone: 'Front de mer', adr: 1150, occ: 72, revenue: 57400, color: '#3b82f6' },
     { name: 'Maison d’hôtes Kasbah', city: 'Rabat', zone: 'Oudayas', adr: 860, occ: 68, revenue: 40700, color: '#a78bfa' },
     { name: 'Dar Gueliz Moderne', city: 'Marrakech', zone: 'Gueliz', adr: 980, occ: 45, revenue: 19800, color: '#f59e0b' },
@@ -81,9 +81,9 @@ export function PortfolioOverview() {
               <div style={{ fontSize: 11, color: 'var(--text-3)', marginTop: 4 }}>2 {t('cities')}</div>
             </div>
 
-            <div className="card" style={{ padding: 20, background: 'rgba(34,197,94,0.08)', border: '1px solid rgba(34,197,94,0.25)' }}>
+            <div className="card" style={{ padding: 20, background: 'rgba(230, 176, 34,0.08)', border: '1px solid rgba(230, 176, 34,0.25)' }}>
               <div style={{ fontSize: 11, color: 'var(--text-3)', marginBottom: 4 }}>{t('ttmRevenue')}</div>
-              <div style={{ fontSize: 32, fontWeight: 700, color: '#10b981', fontFamily: 'var(--font-mono)' }}>
+              <div style={{ fontSize: 32, fontWeight: 700, color: '#876119', fontFamily: 'var(--font-mono)' }}>
                 {Math.round(totalRevenue / 1000)}k
               </div>
               <div style={{ fontSize: 11, color: 'var(--text-3)', marginTop: 4 }}>{t('trailing12months')}</div>
@@ -91,7 +91,7 @@ export function PortfolioOverview() {
 
             <div className="card" style={{ padding: 20, background: 'rgba(230,176,34,0.08)', border: '1px solid rgba(230,176,34,0.25)' }}>
               <div style={{ fontSize: 11, color: 'var(--text-3)', marginBottom: 4 }}>{t('avgOccupancy')}</div>
-              <div style={{ fontSize: 32, fontWeight: 700, color: '#e6b022' }}>{avgOccupancy}%</div>
+              <div style={{ fontSize: 32, fontWeight: 700, color: '#876119' }}>{avgOccupancy}%</div>
               <div style={{ fontSize: 11, color: 'var(--text-3)', marginTop: 4 }}>{t('acrossPortfolio')}</div>
             </div>
           </div>
@@ -152,7 +152,7 @@ export function PortfolioOverview() {
                         {listing.revenue.toLocaleString()}
                       </td>
                       <td style={{ padding: 16, textAlign: 'center' }}>
-                        <div style={{ display: 'inline-block', padding: '4px 10px', borderRadius: 20, background: 'rgba(34,197,94,0.15)', color: '#10b981', fontSize: 11, fontWeight: 600, whiteSpace: 'nowrap' }}>
+                        <div style={{ display: 'inline-block', padding: '4px 10px', borderRadius: 20, background: 'rgba(230, 176, 34,0.15)', color: '#876119', fontSize: 11, fontWeight: 600, whiteSpace: 'nowrap' }}>
                           ● {t('active')}
                         </div>
                       </td>

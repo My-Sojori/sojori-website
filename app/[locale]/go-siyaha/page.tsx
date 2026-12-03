@@ -118,17 +118,17 @@ export default async function GoSiyahaPage({ params }: { params: Promise<{ local
             <div style={{ marginTop: 28, fontSize: 14, color: 'var(--text-3)', lineHeight: 1.9 }}>
               <br />
               {tb('k035')}{' '}
-              <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k036')}</Link>
+              <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k036')}</Link>
               {tb('k037')}{' '}
-              <Link href={'/pms-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k038')}</Link>
+              <Link href={'/pms-marrakech' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k038')}</Link>
               {' · '}
-              <Link href={'/pms-casablanca' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k039')}</Link>
+              <Link href={'/pms-casablanca' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k039')}</Link>
               {' · '}
-              <Link href={'/pms-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k040')}</Link>
+              <Link href={'/pms-rabat' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k040')}</Link>
               {' · '}
-              <Link href={'/pms-tanger' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k041')}</Link>
+              <Link href={'/pms-tanger' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k041')}</Link>
               {' · '}
-              <Link href={'/pms-agadir' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k042')}</Link>
+              <Link href={'/pms-agadir' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k042')}</Link>
             </div>
           </div>
         </section>

@@ -25,7 +25,7 @@ function WhatsAppPhone({ tab, t }: { tab: string; t: any }) {
         </div>
         {/* WhatsApp Header */}
         <div style={{ background: "#202c33", padding: "12px 16px", display: "flex", alignItems: "center", gap: 12, borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
-          <div style={{ width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #25D366, #128C7E)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18, fontWeight: 700, color: "#fff" }}>S</div>
+          <div style={{ width: 40, height: 40, borderRadius: "50%", background: "linear-gradient(135deg, #E6B022, #B8881A)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18, fontWeight: 700, color: "#fff" }}>S</div>
           <div style={{ flex: 1 }}>
             <div style={{ fontSize: 15, fontWeight: 600, color: "#fff" }}>{t("phone.header.name")}</div>
             <div style={{ fontSize: 11, color: "#aab8c0" }}>{t("phone.header.status")}</div>
@@ -51,7 +51,7 @@ function WhatsAppPhone({ tab, t }: { tab: string; t: any }) {
                 <div style={{ background: "#202c33", borderRadius: "0 12px 12px 12px", padding: "12px", maxWidth: "90%", display: "inline-block" }}>
                   <div style={{ background: "#2a3942", borderRadius: 8, padding: 12, marginBottom: 8 }}>
                     <div style={{ fontSize: 11, color: "#aab8c0", fontWeight: 700, letterSpacing: 0.5 }}>{t("phone.home.doorCode")}</div>
-                    <div style={{ fontSize: 24, fontWeight: 700, color: "#25D366", marginTop: 4, fontFamily: "Geist Mono" }}>{t("phone.home.doorCodeValue")}</div>
+                    <div style={{ fontSize: 24, fontWeight: 700, color: "#E6B022", marginTop: 4, fontFamily: "Geist Mono" }}>{t("phone.home.doorCodeValue")}</div>
                   </div>
                   <div style={{ background: "#2a3942", borderRadius: 8, padding: 12 }}>
                     <div style={{ fontSize: 11, color: "#aab8c0", fontWeight: 700, letterSpacing: 0.5 }}>{t("phone.home.wifi")}</div>
@@ -112,7 +112,7 @@ function WhatsAppPhone({ tab, t }: { tab: string; t: any }) {
                     <div key={r.title} style={{ background: "#2a3942", borderRadius: 8, padding: 10, marginBottom: 6 }}>
                       <div style={{ fontSize: 11, color: "#aab8c0" }}>{r.d}</div>
                       <div style={{ fontSize: 13, fontWeight: 600, color: "#e9edef", marginTop: 2 }}>{r.title}</div>
-                      <div style={{ fontSize: 11, color: "#25D366", marginTop: 2 }}>{r.s}</div>
+                      <div style={{ fontSize: 11, color: "#E6B022", marginTop: 2 }}>{r.s}</div>
                     </div>
                   ))}
                   <div style={{ fontSize: 10, color: "#aab8c0", marginTop: 8, textAlign: "right" }}>14:25</div>
@@ -146,7 +146,7 @@ function WhatsAppPhone({ tab, t }: { tab: string; t: any }) {
         {/* WhatsApp Input */}
         <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, background: "#202c33", padding: "8px 12px 22px", display: "flex", gap: 8, alignItems: "center" }}>
           <div style={{ flex: 1, background: "#2a3942", borderRadius: 20, padding: "8px 14px", fontSize: 13, color: "#aab8c0" }}>{t("phone.input")}</div>
-          <div style={{ width: 40, height: 40, borderRadius: "50%", background: "#25D366", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18 }}></div>
+          <div style={{ width: 40, height: 40, borderRadius: "50%", background: "#E6B022", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18 }}></div>
         </div>
       </div>
     </div>
@@ -216,7 +216,7 @@ export default function GuestExperiencePage() {
           <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "380px 1fr", gap: 60, alignItems: "center" }}>
             <div style={{ display: "flex", justifyContent: "center" }}><WhatsAppPhone tab={tab} t={t} /></div>
             <div>
-              <div style={{ fontSize: 11, color: "#f4cf5e", fontWeight: 700, letterSpacing: 1.5, fontFamily: "Geist Mono", marginBottom: 14 }}>{t("interactive.badge")}</div>
+              <div style={{ fontSize: 11, color: "#876119", fontWeight: 700, letterSpacing: 1.5, fontFamily: "Geist Mono", marginBottom: 14 }}>{t("interactive.badge")}</div>
               <h2 style={{ fontSize: 36, marginBottom: 18, letterSpacing: "-0.02em" }}>
                 {t("interactive.title").split("100%")[0]}
                 <span className="gradient-text">100% WhatsApp.</span>

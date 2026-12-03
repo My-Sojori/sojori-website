@@ -35,9 +35,9 @@ export function PropertyTable() {
             <div style={{fontFamily: "Geist Mono", fontWeight: 600}}>{p.rev}</div>
             <div style={{fontFamily: "Geist Mono", color: "var(--text-2)"}}>{p.occ}</div>
             <div style={{fontFamily: "Geist Mono", color: "var(--text-2)"}}>{p.adr}</div>
-            <div style={{fontFamily: "Geist Mono", color: "#f4cf5e", fontWeight: 600}}>{p.revpar}</div>
-            <div style={{color: "#fbbf24"}}>{p.rating}★</div>
-            <div style={{color: "#10b981", fontFamily: "Geist Mono", fontWeight: 600, fontSize: 12}}>{p.delta}</div>
+            <div style={{fontFamily: "Geist Mono", color: "#876119", fontWeight: 600}}>{p.revpar}</div>
+            <div style={{color: "#876119"}}>{p.rating}★</div>
+            <div style={{color: "#876119", fontFamily: "Geist Mono", fontWeight: 600, fontSize: 12}}>{p.delta}</div>
           </div>
         ))}
       </div>

@@ -8,7 +8,7 @@ import { TYPE_COLORS, resolveEvent } from '@/lib/journey-data';
 function StatusPill({ status, children }: { status: EventStatus; children: React.ReactNode }) {
   const styles: Record<EventStatus, { bg: string; border: string; color: string; shadow: string }> = {
     pending:   { bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.35)', color: '#d97706', shadow: '#f59e0b' },
-    completed: { bg: 'rgba(16,185,129,0.12)', border: 'rgba(16,185,129,0.35)', color: '#047857', shadow: '#10b981' },
+    completed: { bg: 'rgba(230, 176, 34,0.12)', border: 'rgba(230, 176, 34,0.35)', color: '#047857', shadow: '#E6B022' },
     info:      { bg: 'rgba(59,130,246,0.12)', border: 'rgba(59,130,246,0.35)', color: '#1e40af', shadow: '#3b82f6' },
     late:      { bg: 'rgba(239,68,68,0.12)', border: 'rgba(239,68,68,0.35)', color: '#b91c1c', shadow: '#ef4444' },
     soon:      { bg: 'rgba(250,204,21,0.12)', border: 'rgba(250,204,21,0.35)', color: '#a16207', shadow: '#facc15' },
@@ -58,7 +58,7 @@ function Confetti({ active }: { active: boolean }) {
     i,
     angle: (i / 18) * Math.PI * 2,
     dist: 40 + Math.random() * 30,
-    color: ['#8b5cf6', '#06b6d4', '#10b981', '#f59e0b', '#ec4899'][i % 5],
+    color: ['#8b5cf6', '#06b6d4', '#E6B022', '#f59e0b', '#ec4899'][i % 5],
     size: 4 + Math.random() * 4,
     delay: Math.random() * 0.2,
   })), []);

@@ -133,7 +133,7 @@ function HubAnimation() {
             return (
               <div key={ota.n} style={{
                 position: 'absolute', left: x, top: y, width: 100, height: 36,
-                borderRadius: 8, background: 'rgba(20,20,28,0.9)', backdropFilter: 'blur(10px)',
+                borderRadius: 8, background: '#F6F5F1', backdropFilter: 'blur(10px)',
                 border: '1px solid rgba(255,255,255,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontSize: 11, fontWeight: 600, color: '#fff', boxShadow: `0 4px 14px ${ota.c}33`,
               }}>
@@ -219,7 +219,7 @@ export default function ChannelManagerPageClient() {
         <section style={{ padding: '20px 32px 100px' }}>
           <div style={{ maxWidth: 1200, margin: '0 auto' }}>
             <div className="uppercase-sm" style={{ color: 'var(--text-3)', textAlign: 'center', marginBottom: 12 }}>{tb('k020')}</div>
-            <div style={{ fontSize: 32, fontWeight: 700, letterSpacing: '-0.02em', textAlign: 'center', maxWidth: 700, margin: '0 auto 40px' }}>{tb('k021')}<span style={{ color: '#f4cf5e' }}>{tb('k022')}</span></div>
+            <div style={{ fontSize: 32, fontWeight: 700, letterSpacing: '-0.02em', textAlign: 'center', maxWidth: 700, margin: '0 auto 40px' }}>{tb('k021')}<span style={{ color: '#876119' }}>{tb('k022')}</span></div>
             <HubAnimation />
           </div>
         </section>
@@ -249,7 +249,7 @@ export default function ChannelManagerPageClient() {
 
         <InFlow
           domain={tb('k026')}
-          domainColor="#10b981"
+          domainColor="#E6B022"
           self={tb('k027')}
           upstream={[{ label: tb('k028'), href: '/pms' }, { label: tb('k029'), href: '/dynamic-pricing' }, { label: tb('k030'), href: '/teamflow' }]}
           downstream={[{ label: tb('k031'), href: '/pms' }, { label: tb('k032'), href: '/analytics' }, { label: tb('k033'), href: '/guest-experience' }]}

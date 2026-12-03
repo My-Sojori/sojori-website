@@ -151,7 +151,7 @@ function CommandeContent() {
             </p>
 
             <div style={carte}>
-              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#a8a29e', margin: '0 0 14px' }}>
+              <h2 style={{ fontSize: 13, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#6E695F', margin: '0 0 14px' }}>
                 Ce qui change
               </h2>
               <ul style={{ margin: '0 0 14px', paddingLeft: 20 }}>
@@ -187,8 +187,8 @@ function CommandeContent() {
             </div>
 
             {cmd.statut === 'acceptee' ? (
-              <div style={{ ...carte, background: '#f0f9f7', borderColor: '#1e5b57' }}>
-                <p style={{ fontSize: 16, fontWeight: 700, color: '#1e5b57', margin: 0 }}>
+              <div style={{ ...carte, background: '#f0f9f7', borderColor: '#876119' }}>
+                <p style={{ fontSize: 16, fontWeight: 700, color: '#876119', margin: 0 }}>
                   Acceptée{cmd.accepteePar ? ` par ${cmd.accepteePar}` : ''}
                   {cmd.accepteeLe ? `, le ${jour(cmd.accepteeLe)}` : ''}. Merci.
                 </p>

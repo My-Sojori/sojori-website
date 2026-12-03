@@ -170,23 +170,23 @@ export default async function ComparatifPmsMarocPage({ params }: { params: Promi
             </div>
             <div style={{ marginTop: 28, fontSize: 14, color: 'var(--text-3)', lineHeight: 1.9 }}>
               {tb('k030')}{' '}
-              <Link href={'/go-siyaha' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k031')}</Link>
+              <Link href={'/go-siyaha' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k031')}</Link>
               {' · '}
-              <Link href={'/pms' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>{tb('k032')}</Link>
+              <Link href={'/pms' as const} style={{ color: '#876119', textDecoration: 'none' }}>{tb('k032')}</Link>
               <br />
               <br />
               {tb('k033')}{' '}
-              <Link href={'/orchestration' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>{tb('k034')}</Link>
+              <Link href={'/orchestration' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>{tb('k034')}</Link>
               {tb('k035')}{' '}
-              <Link href={'/pms-marrakech' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Marrakech</Link>
+              <Link href={'/pms-marrakech' as const} style={{ color: '#876119', textDecoration: 'none' }}>Marrakech</Link>
               {' · '}
-              <Link href={'/pms-casablanca' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Casablanca</Link>
+              <Link href={'/pms-casablanca' as const} style={{ color: '#876119', textDecoration: 'none' }}>Casablanca</Link>
               {' · '}
-              <Link href={'/pms-rabat' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Rabat</Link>
+              <Link href={'/pms-rabat' as const} style={{ color: '#876119', textDecoration: 'none' }}>Rabat</Link>
               {' · '}
-              <Link href={'/pms-tanger' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Tanger</Link>
+              <Link href={'/pms-tanger' as const} style={{ color: '#876119', textDecoration: 'none' }}>Tanger</Link>
               {' · '}
-              <Link href={'/pms-agadir' as const} style={{ color: '#f4cf5e', textDecoration: 'none' }}>Agadir</Link>
+              <Link href={'/pms-agadir' as const} style={{ color: '#876119', textDecoration: 'none' }}>Agadir</Link>
             </div>
           </div>
         </section>

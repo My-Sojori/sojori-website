@@ -107,7 +107,7 @@ export default async function McpPage({ params }: { params: Promise<{ locale: st
           <div style={{ maxWidth: 1080, margin: '0 auto' }}>
             <div className="mcp-split">
               <div>
-                <div className="uppercase-sm" style={{ color: '#10b981', marginBottom: 16 }}>{tb('k017')}</div>
+                <div className="uppercase-sm" style={{ color: '#876119', marginBottom: 16 }}>{tb('k017')}</div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
                   {EXPOSED.map(x => (
                     <div key={x.t} className="card" style={{ padding: 18 }}>
@@ -119,7 +119,7 @@ export default async function McpPage({ params }: { params: Promise<{ locale: st
               </div>
 
               <div>
-                <div className="uppercase-sm" style={{ color: '#f4cf5e', marginBottom: 16 }}>{tb('k018')}</div>
+                <div className="uppercase-sm" style={{ color: '#876119', marginBottom: 16 }}>{tb('k018')}</div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
                   {NEVER_EXPOSED.map(x => (
                     <div
@@ -158,7 +158,7 @@ export default async function McpPage({ params }: { params: Promise<{ locale: st
                 {tb('k020')}</div>
               <p style={{ fontSize: 14, color: 'var(--text-2)', lineHeight: 1.65, margin: 0 }}>
                 {tb('k021')}{' '}
-                <Link href="/orchestration" style={{ color: '#f4cf5e' }}>{tb('k022')}</Link>{tb('k023')}</p>
+                <Link href="/orchestration" style={{ color: '#876119' }}>{tb('k022')}</Link>{tb('k023')}</p>
             </div>
           </div>
         </section>

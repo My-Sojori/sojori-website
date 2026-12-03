@@ -61,6 +61,8 @@ export const routing = defineRouting({
     '/alternative-welcomax': '/alternative-welcomax',
     '/comparatif-pms-maroc': '/comparatif-pms-maroc',
     '/orchestration': '/orchestration',
+    '/plateforme': '/plateforme',
+    '/etablissements': '/etablissements',
     '/mcp': '/mcp',
     '/preparer': '/preparer',
     '/terms': '/terms',

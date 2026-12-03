@@ -1,6 +1,6 @@
 import { SITE_URL } from '@/lib/siteUrl';
 import type { MetadataRoute } from 'next';
-import { routing } from '@/i18n/routing';
+import { LANGUES_CLAIRES, PAGES_CLAIRES } from '@/lib/site/langues';
 
 const PATHS = [
   '/',
@@ -74,7 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
   const entries: MetadataRoute.Sitemap = [];
 
-  for (const locale of routing.locales) {
+  // Français et anglais seulement : es, pt et ar renvoient vers l'anglais (301, next.config.ts).
+  for (const locale of LANGUES_CLAIRES) {
     for (const path of PATHS) {
       const suffix = path === '/' ? '' : path;
       entries.push({
@@ -83,6 +84,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: 'weekly',
         priority: path === '/' ? 1 : path === '/offre' || path === '/demo' ? 0.95 : 0.85,
       });
+    }
+  }
+
+  // Pages claires (refonte de décembre 2026) : seulement dans les langues traduites.
+  for (const locale of LANGUES_CLAIRES) {
+    for (const path of PAGES_CLAIRES) {
+      entries.push({ url: `${baseUrl}/${locale}${path}`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 });
     }
   }
 

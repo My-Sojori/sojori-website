@@ -92,7 +92,7 @@ export default async function PMSPage() {
             </p>
             <p style={{ fontSize: 14, color: 'var(--text-3)', lineHeight: 1.9, marginBottom: 20 }}>
               Vous comparez plusieurs solutions ?{' '}
-              <Link href={'/comparatif-pms-maroc' as const} style={{ color: '#f4cf5e', textDecoration: 'none', fontWeight: 600 }}>Voir le comparatif des PMS au Maroc</Link>
+              <Link href={'/comparatif-pms-maroc' as const} style={{ color: '#876119', textDecoration: 'none', fontWeight: 600 }}>Voir le comparatif des PMS au Maroc</Link>
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 12 }}>
               {[

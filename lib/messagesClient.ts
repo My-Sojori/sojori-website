@@ -18,6 +18,9 @@ export function messagesClient<T extends Arbre>(m: T): T {
   const o: Arbre = { ...m };
   delete o.seoPages;
   delete o.metadata;
+  // Pages claires : rendues côté serveur, les composants client reçoivent leurs textes en props. Seuls l'en-tête et le pied
+  // de page (aussi rendus par les anciennes pages, parfois depuis un composant client) restent envoyés au navigateur.
+  if (o.site) o.site = garder(o.site, ['nav', 'footer']);
   if (o.pageBodies) o.pageBodies = garder(o.pageBodies, PAGES_CLIENT);
   if (o.faqPages) o.faqPages = garder(o.faqPages, ['title', ...PAGES_CLIENT]);
   const r = o.refonte as Arbre | undefined;

@@ -1,0 +1,1806 @@
+{
+  "nav": {
+    "main": "Main navigation",
+    "homeAria": "Sojori, home",
+    "skip": "Skip to content",
+    "who": "Who Sojori is for",
+    "solutions": "Our solutions",
+    "clients": "Clients",
+    "demo": "Private demo",
+    "whoItems": [
+      {
+        "id": "palaces",
+        "titre": "Palaces and luxury hotels",
+        "texte": "Every service keeps its signature"
+      },
+      {
+        "id": "resorts",
+        "titre": "Resorts",
+        "texte": "Many venues, one stay"
+      },
+      {
+        "id": "riads",
+        "titre": "Premium riads",
+        "texte": "A small team, a constant presence"
+      },
+      {
+        "id": "autres",
+        "titre": "Other properties",
+        "texte": "Independent hotels and premium rentals"
+      }
+    ],
+    "solGroupes": [
+      {
+        "titre": "The foundation",
+        "liens": [
+          {
+            "ancre": "pms",
+            "texte": "Hotel PMS"
+          },
+          {
+            "ancre": "channel-manager",
+            "texte": "Channel manager"
+          },
+          {
+            "ancre": "site-reservation",
+            "texte": "Website and direct booking"
+          },
+          {
+            "ancre": "bornes",
+            "texte": "Check-in kiosks"
+          },
+          {
+            "ancre": "votre-pms",
+            "texte": "On your current PMS"
+          }
+        ]
+      },
+      {
+        "titre": "Food & beverage",
+        "liens": [
+          {
+            "ancre": "caisse",
+            "texte": "Restaurant and bar POS"
+          },
+          {
+            "ancre": "stocks",
+            "texte": "Stock and inventory"
+          }
+        ]
+      },
+      {
+        "titre": "Guest relations",
+        "liens": [
+          {
+            "ancre": "boite",
+            "texte": "Unified inbox"
+          },
+          {
+            "ancre": "whatsapp",
+            "texte": "The hotel’s WhatsApp"
+          },
+          {
+            "ancre": "paiements",
+            "texte": "Payments in the conversation"
+          }
+        ]
+      },
+      {
+        "titre": "Intelligence",
+        "liens": [
+          {
+            "ancre": "agents",
+            "texte": "AI agents"
+          },
+          {
+            "ancre": "controle",
+            "texte": "Auto or manual: you decide"
+          },
+          {
+            "ancre": "tarification",
+            "texte": "Dynamic pricing"
+          }
+        ]
+      },
+      {
+        "titre": "Teams and management",
+        "liens": [
+          {
+            "ancre": "etages-maintenance",
+            "texte": "Housekeeping and maintenance"
+          },
+          {
+            "ancre": "tableau-financier",
+            "texte": "Financial dashboard"
+          },
+          {
+            "ancre": "offre",
+            "texte": "Your offer"
+          }
+        ]
+      }
+    ],
+    "solTout": {
+      "titre": "The whole platform",
+      "texte": "The Sojori PMS, or yours"
+    }
+  },
+  "footer": {
+    "tagline": "Hotel software · PMS, restaurant POS, AI agents"
+  },
+  "commun": {
+    "demander": "Request a private demo",
+    "ia": "AI",
+    "equipe": "Your team",
+    "resultat": "Outcome",
+    "salon": "Enter the private salon",
+    "illustratif": "Illustrative example."
+  },
+  "accueil": {
+    "meta": {
+      "title": "Sojori — Your art of hospitality, orchestrated at every moment of the stay",
+      "description": "Hotel software for palaces, resorts and riads: booking, welcome, services, restaurant and billing connected in a single thread. An AI in every role, your teams decide."
+    },
+    "hero": {
+      "surtitre": "Hotel software · Palaces, resorts and riads",
+      "titre": "Your art of hospitality, orchestrated at every moment of the stay.",
+      "texte": "Sojori is hotel software: it connects booking, welcome, services, restaurant and billing in a single thread. At every step, an AI prepares and your teams decide.",
+      "legende": [
+        {
+          "tag": "ia",
+          "label": "AI",
+          "texte": "prepares, replies and passes on, following your rules"
+        },
+        {
+          "tag": "equipe",
+          "label": "Your team",
+          "texte": "adjusts, approves, takes over and welcomes"
+        },
+        {
+          "tag": "sojori",
+          "label": "Sojori connects",
+          "texte": "PMS, messages, restaurant and payments connected to the same stay"
+        }
+      ],
+      "etages": "Open the hotel’s floors",
+      "pile": "PMS · Restaurant POS · AI agents, in one software",
+      "videoAria": "Illustrative video: a family expected at the hotel. When stopped, a photo of a concierge welcoming a couple.",
+      "videoLegende": "Illustrative video · Guest experience",
+      "lire": "Play the video",
+      "arreter": "Stop the video"
+    },
+    "generations": {
+      "surtitre": "Next-generation hotel software",
+      "titre": "Hotel software has come a long way.",
+      "items": [
+        {
+          "k": "1st generation",
+          "titre": "Simple tools",
+          "texte": "Ledger, spreadsheet, phone. Teams do all the work by hand."
+        },
+        {
+          "k": "2nd generation",
+          "titre": "Better tools",
+          "texte": "PMS, channel manager, POS: software that helps teams, but that they still have to feed and connect together."
+        },
+        {
+          "k": "New generation · Sojori",
+          "titre": "AI does the tasks. Your teams host.",
+          "texte": "One platform for the whole hotel, with an AI agent in every role. Your teams decide and focus on guests."
+        }
+      ],
+      "avant": "Teams do everything",
+      "apres": "Teams welcome guests"
+    },
+    "etages": {
+      "surtitre": "An AI in every hotel role",
+      "titre": "Intelligence on every floor. Your teams too.",
+      "texte": "Marketing, sales, reservations, front desk, housekeeping, restaurant, finance. Open a floor: see what the AI prepares there and what your team decides.",
+      "etage": "Floor",
+      "liste": [
+        {
+          "n": 7,
+          "nom": "Marketing",
+          "dedans": "The offer awaits your approval",
+          "titre": "Launch an offer without waiting for an agency",
+          "moment": "A quiet period is coming and you want to fill the calendar.",
+          "ia": "Builds the offer page in your colours and prepares messages for your past guests.",
+          "equipe": "Reviews, adjusts and approves going live.",
+          "res": "Each campaign is matched to the bookings it brings."
+        },
+        {
+          "n": 6,
+          "nom": "Sales",
+          "dedans": "The seminar quote is ready",
+          "titre": "Every group request has a next step",
+          "moment": "A company asks for rooms and a meeting room for a seminar.",
+          "ia": "Finds prospects, runs the pipeline, prepares the quote and the contract.",
+          "equipe": "Sets the price, negotiates and approves sending.",
+          "res": "Payment is collected and the rooms are blocked."
+        },
+        {
+          "n": 5,
+          "nom": "Reservations and platforms",
+          "dedans": "Booking, Expedia: every message gets its answer",
+          "titre": "No Booking or Expedia message goes unanswered",
+          "moment": "Platforms expect a fast reply, day and night.",
+          "ia": "Replies to travellers on time and proposes daily rates based on demand.",
+          "equipe": "Handles special cases and approves sensitive rates.",
+          "res": "No forgotten follow-up, channels always in sync."
+        },
+        {
+          "n": 4,
+          "nom": "Front desk and concierge",
+          "dedans": "The reply awaits approval",
+          "titre": "The concierge keeps control of every word",
+          "moment": "A couple says they will arrive around 10 pm and asks if they can still have dinner.",
+          "ia": "Finds the stay and prepares the reply.",
+          "equipe": "The concierge checks with the restaurant, adjusts and confirms the table.",
+          "res": "The guest feels expected before even arriving."
+        },
+        {
+          "n": 3,
+          "nom": "Housekeeping",
+          "dedans": "The task goes to the head housekeeper",
+          "titre": "The guest’s request becomes a task, on the right floor",
+          "moment": "A baby cot is requested from a Booking.com reservation.",
+          "ia": "Confirms, creates the task with the room already identified, and reschedules the day if someone is absent.",
+          "equipe": "The head housekeeper sets up the cot and sends a photo.",
+          "res": "The front desk sees it is done before arrival."
+        },
+        {
+          "n": 2,
+          "nom": "Restaurant and bar",
+          "dedans": "The order is in the kitchen",
+          "titre": "From service to room bill, in one gesture",
+          "moment": "The couple dines on the terrace and wants to charge it to their room.",
+          "ia": "Sends the order to the kitchen as soon as it is taken and follows the service.",
+          "equipe": "The maître d’ welcomes them, the waiter charges the bill to the room.",
+          "res": "Dinner appears on the stay’s bill."
+        },
+        {
+          "n": 1,
+          "nom": "Finance and stock",
+          "dedans": "Stock and sales are reconciled",
+          "titre": "Discrepancies are visible before closing",
+          "moment": "Every night, the day has to add up.",
+          "ia": "Reconciles stock and sales dish by dish, and flags discrepancies.",
+          "equipe": "Checks the discrepancies and closes.",
+          "res": "An accurate bill at check-out, today’s figures on request."
+        }
+      ]
+    },
+    "vues": {
+      "surtitre": "Orchestrating the guest experience",
+      "titre": "Sojori connects every moment of the guest journey.",
+      "texte": "The AI room, the calendar, messages, the POS and WhatsApp work as a single engine. Rooms, restaurant, services and teams share the stay’s information, in real time.",
+      "groupe": "Sojori’s views",
+      "precedente": "Previous view",
+      "suivante": "Next view",
+      "dansLeParcours": "In the guest journey:",
+      "illustrative": "Illustrative view, with sample names and data.",
+      "liste": [
+        {
+          "id": "salle",
+          "tab": "The AI room",
+          "titre": "The room: your 14 agents, one switch each",
+          "texte": "Each agent works in its own role. You set its autonomy in one gesture: in auto, it acts and you see everything; in manual, it prepares and you approve.",
+          "ou": "every request finds the right agent, then the right team."
+        },
+        {
+          "id": "calendrier",
+          "tab": "Calendar",
+          "titre": "The calendar: the whole hotel at a glance",
+          "texte": "Suites, villas and rooms by type, with bookings from every channel. Platforms stay in sync, with no double entry.",
+          "ou": "from booking to the check-out bill."
+        },
+        {
+          "id": "messages",
+          "tab": "Messages",
+          "titre": "Every message, including the ones you must not miss",
+          "texte": "Booking, Expedia, WhatsApp and e-mail arrive in one place. The AI replies to travellers and flags a critical e-mail before it gets costly.",
+          "ou": "no forgotten follow-up or deadline."
+        },
+        {
+          "id": "caisse",
+          "tab": "POS",
+          "titre": "The restaurant and bar POS",
+          "cap": "Real screenshot of the Sojori POS.",
+          "texte": "Orders go to the kitchen as soon as they are taken. The bill is charged to the room in one gesture.",
+          "ou": "dinner joins the stay’s bill."
+        },
+        {
+          "id": "whatsapp",
+          "tab": "WhatsApp",
+          "titre": "WhatsApp: what the conversation does for the hotel",
+          "texte": "Check-in, concierge, payments, team tasks: everything goes through the hotel’s number and reaches the PMS. You measure what the conversation brings in.",
+          "ou": "before, during and after the stay."
+        },
+        {
+          "id": "equipes",
+          "tab": "Teams",
+          "titre": "Every task reaches the right department",
+          "texte": "A guest request becomes a task for housekeeping, maintenance or the restaurant. The front desk sees what is done.",
+          "ou": "the room is ready before arrival."
+        }
+      ],
+      "ecrans": {
+        "salle": {
+          "titre": "The room",
+          "info": "14 agents · 8 on auto · 6 on manual",
+          "familles": {
+            "clients": "Guests",
+            "sejour": "Stay",
+            "commercial": "Sales",
+            "revenu": "Revenue and management",
+            "config": "Configuration"
+          },
+          "auto": "Auto",
+          "manuel": "Manual",
+          "agents": [
+            {
+              "f": "clients",
+              "nom": "Receptionist",
+              "fait": "Replies to a traveller",
+              "auto": true
+            },
+            {
+              "f": "clients",
+              "nom": "Reservations",
+              "fait": "Confirms a booking",
+              "auto": true
+            },
+            {
+              "f": "clients",
+              "nom": "Website",
+              "fait": "Publishes availability",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Coordinator",
+              "fait": "Follows 27 stays",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Head housekeeper",
+              "fait": "Reschedules the floors",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Restaurant",
+              "fait": "Reconciles stock and sales",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Mail",
+              "fait": "Reads incoming e-mails",
+              "auto": true
+            },
+            {
+              "f": "commercial",
+              "nom": "Prospecting",
+              "fait": "Prepares 4 contacts",
+              "auto": false
+            },
+            {
+              "f": "commercial",
+              "nom": "Sales",
+              "fait": "Seminar quote ready",
+              "auto": false
+            },
+            {
+              "f": "commercial",
+              "nom": "Marketing",
+              "fait": "Offer to approve",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Pricing",
+              "fait": "Tomorrow’s rates proposed",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Accounting",
+              "fait": "Payouts prepared",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Reporting",
+              "fait": "Today’s figures ready",
+              "auto": true
+            },
+            {
+              "f": "config",
+              "nom": "Studio",
+              "fait": "Hotel settings",
+              "auto": false
+            }
+          ],
+          "vous": {
+            "nom": "You",
+            "fait": "6 prepared actions await your approval",
+            "action": "Approve"
+          }
+        },
+        "calendrier": {
+          "titre": "Calendar",
+          "info": "December · 7 units · 3 types",
+          "canaux": {
+            "d": "Direct booking",
+            "b": "Booking",
+            "e": "Expedia",
+            "w": "WhatsApp"
+          },
+          "jours": [
+            "T",
+            "F",
+            "S",
+            "S",
+            "M",
+            "T",
+            "W",
+            "T",
+            "F",
+            "S",
+            "S",
+            "M",
+            "T",
+            "W"
+          ],
+          "groupes": [
+            {
+              "nom": "Ocean Suites",
+              "chambres": [
+                {
+                  "nom": "Atlantic Suite",
+                  "resas": [
+                    {
+                      "k": "d",
+                      "de": 2,
+                      "a": 6,
+                      "qui": "Laurent family"
+                    },
+                    {
+                      "k": "b",
+                      "de": 8,
+                      "a": 13,
+                      "qui": "Mr & Mrs Berrada"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Mogador Suite",
+                  "resas": [
+                    {
+                      "k": "w",
+                      "de": 3,
+                      "a": 9,
+                      "qui": "S. Keller"
+                    },
+                    {
+                      "k": "d",
+                      "de": 11,
+                      "a": 16,
+                      "qui": "A. Rossi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nom": "Private villas",
+              "chambres": [
+                {
+                  "nom": "Jasmine Villa",
+                  "resas": [
+                    {
+                      "k": "b",
+                      "de": 2,
+                      "a": 8,
+                      "qui": "Okafor family"
+                    },
+                    {
+                      "k": "d",
+                      "de": 10,
+                      "a": 16,
+                      "qui": "El Fassi wedding"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Olive Tree Villa",
+                  "resas": [
+                    {
+                      "k": "e",
+                      "de": 5,
+                      "a": 12,
+                      "qui": "J. Whitmore"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nom": "Garden rooms",
+              "chambres": [
+                {
+                  "nom": "Bougainvillea",
+                  "resas": [
+                    {
+                      "k": "b",
+                      "de": 2,
+                      "a": 4,
+                      "qui": "L. Moreau"
+                    },
+                    {
+                      "k": "d",
+                      "de": 5,
+                      "a": 10,
+                      "qui": "C. Tazi"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Palm Grove",
+                  "resas": [
+                    {
+                      "k": "w",
+                      "de": 7,
+                      "a": 14,
+                      "qui": "Atlas seminar"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Andalusian Patio",
+                  "resas": [
+                    {
+                      "k": "d",
+                      "de": 3,
+                      "a": 7,
+                      "qui": "N. Haddad"
+                    },
+                    {
+                      "k": "b",
+                      "de": 9,
+                      "a": 13,
+                      "qui": "P. Lindqvist"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "messages": {
+          "titre": "Messages",
+          "info": "Booking · Expedia · WhatsApp · E-mail",
+          "fils": [
+            {
+              "k": "e",
+              "canal": "E-mail",
+              "qui": "Booking.com · Finance",
+              "texte": "Payment pending: your account may be suspended"
+            },
+            {
+              "k": "b",
+              "canal": "Booking",
+              "qui": "Okafor family",
+              "texte": "Could we have a baby cot in the villa?"
+            },
+            {
+              "k": "d",
+              "canal": "WhatsApp",
+              "qui": "Mr & Mrs Berrada",
+              "texte": "We’ll arrive around 10 pm, can we still have dinner?"
+            },
+            {
+              "k": "e",
+              "canal": "Expedia",
+              "qui": "J. Whitmore",
+              "texte": "Is airport pickup available on the 6th?"
+            },
+            {
+              "k": "d",
+              "canal": "WhatsApp",
+              "qui": "S. Keller",
+              "texte": "Thank you for the table, it was perfect"
+            }
+          ],
+          "detail": {
+            "etiquette": "E-mail received · example",
+            "objet": "Payment pending: your account may be suspended",
+            "texte": "A commission invoice is still unpaid. Without payment before the deadline, your listings may be deactivated.",
+            "iaTag": "AI Mail · alert",
+            "ia": "Due in 48 h. The invoice has been found and the payment is prepared.",
+            "iaSuite": "For management to approve →",
+            "equipeTag": "Team",
+            "equipe": "Management approves. The front desk is told the listings stay online."
+          }
+        },
+        "caisse": {
+          "alt": "Sojori POS payment screen, with the Room option among payment methods"
+        },
+        "whatsapp": {
+          "titre": "The hotel’s WhatsApp",
+          "info": "Today · sample data",
+          "liste": "What goes through WhatsApp",
+          "items": [
+            "Online check-in",
+            "Concierge requests",
+            "Transfers booked and paid",
+            "Tasks sent to teams",
+            "Direct bookings"
+          ]
+        },
+        "equipes": {
+          "titre": "Teams",
+          "info": "Today’s tasks",
+          "taches": [
+            {
+              "ou": "Suite 02",
+              "quoi": "Baby cot to set up before 3 pm",
+              "etat": "fait",
+              "label": "Done · photo received"
+            },
+            {
+              "ou": "Room 11",
+              "quoi": "Check-out, full cleaning",
+              "etat": "cours",
+              "label": "In progress"
+            },
+            {
+              "ou": "Room 14",
+              "quoi": "Late arrival, 10 pm",
+              "etat": "attente",
+              "label": "To prepare"
+            },
+            {
+              "ou": "Villa",
+              "quoi": "Air conditioning to check",
+              "etat": "attente",
+              "label": "Maintenance"
+            },
+            {
+              "ou": "Terrace",
+              "quoi": "Table held at 10:15 pm",
+              "etat": "fait",
+              "label": "Confirmed"
+            }
+          ]
+        }
+      }
+    },
+    "relie": {
+      "surtitre": "A platform, not a stack of tools",
+      "titre": "What changes when everything is connected.",
+      "trio": [
+        {
+          "titre": "The stay, known to the whole team",
+          "texte": "Booking, requests, restaurant and payments are connected to the stay, whatever the channel: nobody asks again what the hotel already knows."
+        },
+        {
+          "titre": "An AI in every role",
+          "texte": "Front desk, reservations, housekeeping, restaurant, marketing, sales, finance: one agent per role, connected to the hotel’s data and to the other agents."
+        },
+        {
+          "titre": "You set the level of autonomy",
+          "texte": "Agent by agent, you choose: the AI acts on its own and you see everything, or it prepares and your team approves in one gesture."
+        }
+      ],
+      "agentsAria": "The AI agents",
+      "agents": [
+        "Receptionist",
+        "Reservations",
+        "Stay coordinator",
+        "Housekeeping",
+        "Rates",
+        "Marketing",
+        "Sales",
+        "Accounting",
+        "Reporting",
+        "Restaurant",
+        "Mail",
+        "Configuration"
+      ],
+      "modes": [
+        {
+          "tag": "equipe",
+          "label": "Approval mode",
+          "titre": "The AI prepares, your team approves",
+          "texte": "Work arrives ready. A team member corrects it, approves it in one gesture or takes over the conversation."
+        },
+        {
+          "tag": "ia",
+          "label": "Automatic mode",
+          "titre": "The AI acts, you see everything",
+          "texte": "For simple, repetitive requests. Every action stays visible and your teams can step in."
+        }
+      ]
+    },
+    "pourQui": {
+      "surtitre": "Who Sojori is for",
+      "titre": "Designed for houses where hospitality is a craft.",
+      "voir": "See the dedicated page",
+      "items": [
+        {
+          "id": "palaces",
+          "titre": "Palaces and luxury hotels",
+          "texte": "Concierge, restaurants, spa: every service keeps its signature, and the guest feels one single house."
+        },
+        {
+          "id": "resorts",
+          "titre": "Resorts",
+          "texte": "Pool, spa, restaurant, events: many venues, one stay followed across them and coordinated teams."
+        },
+        {
+          "id": "riads",
+          "titre": "Premium riads",
+          "texte": "A small team, a presence at every moment: the AI handles messages, the house keeps its soul."
+        },
+        {
+          "id": "autres",
+          "titre": "Other properties",
+          "texte": "Independent hotels, guesthouses, premium rentals: your way in is here."
+        }
+      ]
+    },
+    "commencer": {
+      "surtitre": "Without changing everything at once",
+      "titre": "Two ways to start.",
+      "items": [
+        {
+          "titre": "You keep your PMS",
+          "texte": "We start with one agent on your current system, for example guest relations before and during the stay. You measure the gain, then you expand. We first check that your PMS is compatible."
+        },
+        {
+          "titre": "You adopt the Sojori suite",
+          "texte": "PMS, direct bookings, restaurant POS, stock and AI agents in one core, for an opening or a software change."
+        }
+      ]
+    },
+    "clients": {
+      "surtitre": "They host with Sojori",
+      "titre": "What our clients say.",
+      "citation": "“Artificial intelligence has entered every department of our resort. It supports our teams every day, improves our guests’ experience and grows our revenue.”",
+      "auteur": "Ali",
+      "role": "Hotel Director",
+      "lieu": "Nommos Beach Resort, Marrakech",
+      "logoAlt": "Nommos Beach Resort & Pool Club Restaurant logo",
+      "nom": "Nommos Beach Resort",
+      "texte": "Resort in Marrakech. Sojori roll-out under way since December 2026.",
+      "lien": "Read the client page"
+    },
+    "final": {
+      "titre": "See Sojori orchestrate a stay in your house.",
+      "texte": "We walk through a complete stay with your services and your rules: from the first request to the check-out bill."
+    },
+    "faq": {
+      "surtitre": "Frequently asked questions",
+      "titre": "What we are often asked.",
+      "items": [
+        {
+          "q": "What is Sojori?",
+          "a": "Sojori is hotel software that orchestrates the guest experience across the whole stay: PMS, channel manager, restaurant and bar POS, stock, unified inbox and AI agents, around the stay. At every step, an AI prepares and your teams decide."
+        },
+        {
+          "q": "Who is Sojori for?",
+          "a": "Palaces and luxury hotels, resorts, premium riads, as well as independent hotels, guesthouses and premium rentals."
+        },
+        {
+          "q": "Do I have to replace my PMS?",
+          "a": "No. Sojori offers its own PMS, or plugs into your current PMS: AI agents and guest journeys work on both. We first check that your PMS is compatible."
+        },
+        {
+          "q": "What do the AI agents do?",
+          "a": "One agent per role: front desk, reservations, stay coordination, housekeeping, restaurant, pricing, marketing, sales, accounting, reporting, mail and configuration. Each one is connected to the hotel’s data and to the other agents."
+        },
+        {
+          "q": "Do my teams stay in control?",
+          "a": "Yes. Agent by agent, you choose: in automatic mode, the agent acts within your limits and you see everything; in approval mode, it prepares and your team approves in one gesture. Special cases go up to the right person."
+        },
+        {
+          "q": "How much does Sojori cost?",
+          "a": "No prices are shown on this site. An advisor prepares a tailored proposal after the demo, based on your foundation, your property and the agents you choose."
+        },
+        {
+          "q": "How does the demo work?",
+          "a": "In the private salon, you give your name, your property and your contact details. An advisor gets back to you for a one-to-one demo, on a typical stay at your property."
+        }
+      ]
+    },
+    "benefices": {
+      "surtitre": "What Sojori changes for your house",
+      "titre": "Fewer tasks, more hospitality.",
+      "exemple": "Example",
+      "legende": "Illustrative views, with sample data.",
+      "liste": [
+        {
+          "id": "revenus",
+          "tab": "Grow revenue",
+          "icone": "revenus",
+          "titre": "Grow revenue",
+          "items": [
+            {
+              "t": "Dynamic pricing",
+              "d": "Every day, prices proposed according to demand, events and occupancy. You approve, or the agent acts within your limits."
+            },
+            {
+              "t": "Upselling",
+              "d": "Transfer, dinner, spa: the right service is offered at the right moment of the conversation, and paid without leaving it."
+            },
+            {
+              "t": "Groups and seminars",
+              "d": "Every request gets a quote and a next step, all the way to the contract."
+            }
+          ],
+          "agent": "Sojori · Pricing agent",
+          "message": "Event in town on Saturday and strong demand. I’ve prepared a rate increase for the suites, ready to go to the platforms. Approve?",
+          "dash": {
+            "a": {
+              "titre": "Recommended prices · week",
+              "jours": [
+                "M",
+                "T",
+                "W",
+                "T",
+                "F",
+                "S",
+                "S"
+              ],
+              "barres": [
+                38,
+                40,
+                52,
+                58,
+                80,
+                100,
+                66
+              ]
+            },
+            "b": {
+              "titre": "Services offered today",
+              "lignes": [
+                "Airport transfer",
+                "Dinner on the terrace",
+                "Spa massage",
+                "Late check-out"
+              ],
+              "etat": "Offered"
+            }
+          }
+        },
+        {
+          "id": "equipes",
+          "tab": "Free up your teams",
+          "icone": "equipes",
+          "titre": "Free up your teams’ time",
+          "items": [
+            {
+              "t": "Tasks create themselves",
+              "d": "A guest request becomes a task for the right department, with the room already identified."
+            },
+            {
+              "t": "A day rescheduled",
+              "d": "An early check-out, an absence: the agent reorganises the day and tells the teams."
+            },
+            {
+              "t": "Messages already prepared",
+              "d": "Replies arrive ready; your team reviews, adjusts and approves in one gesture."
+            }
+          ],
+          "agent": "Sojori · Head housekeeper agent",
+          "message": "Room 14 checks out at 11 am and the next arrival is at 2 pm. I’ve moved the cleaning earlier and told the housekeeping team.",
+          "dash": {
+            "a": {
+              "titre": "Tasks per hour · today",
+              "jours": [
+                "8am",
+                "10am",
+                "12pm",
+                "2pm",
+                "4pm",
+                "6pm",
+                "8pm"
+              ],
+              "barres": [
+                30,
+                64,
+                48,
+                82,
+                56,
+                40,
+                22
+              ]
+            },
+            "b": {
+              "titre": "Today’s tasks",
+              "lignes": [
+                "Clean room 14",
+                "Baby cot suite 02",
+                "Villa air conditioning",
+                "Terrace table 10 pm"
+              ],
+              "etat": "Assigned"
+            }
+          }
+        },
+        {
+          "id": "clients",
+          "tab": "Delight your guests",
+          "icone": "clients",
+          "titre": "Delight your guests",
+          "items": [
+            {
+              "t": "A reply in their language",
+              "d": "Day and night, on WhatsApp, Booking, Expedia and e-mail, in the guest’s language."
+            },
+            {
+              "t": "A stay that remembers",
+              "d": "Preferences, requests and history follow the guest from one service to the next."
+            },
+            {
+              "t": "The right gesture at the right time",
+              "d": "A late arrival, a birthday: the team is told before the guest has to ask."
+            }
+          ],
+          "agent": "Sojori · Receptionist agent",
+          "message": "Mr & Mrs Berrada arrive around 10 pm. The restaurant is holding a terrace table: I’ve confirmed it to them on WhatsApp.",
+          "dash": {
+            "a": {
+              "titre": "Conversations by language",
+              "jours": [
+                "FR",
+                "EN",
+                "AR",
+                "ES",
+                "DE",
+                "IT",
+                "PT"
+              ],
+              "barres": [
+                90,
+                72,
+                44,
+                30,
+                18,
+                14,
+                10
+              ]
+            },
+            "b": {
+              "titre": "Today’s requests",
+              "lignes": [
+                "Late arrival",
+                "Baby cot",
+                "Restaurant table",
+                "Airport transfer"
+              ],
+              "etat": "Handled"
+            }
+          }
+        },
+        {
+          "id": "direct",
+          "tab": "More direct bookings",
+          "icone": "direct",
+          "titre": "More direct bookings",
+          "items": [
+            {
+              "t": "Your website and engine",
+              "d": "Your website and offer pages, to sell direct with no platform commission."
+            },
+            {
+              "t": "Book in the conversation",
+              "d": "By message or voice note: availability, price and payment link in the same conversation."
+            },
+            {
+              "t": "Past guests brought back",
+              "d": "Offers prepared for yesterday’s guests, when the calendar needs them."
+            }
+          ],
+          "agent": "Sojori · Reservations agent",
+          "message": "A guest is asking for three nights in January for two. I’ve sent the availability and the payment link.",
+          "dash": {
+            "a": {
+              "titre": "Bookings by channel",
+              "jours": [
+                "Direct",
+                "Booking",
+                "Expedia",
+                "WhatsApp",
+                "Website",
+                "Agencies",
+                "Other"
+              ],
+              "barres": [
+                70,
+                86,
+                40,
+                58,
+                62,
+                24,
+                12
+              ]
+            },
+            "b": {
+              "titre": "Live offers",
+              "lignes": [
+                "Three quiet nights",
+                "Family stay",
+                "Spa weekend",
+                "Past guests return"
+              ],
+              "etat": "Live"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "plateforme": {
+    "meta": {
+      "title": "The Sojori platform — The Sojori PMS, or yours",
+      "description": "Hotel PMS, channel manager, restaurant POS, stock and AI agents in one core. Or the same agents on your current PMS, with no migration to get started."
+    },
+    "hero": {
+      "surtitre": "The platform",
+      "titre": "The Sojori PMS, or yours.",
+      "texte": "AI agents and guest journeys work with the Sojori PMS just as with your current PMS. You don’t have to change everything to get started.",
+      "socle": "See what the foundation includes",
+      "schemaAria": "Diagram: the AI agents above the channels, themselves above the foundation",
+      "couches": [
+        {
+          "titre": "AI agents",
+          "texte": "One agent per role, on auto or manual"
+        },
+        {
+          "titre": "The channels",
+          "texte": "WhatsApp · Booking · Expedia · e-mail · your website"
+        },
+        {
+          "titre": "The foundation",
+          "texte": "PMS · Channel manager · POS · Stock",
+          "note": "or your current PMS"
+        }
+      ]
+    },
+    "socle": {
+      "surtitre": "The Sojori foundation includes",
+      "titre": "The whole hotel in one core.",
+      "texte": "From booking to the last service, every team works on the same stay.",
+      "items": [
+        {
+          "titre": "Unified calendar",
+          "texte": "All rooms, suites and villas, by type, on one calendar."
+        },
+        {
+          "titre": "Channel manager",
+          "texte": "Availability, rates and bookings synced with Booking, Expedia and your other channels."
+        },
+        {
+          "titre": "Unified inbox",
+          "texte": "Platforms, WhatsApp and e-mail in one place."
+        },
+        {
+          "titre": "Automated payments",
+          "texte": "Payment links and collections linked to the booking."
+        },
+        {
+          "titre": "Invoices and contracts",
+          "texte": "Generated automatically, signed online, archived."
+        },
+        {
+          "titre": "Financial dashboard",
+          "texte": "Revenue, expenses and margin, with today’s figures."
+        },
+        {
+          "titre": "Tourist tax",
+          "texte": "Calculated per guest and per night, according to your settings."
+        },
+        {
+          "titre": "Teams",
+          "texte": "Housekeeping and maintenance: assigned tasks, photos, daily tracking."
+        },
+        {
+          "titre": "Website and direct booking",
+          "texte": "Your website, your booking engine, your offer pages."
+        },
+        {
+          "titre": "Restaurant and bar POS",
+          "texte": "Orders go to the kitchen, the bill joins the room."
+        },
+        {
+          "titre": "Stock",
+          "texte": "Inflows, outflows, inventories and discrepancies to check."
+        },
+        {
+          "titre": "Check-in kiosks",
+          "texte": "Self-service check-in and check-out, for guests who want it."
+        }
+      ]
+    },
+    "votrePms": {
+      "surtitre": "Or with your PMS",
+      "titre": "You keep what works.",
+      "texte": "If your PMS suits you, Sojori plugs into it.",
+      "items": [
+        {
+          "titre": "You keep your current PMS",
+          "texte": "No migration to get started. Your teams keep their habits."
+        },
+        {
+          "titre": "The same agents, the same journeys",
+          "texte": "Guest relations, tasks and upselling work the same way."
+        },
+        {
+          "titre": "Compatibility is checked with you",
+          "texte": "We qualify the connection to your PMS before going live."
+        }
+      ]
+    },
+    "tarification": {
+      "surtitre": "Dynamic pricing · with the Sojori PMS",
+      "titre": "The right price, every night. You stay in control.",
+      "points": [
+        "Rules by month, by day, by event and by occupancy",
+        "Prices sent to the platforms",
+        "Long-stay and last-minute discounts",
+        "Visible coefficients, never a black box",
+        "Approval by you, or automatic action within your limits"
+      ],
+      "semaineAria": "Demand level over a week, example",
+      "semaine": [
+        {
+          "j": "Mon",
+          "n": "Calm",
+          "h": 35
+        },
+        {
+          "j": "Tue",
+          "n": "Calm",
+          "h": 38
+        },
+        {
+          "j": "Wed",
+          "n": "Normal",
+          "h": 52
+        },
+        {
+          "j": "Thu",
+          "n": "Normal",
+          "h": 58
+        },
+        {
+          "j": "Fri",
+          "n": "Weekend",
+          "h": 82
+        },
+        {
+          "j": "Sat",
+          "n": "Event",
+          "h": 100
+        },
+        {
+          "j": "Sun",
+          "n": "Last minute",
+          "h": 66
+        }
+      ],
+      "carte": {
+        "tag": "Card to approve · Pricing",
+        "titre": "Saturday: recommended price up",
+        "texte": "Event in town and high occupancy. The new price is ready to go to the platforms.",
+        "approuver": "Approve",
+        "ajuster": "Adjust"
+      }
+    },
+    "agents": {
+      "surtitre": "The agents",
+      "titre": "Every hotel role has its agent.",
+      "texte": "You choose the ones you need. Sensitive actions are approved by a person.",
+      "parleA": "Talks to:",
+      "groupes": [
+        {
+          "titre": "The stay, day to day",
+          "items": [
+            {
+              "a": "Guests",
+              "nom": "Receptionist",
+              "texte": "Replies to guests, day and night, in their language."
+            },
+            {
+              "a": "Guests",
+              "nom": "Reservations",
+              "texte": "Books and collects payment, by message or voice note."
+            },
+            {
+              "a": "Guests and teams",
+              "nom": "Coordinator",
+              "texte": "Follows every stay, from arrival to departure."
+            },
+            {
+              "a": "Teams",
+              "nom": "Head housekeeper",
+              "texte": "Assigns tasks and reschedules the day."
+            }
+          ]
+        },
+        {
+          "titre": "Going further",
+          "items": [
+            {
+              "a": "Management",
+              "nom": "Pricing",
+              "texte": "Proposes the right price, every night."
+            },
+            {
+              "a": "Management",
+              "nom": "Marketing",
+              "texte": "Prepares offers and campaigns to fill the calendar."
+            },
+            {
+              "a": "Companies and agencies",
+              "nom": "Sales",
+              "texte": "Runs the B2B pipeline, from prospect to contract."
+            },
+            {
+              "a": "Finance",
+              "nom": "Accounting",
+              "texte": "Prepares payouts and reconciliations."
+            },
+            {
+              "a": "Management",
+              "nom": "Reporting",
+              "texte": "Gives today’s figures on request."
+            },
+            {
+              "a": "Food & beverage",
+              "nom": "Restaurant",
+              "texte": "POS, stock, discrepancies flagged."
+            },
+            {
+              "a": "Management",
+              "nom": "Mail",
+              "texte": "Reads e-mails and alerts before deadlines."
+            },
+            {
+              "a": "You",
+              "nom": "Studio",
+              "texte": "Configures the hotel through a simple conversation."
+            }
+          ]
+        }
+      ]
+    },
+    "controle": {
+      "surtitre": "You stay in control",
+      "titre": "You set the rules. Your agents act within them.",
+      "items": [
+        {
+          "tag": "ia",
+          "label": "Auto",
+          "titre": "The agent acts alone, within your limits",
+          "texte": "For simple, repetitive requests. You see everything that is done."
+        },
+        {
+          "tag": "equipe",
+          "label": "Manual",
+          "titre": "The agent prepares, you approve in one gesture",
+          "texte": "Work arrives ready, with its context. You approve or adjust."
+        },
+        {
+          "tag": "sojori",
+          "label": "Exception",
+          "titre": "The agent hands over",
+          "texte": "Special cases go up to the right person, with the full history."
+        }
+      ]
+    },
+    "whatsapp": {
+      "surtitre": "WhatsApp",
+      "titre": "One entry point for everyone.",
+      "texte": "No app to install, neither for your guests nor for your teams.",
+      "items": [
+        {
+          "qui": "Your guests",
+          "titre": "Arrival, stay, concierge",
+          "texte": "Online check-in, questions during the stay, services booked and paid in the conversation."
+        },
+        {
+          "qui": "Your teams",
+          "titre": "Tasks, by message or by voice",
+          "texte": "Everyone receives their tasks and confirms what is done."
+        },
+        {
+          "qui": "Management",
+          "titre": "Questions and decisions",
+          "texte": "Today’s figures and approvals, wherever you are."
+        },
+        {
+          "qui": "Your owners",
+          "titre": "Reports and requests",
+          "texte": "Each owner follows their revenue and occupancy."
+        }
+      ]
+    },
+    "offre": {
+      "surtitre": "Your offer",
+      "titre": "An offer made to fit your house.",
+      "items": [
+        {
+          "titre": "Your foundation",
+          "texte": "The Sojori PMS or yours. The agents work on both."
+        },
+        {
+          "titre": "Your property",
+          "texte": "The number of rooms, your outlets, your teams."
+        },
+        {
+          "titre": "Your agents",
+          "texte": "The agents you need, WhatsApp access and your website."
+        }
+      ]
+    },
+    "final": {
+      "titre": "Let’s build your offer together.",
+      "texte": "An advisor prepares a tailored proposal after the demo."
+    },
+    "solutions": {
+      "surtitre": "The solutions in detail",
+      "titre": "Every building block, and what it does for you.",
+      "texte": "The Sojori foundation, block by block. Each one works on its own and connects to the others around the stay.",
+      "enSavoirPlus": "Learn more",
+      "capReelle": "Real screenshot of the Sojori POS.",
+      "capIllustrative": "Illustrative view, with sample names and data.",
+      "liste": [
+        {
+          "id": "pms",
+          "groupe": "The foundation",
+          "titre": "Hotel PMS",
+          "texte": "The heart of the hotel: rooms, suites and villas by type, bookings from every channel, today’s arrivals and departures, stay bills.",
+          "points": [
+            "One calendar for the whole property",
+            "Bookings from every channel in one place",
+            "The stay bill kept up to date, restaurant included"
+          ],
+          "ecran": "calendrier"
+        },
+        {
+          "id": "channel-manager",
+          "groupe": "The foundation",
+          "titre": "Channel manager",
+          "texte": "Availability, rates and bookings synced with Booking, Expedia and your other channels, with no double entry.",
+          "points": [
+            "A room sold is closed everywhere",
+            "Rates go out to every platform",
+            "Bookings arrive directly in the PMS"
+          ],
+          "ecran": "canaux"
+        },
+        {
+          "id": "site-reservation",
+          "groupe": "The foundation",
+          "titre": "Website and direct booking",
+          "texte": "Your website, your booking engine and your offer pages, to sell direct with no platform commission.",
+          "points": [
+            "A booking engine in your colours",
+            "Offer pages ready to share",
+            "Online payment linked to the booking"
+          ],
+          "ecran": "site"
+        },
+        {
+          "id": "bornes",
+          "groupe": "The foundation",
+          "titre": "Check-in kiosks",
+          "texte": "Self-service check-in and check-out, for guests who want it. The front desk stays in control of every stay.",
+          "points": [
+            "Check-in and ID at the kiosk",
+            "The room assigned according to your rules",
+            "The front desk notified at every arrival"
+          ],
+          "ecran": "borne"
+        },
+        {
+          "id": "caisse",
+          "groupe": "Food & beverage",
+          "titre": "Restaurant and bar POS",
+          "texte": "Orders go to the kitchen as soon as they are taken. The bill is paid on the spot or charged to the room in one gesture.",
+          "points": [
+            "Orders sent to the kitchen and the bar",
+            "Payment by card, cash or to the room",
+            "Every sale joins the guest’s record"
+          ],
+          "ecran": "caisse"
+        },
+        {
+          "id": "stocks",
+          "groupe": "Food & beverage",
+          "titre": "Stock and inventory",
+          "texte": "Inflows, outflows and inventories, reconciled with POS sales dish by dish. Discrepancies are flagged before closing.",
+          "points": [
+            "Outflows follow POS sales",
+            "Inventories counted and compared",
+            "Discrepancies flagged for checking"
+          ],
+          "ecran": "stocks"
+        },
+        {
+          "id": "boite",
+          "groupe": "Guest relations",
+          "titre": "Unified inbox",
+          "texte": "Booking, Expedia, WhatsApp and e-mail arrive in one place. The AI replies to travellers and flags what must not be missed.",
+          "points": [
+            "Every channel in a single inbox",
+            "Replies prepared in the guest’s language",
+            "Critical e-mails flagged before the deadline"
+          ],
+          "ecran": "messages"
+        },
+        {
+          "id": "paiements",
+          "groupe": "Guest relations",
+          "titre": "Payments in the conversation",
+          "texte": "A service is booked and paid without leaving the conversation: a payment link, and the payment joins the booking.",
+          "points": [
+            "A payment link sent in the conversation",
+            "The payment linked to the booking",
+            "The front desk sees what is paid"
+          ],
+          "ecran": "paiement"
+        },
+        {
+          "id": "etages-maintenance",
+          "groupe": "Teams and management",
+          "titre": "Housekeeping and maintenance",
+          "texte": "Every request becomes a task for housekeeping, maintenance or the restaurant, with the room already identified. The front desk sees what is done.",
+          "points": [
+            "Today’s tasks assigned by team",
+            "A photo to confirm what is done",
+            "The day rescheduled if someone is absent"
+          ],
+          "ecran": "equipes"
+        },
+        {
+          "id": "tableau-financier",
+          "groupe": "Teams and management",
+          "titre": "Financial dashboard",
+          "texte": "Revenue, expenses and margin, with today’s figures, on request or by message.",
+          "points": [
+            "Today’s figures, every morning",
+            "Revenue by room, restaurant and services",
+            "Expenses and margin tracked in one place"
+          ],
+          "ecran": "finance"
+        }
+      ],
+      "ecrans": {
+        "canaux": {
+          "titre": "Channel manager",
+          "info": "In sync · sample data",
+          "colonnes": [
+            "Type",
+            "Booking",
+            "Expedia",
+            "Website"
+          ],
+          "lignes": [
+            [
+              "Ocean Suites",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "Private villas",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "Garden rooms",
+              "3",
+              "3",
+              "3"
+            ]
+          ],
+          "etat": "Up to date on every channel",
+          "evenement": "Direct booking: Mogador Suite · closed on Booking and Expedia"
+        },
+        "site": {
+          "titre": "Your website",
+          "info": "Direct booking",
+          "hotel": "Your house",
+          "arrivee": "Check-in",
+          "depart": "Check-out",
+          "dates": [
+            "12 Dec",
+            "15 Dec"
+          ],
+          "voyageurs": "2 adults",
+          "bouton": "See availability",
+          "offre": "Offer · Three quiet nights"
+        },
+        "borne": {
+          "titre": "Check-in kiosk",
+          "info": "Lobby · self-service",
+          "bienvenue": "Welcome",
+          "etapes": [
+            "Your booking",
+            "Your ID",
+            "Your room"
+          ],
+          "bouton": "Start"
+        },
+        "stocks": {
+          "titre": "Stock",
+          "info": "Restaurant · today’s count",
+          "colonnes": [
+            "Item",
+            "Expected",
+            "Counted",
+            "Gap"
+          ],
+          "lignes": [
+            [
+              "Olive oil (L)",
+              "12",
+              "12",
+              "—"
+            ],
+            [
+              "Lemons (kg)",
+              "8",
+              "7",
+              "To check"
+            ],
+            [
+              "Bread (pieces)",
+              "40",
+              "40",
+              "—"
+            ],
+            [
+              "Mineral water",
+              "96",
+              "96",
+              "—"
+            ]
+          ]
+        },
+        "paiement": {
+          "titre": "Conversation",
+          "info": "WhatsApp · example",
+          "fil": [
+            {
+              "de": "client",
+              "texte": "Could you book the airport transfer?"
+            },
+            {
+              "de": "hotel",
+              "texte": "With pleasure. Here is the link to pay for it; the driver will meet you on arrival."
+            },
+            {
+              "de": "lien",
+              "texte": "Payment link · Airport transfer"
+            },
+            {
+              "de": "client",
+              "texte": "Paid, thank you!"
+            }
+          ],
+          "note": "Paid · linked to the booking"
+        },
+        "finance": {
+          "titre": "Dashboard",
+          "info": "Today · sample",
+          "kpis": [
+            "Today’s revenue",
+            "Occupancy",
+            "Restaurant",
+            "Expenses"
+          ],
+          "valeurs": [
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          "legende": "Your property’s figures appear here."
+        }
+      }
+    }
+  },
+  "etablissements": {
+    "meta": {
+      "title": "Who Sojori is for — Palaces, resorts, riads and other properties",
+      "description": "The same hotel software, tuned to your type of property: palaces and luxury hotels, resorts, premium riads, independent hotels and premium rentals."
+    },
+    "surtitre": "Who Sojori is for",
+    "titre": "Designed for houses where hospitality is a craft.",
+    "texte": "The same software, tuned to your type of property.",
+    "ongletsAria": "Types of property",
+    "pour": "Sojori for",
+    "depart": "Where to start",
+    "segments": [
+      {
+        "id": "palaces",
+        "titre": "Palaces and luxury hotels",
+        "accroche": "Every service has its signature. The guest only wants to experience one single house.",
+        "items": [
+          {
+            "titre": "A concierge that remembers",
+            "texte": "Every reply starts from the stay, the guest’s preferences and history."
+          },
+          {
+            "titre": "Restaurant, spa and rooms on one bill",
+            "texte": "What is served joins the stay record, with no re-entry."
+          },
+          {
+            "titre": "A human eye on every sensitive message",
+            "texte": "In manual mode, nothing goes out without your team’s approval."
+          }
+        ],
+        "depart": "With your current PMS: guest relations before and during the stay, approved by your concierge."
+      },
+      {
+        "id": "resorts",
+        "titre": "Resorts",
+        "accroche": "Pool, spa, restaurant, events: many venues, many teams, one guest.",
+        "items": [
+          {
+            "titre": "Every outlet connected to the stay",
+            "texte": "The restaurant and bar POS is linked to the guest’s account."
+          },
+          {
+            "titre": "Coordinated teams",
+            "texte": "Every request becomes a task for the right department, followed through to the end."
+          },
+          {
+            "titre": "Groups and seminars followed up",
+            "texte": "Every request gets a quote and a next step."
+          }
+        ],
+        "depart": "Like Nommos Beach Resort in Marrakech: first on the existing PMS, then the Sojori suite."
+      },
+      {
+        "id": "riads",
+        "titre": "Premium riads",
+        "accroche": "A small team, a presence at every moment for the guest.",
+        "items": [
+          {
+            "titre": "Messages handled day and night",
+            "texte": "The AI replies on the platforms and on WhatsApp, in the guest’s language."
+          },
+          {
+            "titre": "Direct booking, with no platform commission",
+            "texte": "By message or voice note, paid in the conversation."
+          },
+          {
+            "titre": "The house keeps its soul",
+            "texte": "You decide what the AI does alone and what you sign off yourself."
+          }
+        ],
+        "depart": "With the complete Sojori suite: PMS, direct booking and agents, with no technical team."
+      },
+      {
+        "id": "autres",
+        "titre": "Other properties",
+        "accroche": "Independent hotels, guesthouses and premium rentals have the same demanding guests.",
+        "items": [
+          {
+            "titre": "One calendar for all your properties",
+            "texte": "All platforms in sync, with no double booking."
+          },
+          {
+            "titre": "Field teams followed up",
+            "texte": "Housekeeping, maintenance, before-and-after photos."
+          },
+          {
+            "titre": "A portal for your owners",
+            "texte": "Revenue and occupancy, with delegated access."
+          }
+        ],
+        "depart": "With the Sojori suite: one calendar for all your properties, field teams and the owner portal in a single tool."
+      }
+    ],
+    "final": {
+      "titre": "See Sojori orchestrate a stay in your house."
+    }
+  },
+  "salon": {
+    "meta": {
+      "title": "The Sojori private salon — Request a private demo",
+      "description": "Five answers to compose your invitation: a private, one-to-one demo of Sojori, with your services and your rules."
+    },
+    "surtitre": "The private salon · Demo request",
+    "aide": "Five answers are enough. Your invitation takes shape as you type.",
+    "continuer": "Continue",
+    "etapes": [
+      {
+        "k": "nom",
+        "q": "Welcome. Who do we have the pleasure of meeting?",
+        "lab": "Your full name",
+        "ph": "Full name",
+        "err": "Please enter your first and last name."
+      },
+      {
+        "k": "maison",
+        "q": "Delighted, {prenom}. Which house do you run?",
+        "lab": "The name of your property",
+        "ph": "Property name",
+        "err": "Please enter the name of your property."
+      },
+      {
+        "k": "pays",
+        "q": "Which country is it in?",
+        "lab": "Your property’s country",
+        "ph": "",
+        "err": "Choose your property’s country."
+      },
+      {
+        "k": "email",
+        "q": "Where can we write to you?",
+        "lab": "Your e-mail address",
+        "ph": "name@your-house.com",
+        "err": "This e-mail address looks incomplete."
+      },
+      {
+        "k": "tel",
+        "q": "And which number can we reach you on?",
+        "lab": "Your phone number",
+        "ph": "6 12 34 56 78",
+        "err": "Please enter a valid phone number."
+      }
+    ],
+    "indicatif": "Country code",
+    "paysTextes": {
+      "search": "Search a country or a code",
+      "none": "No country found",
+      "close": "Close"
+    },
+    "pret": "Your invitation is ready, {prenom}.",
+    "accord": "I agree to receive messages from Sojori (e-mail, WhatsApp, SMS) about my request.",
+    "accordErr": "Tick the consent box to send your request.",
+    "envoyer": "Send my request",
+    "envoi": "Sending…",
+    "modifier": "Edit my answers",
+    "mention": "Your details are only used to arrange your private demo. After the demo, an advisor sends you a proposal tailored to your property.",
+    "erreur": "Sending failed. Please try again in a moment, or write to us at commercial@sojori.com.",
+    "merci": "Thank you, {prenom}. Your request has been sent.",
+    "suite": "An advisor will write to you very soon to schedule your private demo.",
+    "offre": "Build my offer now",
+    "carte": {
+      "k": "Invitation · Private demo",
+      "pour": "Reserved for",
+      "nom": "Your name",
+      "maison": "Your property",
+      "programme": "During the demo, we show you",
+      "points": [
+        {
+          "t": "Arrival",
+          "d": "The guest is welcomed on WhatsApp, their room is ready on time."
+        },
+        {
+          "t": "The stay",
+          "d": "Their dinner at the restaurant is added to the room bill."
+        },
+        {
+          "t": "Check-out",
+          "d": "The bill is right the first time, with no corrections at the front desk."
+        }
+      ],
+      "email": "your e-mail",
+      "tel": "your phone",
+      "signe": "Thirty minutes, one-to-one, on a typical stay at your property."
+    }
+  }
+}

@@ -42,24 +42,24 @@ function Inbox() {
 
   const CHANNELS: Channel[] = [
     { id: "all", l: t('channels.all'), icon: "✦", count: 24 },
-    { id: "wa", l: t('channels.whatsapp'), icon: "W", color: "#25D366", count: 12 },
+    { id: "wa", l: t('channels.whatsapp'), icon: "W", color: "#876119", count: 12 },
     { id: "ab", l: t('channels.airbnb'), icon: "A", color: "#FF5A5F", count: 6 },
     { id: "bk", l: t('channels.booking'), icon: "B", color: "#003580", count: 4 },
     { id: "em", l: t('channels.email'), icon: "@", color: "#a78bfa", count: 2 },
   ];
 
   const THREADS: Thread[] = [
-    { id: 1, name: "Sarah Johnson", ch: "wa", color: "#25D366", preview: t('threads.thread1'), time: "2 min", unread: 0, avatar: "#f59e0b", active: true },
+    { id: 1, name: "Sarah Johnson", ch: "wa", color: "#876119", preview: t('threads.thread1'), time: "2 min", unread: 0, avatar: "#f59e0b", active: true },
     { id: 2, name: "Marco Rossi", ch: "ab", color: "#FF5A5F", preview: t('threads.thread2'), time: "8 min", unread: 2, avatar: "#06b6d4" },
-    { id: 3, name: "Emma Rodriguez", ch: "wa", color: "#25D366", preview: t('threads.thread3'), time: "14 min", unread: 0, avatar: "#a78bfa" },
-    { id: 4, name: "James Park", ch: "ab", color: "#FF5A5F", preview: t('threads.thread4'), time: "34 min", unread: 0, avatar: "#10b981" },
+    { id: 3, name: "Emma Rodriguez", ch: "wa", color: "#876119", preview: t('threads.thread3'), time: "14 min", unread: 0, avatar: "#a78bfa" },
+    { id: 4, name: "James Park", ch: "ab", color: "#FF5A5F", preview: t('threads.thread4'), time: "34 min", unread: 0, avatar: "#E6B022" },
     { id: 5, name: "Linh Nguyen", ch: "bk", color: "#003580", preview: t('threads.thread5'), time: "1h", unread: 1, avatar: "#ec4899" },
-    { id: 6, name: "Carlos M.", ch: "wa", color: "#25D366", preview: t('threads.thread6'), time: "2h", unread: 0, avatar: "#f97316" },
+    { id: 6, name: "Carlos M.", ch: "wa", color: "#876119", preview: t('threads.thread6'), time: "2h", unread: 0, avatar: "#f97316" },
     { id: 7, name: "Wei Liu", ch: "em", color: "#a78bfa", preview: t('threads.thread7'), time: "3h", unread: 0, avatar: "#3b82f6" },
   ];
   return (
-    <div className="inbox-container" style={{background: "rgba(10,10,16,0.6)", borderRadius: 12, border: "1px solid var(--glass-border)", overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.4)", display: "flex", height: 480}}>
-      <div className="inbox-channels" style={{width: 64, background: "rgba(0,0,0,0.3)", borderRight: "1px solid var(--glass-border)", padding: "10px 6px", display: "flex", flexDirection: "column", gap: 4, alignItems: "center"}}>
+    <div className="inbox-container" style={{background: "#F6F5F1", borderRadius: 12, border: "1px solid var(--glass-border)", overflow: "hidden", boxShadow: "0 20px 60px rgba(0,0,0,0.4)", display: "flex", height: 480}}>
+      <div className="inbox-channels" style={{width: 64, background: "#F6F5F1", borderRight: "1px solid var(--glass-border)", padding: "10px 6px", display: "flex", flexDirection: "column", gap: 4, alignItems: "center"}}>
         {CHANNELS.map(c => (
           <div key={c.id} style={{
             width: 48, padding: "8px 4px", borderRadius: 8,
@@ -113,7 +113,7 @@ function Inbox() {
           </div>
           <div className="inbox-buttons" style={{display: "flex", gap: 4}}>
             <button style={{background: "rgba(255,255,255,0.04)", border: "1px solid var(--glass-border)", color: "var(--text-1)", padding: "4px 8px", borderRadius: 5, fontSize: 9, cursor: "pointer"}}>{t('conversation.buttons.guestProfile')}</button>
-            <button style={{background: "rgba(244,207,94,0.1)", border: "1px solid rgba(244,207,94,0.3)", color: "#f4cf5e", padding: "4px 8px", borderRadius: 5, fontSize: 9, cursor: "pointer", fontWeight: 600}}>{t('conversation.buttons.aiAssist')}</button>
+            <button style={{background: "rgba(244,207,94,0.1)", border: "1px solid rgba(244,207,94,0.3)", color: "#876119", padding: "4px 8px", borderRadius: 5, fontSize: 9, cursor: "pointer", fontWeight: 600}}>{t('conversation.buttons.aiAssist')}</button>
           </div>
         </div>
         <div style={{flex: 1, padding: 14, display: "flex", flexDirection: "column", gap: 8, overflow: "auto"}}>
@@ -125,7 +125,7 @@ function Inbox() {
           ].map((m, i) => (
             <div key={i} style={{alignSelf: m.from === "them" ? "flex-start" : "flex-end", maxWidth: "70%"}}>
               <div style={{background: m.from === "them" ? "rgba(255,255,255,0.06)" : "linear-gradient(135deg, rgba(244,207,94,0.18), rgba(244,207,94,0.08))", border: m.from === "sojori" ? "1px solid rgba(244,207,94,0.3)" : "1px solid var(--glass-border)", borderRadius: m.from === "them" ? "10px 10px 10px 2px" : "10px 10px 2px 10px", padding: "8px 11px", fontSize: 11, color: "var(--text-1)", lineHeight: 1.4}}>
-                {m.from === "sojori" && <div style={{fontSize: 7, color: "#f4cf5e", fontWeight: 700, letterSpacing: 0.5, marginBottom: 3, fontFamily: "Geist Mono"}}>{t('conversation.messages.aiLabel')}</div>}
+                {m.from === "sojori" && <div style={{fontSize: 7, color: "#876119", fontWeight: 700, letterSpacing: 0.5, marginBottom: 3, fontFamily: "Geist Mono"}}>{t('conversation.messages.aiLabel')}</div>}
                 {m.t}
                 <div style={{fontSize: 7, color: "var(--text-3)", marginTop: 3, textAlign: "right", fontFamily: "Geist Mono"}}>{m.time}</div>
               </div>
@@ -135,7 +135,7 @@ function Inbox() {
         <div style={{padding: "10px 14px", borderTop: "1px solid var(--glass-border)"}}>
           <div className="inbox-quick-actions" style={{display: "flex", gap: 4, marginBottom: 8}}>
             {[t('conversation.quickActions.confirmArrival'), t('conversation.quickActions.resendGPS'), t('conversation.quickActions.suggestDinner')].map(s => (
-              <button key={s} style={{background: "rgba(244,207,94,0.08)", border: "1px solid rgba(244,207,94,0.25)", color: "#f4cf5e", padding: "4px 8px", borderRadius: 5, fontSize: 9, cursor: "pointer", whiteSpace: "nowrap"}}>{s}</button>
+              <button key={s} style={{background: "rgba(244,207,94,0.08)", border: "1px solid rgba(244,207,94,0.25)", color: "#876119", padding: "4px 8px", borderRadius: 5, fontSize: 9, cursor: "pointer", whiteSpace: "nowrap"}}>{s}</button>
             ))}
           </div>
           <div style={{display: "flex", gap: 6, alignItems: "center", background: "rgba(255,255,255,0.04)", border: "1px solid var(--glass-border)", borderRadius: 8, padding: "8px 11px"}}>
