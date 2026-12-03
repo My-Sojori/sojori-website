@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from '@/i18n/routing';
 import { SojoriMark } from '@/components/Logo';
-import { LangSwitch } from '@/components/refonte/LangSwitch';
+import { Langues } from './Langues';
 
 export type TextesEnTete = {
   main: string;
@@ -61,7 +61,7 @@ export function EnTeteMenus({ textes }: { textes: TextesEnTete }) {
           </button>
           <Link className="mlink" href={{ pathname: '/', hash: 'clients' }} prefetch={false} onClick={fermer}>{textes.clients}</Link>
         </nav>
-        <LangSwitch />
+        <Langues />
         <Link className="btn" href="/demo" prefetch={false}>{textes.demo}</Link>
       </div>
 

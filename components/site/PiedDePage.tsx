@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { SojoriMark } from '@/components/Logo';
-import { LangSwitch } from '@/components/refonte/LangSwitch';
+import { Langues } from './Langues';
 
 const LINKEDIN = 'https://www.linkedin.com/company/108488739';
 const INSTAGRAM = 'https://instagram.com/sojoriapp';
@@ -61,7 +61,7 @@ export async function PiedDePage() {
         </div>
         <div className="f-bas">
           <span>{t('copyright')}</span>
-          <LangSwitch />
+          <Langues />
           <span>
             <Link href="/terms" prefetch={false}>{t('terms')}</Link>
             {' · '}

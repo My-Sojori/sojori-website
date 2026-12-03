@@ -145,7 +145,11 @@ export async function Accueil() {
         <div className="proofs">
           <figure className="quote">
             <blockquote>{t('clients.citation')}</blockquote>
-            <figcaption><b>{t('clients.auteur')}</b> · {t('clients.role')}<br />{t('clients.lieu')}</figcaption>
+            <figcaption>
+              <b>{t('clients.auteur')}</b> · {t('clients.role')}<br />{t('clients.lieu')}
+              {/* Hors français : la citation est traduite, on le dit. */}
+              {t.has('clients.traduit') ? <><br /><span className="trad">{t('clients.traduit')}</span></> : null}
+            </figcaption>
           </figure>
           <div className="ref">
             <div className="logo-box">

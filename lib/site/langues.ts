@@ -3,7 +3,8 @@ import { generateSEO } from '@/lib/seo';
 import { SITE_URL } from '@/lib/siteUrl';
 
 /** Langues dont les pages claires sont traduites (`messages/site/<langue>.json`). Les autres gardent l'ancienne version. */
-export const LANGUES_CLAIRES: readonly string[] = ['fr'];
+// Français et anglais seulement (décision de Tawfiq, 03/12/2026) : es, pt et ar gardent l'ancienne version.
+export const LANGUES_CLAIRES: readonly string[] = ['fr', 'en'];
 export const estClaire = (locale: string) => LANGUES_CLAIRES.includes(locale);
 
 /** Les pages qui n'existent qu'en version claire (pas d'ancienne page à montrer dans les autres langues). */
