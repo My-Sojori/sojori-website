@@ -132,7 +132,9 @@
     "demander": "Demander une démo privée",
     "ia": "IA",
     "equipe": "Votre équipe",
-    "resultat": "Résultat"
+    "resultat": "Résultat",
+    "salon": "Entrer dans le salon privé",
+    "illustratif": "Exemple illustratif."
   },
   "accueil": {
     "meta": {
@@ -778,6 +780,412 @@
     "final": {
       "titre": "Voyez Sojori orchestrer un séjour de votre maison.",
       "texte": "Nous déroulons un séjour complet avec vos services et vos règles : de la première demande à la note de départ."
+    }
+  },
+  "plateforme": {
+    "meta": {
+      "title": "La plateforme Sojori — Le PMS Sojori, ou le vôtre",
+      "description": "PMS hôtelier, channel manager, caisse restaurant, stocks et agents IA dans un même cœur. Ou les mêmes agents sur votre PMS actuel, sans migration pour démarrer."
+    },
+    "hero": {
+      "surtitre": "La plateforme",
+      "titre": "Le PMS Sojori, ou le vôtre.",
+      "texte": "Les agents IA et les parcours clients fonctionnent avec le PMS Sojori comme avec votre PMS actuel. Vous n’avez pas à tout changer pour commencer.",
+      "socle": "Voir ce que comprend le socle",
+      "schemaAria": "Schéma : les agents IA au-dessus des canaux, eux-mêmes au-dessus du socle",
+      "couches": [
+        {
+          "titre": "Agents IA",
+          "texte": "Un agent par métier, en auto ou en manuel"
+        },
+        {
+          "titre": "Les canaux",
+          "texte": "WhatsApp · Booking · Expedia · e-mail · votre site"
+        },
+        {
+          "titre": "Le socle",
+          "texte": "PMS · Channel manager · Caisse · Stocks",
+          "note": "ou votre PMS actuel"
+        }
+      ]
+    },
+    "socle": {
+      "surtitre": "Le socle Sojori comprend",
+      "titre": "Tout l’hôtel dans un seul cœur.",
+      "texte": "De la réservation au dernier service, chaque équipe travaille sur le même dossier client.",
+      "items": [
+        {
+          "titre": "Calendrier unifié",
+          "texte": "Toutes les chambres, suites et villas, par type, sur un seul calendrier."
+        },
+        {
+          "titre": "Channel manager",
+          "texte": "Disponibilités, tarifs et réservations synchronisés avec Booking, Expedia et vos autres canaux."
+        },
+        {
+          "titre": "Boîte de réception unifiée",
+          "texte": "Plateformes, WhatsApp et e-mail au même endroit."
+        },
+        {
+          "titre": "Paiements automatisés",
+          "texte": "Liens de paiement et encaissements rattachés à la réservation."
+        },
+        {
+          "titre": "Factures et contrats",
+          "texte": "Générés automatiquement, signés en ligne, archivés."
+        },
+        {
+          "titre": "Tableau de bord financier",
+          "texte": "Revenus, dépenses et marge, avec les chiffres du jour."
+        },
+        {
+          "titre": "Taxe de séjour",
+          "texte": "Calculée par client et par nuit, selon vos réglages."
+        },
+        {
+          "titre": "Équipes",
+          "texte": "Ménage et maintenance : tâches assignées, photos, suivi du jour."
+        },
+        {
+          "titre": "Site et réservation directe",
+          "texte": "Votre site, votre moteur de réservation, vos pages d’offres."
+        },
+        {
+          "titre": "Caisse restaurant et bar",
+          "texte": "Les commandes partent en cuisine, l’addition rejoint la chambre."
+        },
+        {
+          "titre": "Stocks",
+          "texte": "Entrées, sorties, inventaires et écarts à vérifier."
+        },
+        {
+          "titre": "Bornes d’arrivée",
+          "texte": "Arrivée et départ en libre-service, pour les clients qui le souhaitent."
+        }
+      ]
+    },
+    "votrePms": {
+      "surtitre": "Ou avec votre PMS",
+      "titre": "Vous gardez ce qui marche.",
+      "texte": "Si votre PMS vous convient, Sojori vient se brancher dessus.",
+      "items": [
+        {
+          "titre": "Vous gardez votre PMS actuel",
+          "texte": "Aucune migration pour démarrer. Vos équipes conservent leurs habitudes."
+        },
+        {
+          "titre": "Les mêmes agents, les mêmes parcours",
+          "texte": "La relation client, les tâches et les ventes additionnelles fonctionnent de la même façon."
+        },
+        {
+          "titre": "La compatibilité est vérifiée avec vous",
+          "texte": "Nous qualifions la connexion à votre PMS avant la mise en service."
+        }
+      ]
+    },
+    "tarification": {
+      "surtitre": "Tarification dynamique · avec le PMS Sojori",
+      "titre": "Le bon prix, chaque nuit. Vous gardez la main.",
+      "points": [
+        "Des règles par mois, par jour, par événement et par occupation",
+        "Les prix envoyés aux plateformes",
+        "Remises long séjour et dernière minute",
+        "Des coefficients visibles, jamais une boîte noire",
+        "Validation par vous, ou action automatique dans vos limites"
+      ],
+      "semaineAria": "Niveau de demande sur une semaine, exemple",
+      "semaine": [
+        {
+          "j": "Lun",
+          "n": "Calme",
+          "h": 35
+        },
+        {
+          "j": "Mar",
+          "n": "Calme",
+          "h": 38
+        },
+        {
+          "j": "Mer",
+          "n": "Normal",
+          "h": 52
+        },
+        {
+          "j": "Jeu",
+          "n": "Normal",
+          "h": 58
+        },
+        {
+          "j": "Ven",
+          "n": "Week-end",
+          "h": 82
+        },
+        {
+          "j": "Sam",
+          "n": "Événement",
+          "h": 100
+        },
+        {
+          "j": "Dim",
+          "n": "Dernière minute",
+          "h": 66
+        }
+      ],
+      "carte": {
+        "tag": "Carte à approuver · Tarification",
+        "titre": "Samedi : prix conseillé en hausse",
+        "texte": "Événement en ville et occupation élevée. Le nouveau prix est prêt à partir vers les plateformes.",
+        "approuver": "Approuver",
+        "ajuster": "Ajuster"
+      }
+    },
+    "agents": {
+      "surtitre": "Les agents",
+      "titre": "Chaque métier de l’hôtel a son agent.",
+      "texte": "Vous choisissez ceux dont vous avez besoin. Les actions sensibles sont approuvées par une personne.",
+      "parleA": "Parle à :",
+      "groupes": [
+        {
+          "titre": "Le séjour, au quotidien",
+          "items": [
+            {
+              "a": "Clients",
+              "nom": "Réceptionniste",
+              "texte": "Répond aux clients, jour et nuit, dans leur langue."
+            },
+            {
+              "a": "Clients",
+              "nom": "Réservations",
+              "texte": "Réserve et encaisse, par message ou note vocale."
+            },
+            {
+              "a": "Clients et équipes",
+              "nom": "Coordinateur",
+              "texte": "Suit chaque séjour, de l’arrivée au départ."
+            },
+            {
+              "a": "Équipes",
+              "nom": "Gouvernante",
+              "texte": "Assigne les tâches et replanifie la journée."
+            }
+          ]
+        },
+        {
+          "titre": "Pour aller plus loin",
+          "items": [
+            {
+              "a": "Direction",
+              "nom": "Tarification",
+              "texte": "Propose le bon prix, chaque nuit."
+            },
+            {
+              "a": "Direction",
+              "nom": "Marketing",
+              "texte": "Prépare offres et campagnes pour remplir le calendrier."
+            },
+            {
+              "a": "Entreprises et agences",
+              "nom": "Commercial",
+              "texte": "Tient le pipeline B2B, du prospect au contrat."
+            },
+            {
+              "a": "Finance",
+              "nom": "Comptabilité",
+              "texte": "Prépare reversements et rapprochements."
+            },
+            {
+              "a": "Direction",
+              "nom": "Reporting",
+              "texte": "Donne les chiffres du jour sur demande."
+            },
+            {
+              "a": "Restauration",
+              "nom": "Restaurant",
+              "texte": "Caisse, stocks, écarts signalés."
+            },
+            {
+              "a": "Direction",
+              "nom": "Courrier",
+              "texte": "Lit les e-mails et alerte avant l’échéance."
+            },
+            {
+              "a": "Vous",
+              "nom": "Studio",
+              "texte": "Configure l’hôtel par simple conversation."
+            }
+          ]
+        }
+      ]
+    },
+    "controle": {
+      "surtitre": "Vous gardez la main",
+      "titre": "Vous fixez les règles. Vos agents agissent dans ce cadre.",
+      "items": [
+        {
+          "tag": "ia",
+          "label": "Auto",
+          "titre": "L’agent agit seul, dans vos limites",
+          "texte": "Pour les demandes simples et répétitives. Vous voyez tout ce qui est fait."
+        },
+        {
+          "tag": "equipe",
+          "label": "Manuel",
+          "titre": "L’agent prépare, vous validez d’un geste",
+          "texte": "Le travail arrive prêt, avec son contexte. Vous approuvez ou vous ajustez."
+        },
+        {
+          "tag": "sojori",
+          "label": "Exception",
+          "titre": "L’agent passe la main",
+          "texte": "Les cas particuliers remontent à la bonne personne, avec tout l’historique."
+        }
+      ]
+    },
+    "whatsapp": {
+      "surtitre": "WhatsApp",
+      "titre": "Une entrée pour chaque personne.",
+      "texte": "Pas d’application à installer, ni pour vos clients ni pour vos équipes.",
+      "items": [
+        {
+          "qui": "Vos clients",
+          "titre": "Arrivée, séjour, conciergerie",
+          "texte": "Enregistrement en ligne, questions du séjour, services réservés et payés dans la conversation."
+        },
+        {
+          "qui": "Vos équipes",
+          "titre": "Les tâches, par message ou par la voix",
+          "texte": "Chacun reçoit ses tâches et confirme ce qui est fait."
+        },
+        {
+          "qui": "La direction",
+          "titre": "Questions et décisions",
+          "texte": "Les chiffres du jour et les validations, où que vous soyez."
+        },
+        {
+          "qui": "Vos propriétaires",
+          "titre": "Rapports et demandes",
+          "texte": "Chaque propriétaire suit ses revenus et son occupation."
+        }
+      ]
+    },
+    "offre": {
+      "surtitre": "Votre offre",
+      "titre": "Une offre à la mesure de votre maison.",
+      "items": [
+        {
+          "titre": "Votre socle",
+          "texte": "Le PMS Sojori ou le vôtre. Les agents travaillent sur les deux."
+        },
+        {
+          "titre": "Votre établissement",
+          "texte": "Le nombre de chambres, vos points de vente, vos équipes."
+        },
+        {
+          "titre": "Vos agents",
+          "texte": "Les agents dont vous avez besoin, l’accès WhatsApp et votre site."
+        }
+      ]
+    },
+    "final": {
+      "titre": "Composons votre offre ensemble.",
+      "texte": "Un conseiller prépare une proposition sur mesure après la démo."
+    }
+  },
+  "etablissements": {
+    "meta": {
+      "title": "À qui s’adresse Sojori — Palaces, resorts, riads et autres établissements",
+      "description": "Le même logiciel hôtelier, réglé pour votre type d’établissement : palaces et hôtels haut de gamme, resorts, riads premium, hôtels indépendants et locations premium."
+    },
+    "surtitre": "À qui s’adresse Sojori",
+    "titre": "Pensé pour les maisons où l’accueil est un métier.",
+    "texte": "Le même logiciel, réglé pour votre type d’établissement.",
+    "ongletsAria": "Types d’établissements",
+    "pour": "Sojori pour",
+    "depart": "Par où commencer",
+    "segments": [
+      {
+        "id": "palaces",
+        "titre": "Palaces et hôtels haut de gamme",
+        "accroche": "Chaque service a sa signature. Le client, lui, ne veut vivre qu’une seule maison.",
+        "items": [
+          {
+            "titre": "Une conciergerie qui se souvient",
+            "texte": "Chaque réponse part du séjour, des préférences et de l’historique du client."
+          },
+          {
+            "titre": "Restaurant, spa et chambres sur une même note",
+            "texte": "Ce qui est servi rejoint le dossier du séjour, sans ressaisie."
+          },
+          {
+            "titre": "Un regard humain sur chaque message sensible",
+            "texte": "En mode manuel, rien ne part sans la validation de votre équipe."
+          }
+        ],
+        "depart": "Avec votre PMS actuel : la relation client avant et pendant le séjour, validée par votre conciergerie."
+      },
+      {
+        "id": "resorts",
+        "titre": "Resorts",
+        "accroche": "Piscine, spa, restaurant, événements : plusieurs lieux, plusieurs équipes, un seul client.",
+        "items": [
+          {
+            "titre": "Tous les points de vente sur un seul dossier",
+            "texte": "La caisse du restaurant et du bar est reliée au compte du client."
+          },
+          {
+            "titre": "Des équipes coordonnées",
+            "texte": "Chaque demande devient une tâche pour le bon service, suivie jusqu’au bout."
+          },
+          {
+            "titre": "Les groupes et séminaires suivis",
+            "texte": "Chaque demande reçoit un devis et une prochaine étape."
+          }
+        ],
+        "depart": "Comme Nommos Beach Resort à Marrakech : d’abord sur le PMS en place, puis la suite Sojori."
+      },
+      {
+        "id": "riads",
+        "titre": "Riads premium",
+        "accroche": "Une petite équipe, une présence de chaque instant auprès du client.",
+        "items": [
+          {
+            "titre": "Les messages tenus jour et nuit",
+            "texte": "L’IA répond sur les plateformes et sur WhatsApp, dans la langue du client."
+          },
+          {
+            "titre": "La réservation directe, sans commission de plateforme",
+            "texte": "Par message ou note vocale, payée dans la conversation."
+          },
+          {
+            "titre": "La maison garde son âme",
+            "texte": "Vous décidez de ce que l’IA fait seule et de ce que vous signez vous-même."
+          }
+        ],
+        "depart": "Avec la suite Sojori complète : PMS, réservation directe et agents, sans équipe technique."
+      },
+      {
+        "id": "autres",
+        "titre": "Autres établissements",
+        "accroche": "Hôtels indépendants, maisons d’hôtes et locations premium ont les mêmes clients exigeants.",
+        "items": [
+          {
+            "titre": "Un calendrier pour tous vos biens",
+            "texte": "Toutes les plateformes synchronisées, sans double réservation."
+          },
+          {
+            "titre": "Les équipes de terrain suivies",
+            "texte": "Ménage, maintenance, photos avant et après."
+          },
+          {
+            "titre": "Un portail pour vos propriétaires",
+            "texte": "Revenus et occupation, en accès délégué."
+          }
+        ],
+        "depart": "Découvrez une journée type avec Sojori dans la simulation animée."
+      }
+    ],
+    "final": {
+      "titre": "Voyez Sojori orchestrer un séjour de votre maison."
     }
   }
 }

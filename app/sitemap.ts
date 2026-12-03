@@ -1,6 +1,7 @@
 import { SITE_URL } from '@/lib/siteUrl';
 import type { MetadataRoute } from 'next';
 import { routing } from '@/i18n/routing';
+import { LANGUES_CLAIRES, PAGES_CLAIRES } from '@/lib/site/langues';
 
 const PATHS = [
   '/',
@@ -83,6 +84,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: 'weekly',
         priority: path === '/' ? 1 : path === '/offre' || path === '/demo' ? 0.95 : 0.85,
       });
+    }
+  }
+
+  // Pages claires (refonte de décembre 2026) : seulement dans les langues traduites.
+  for (const locale of LANGUES_CLAIRES) {
+    for (const path of PAGES_CLAIRES) {
+      entries.push({ url: `${baseUrl}/${locale}${path}`, lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 });
     }
   }
 

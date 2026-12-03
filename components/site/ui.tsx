@@ -1,9 +1,7 @@
 import type { ComponentProps, ReactNode } from 'react';
 import { Link } from '@/i18n/routing';
 
-/** Langues dont les pages claires sont traduites (`messages/site/<langue>.json`). Les autres gardent l'ancienne version. */
-export const LANGUES_CLAIRES: readonly string[] = ['fr'];
-export const estClaire = (locale: string) => LANGUES_CLAIRES.includes(locale);
+export { LANGUES_CLAIRES, estClaire } from '@/lib/site/langues';
 
 type Href = ComponentProps<typeof Link>['href'];
 
