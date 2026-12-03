@@ -775,8 +775,7 @@
       "lieu": "Nommos Beach Resort, Marrakech",
       "logoAlt": "Nommos Beach Resort & Pool Club Restaurant logo",
       "nom": "Nommos Beach Resort",
-      "texte": "Resort in Marrakech. Sojori roll-out under way since December 2026.",
-      "traduit": "Translated from French."
+      "texte": "Resort in Marrakech. Sojori roll-out under way since December 2026."
     },
     "final": {
       "titre": "See Sojori orchestrate a stay in your house.",
@@ -1143,8 +1142,7 @@
             "Bookings from every channel in one place",
             "The stay bill kept up to date, restaurant included"
           ],
-          "ecran": "calendrier",
-          "lien": "/pms"
+          "ecran": "calendrier"
         },
         {
           "id": "channel-manager",
@@ -1156,8 +1154,7 @@
             "Rates go out to every platform",
             "Bookings arrive directly in the PMS"
           ],
-          "ecran": "canaux",
-          "lien": "/channel-manager"
+          "ecran": "canaux"
         },
         {
           "id": "site-reservation",
@@ -1217,8 +1214,7 @@
             "Replies prepared in the guest’s language",
             "Critical e-mails flagged before the deadline"
           ],
-          "ecran": "messages",
-          "lien": "/inbox"
+          "ecran": "messages"
         },
         {
           "id": "paiements",
@@ -1242,8 +1238,7 @@
             "A photo to confirm what is done",
             "The day rescheduled if someone is absent"
           ],
-          "ecran": "equipes",
-          "lien": "/teamflow"
+          "ecran": "equipes"
         },
         {
           "id": "tableau-financier",
@@ -1255,8 +1250,7 @@
             "Revenue by room, restaurant and services",
             "Expenses and margin tracked in one place"
           ],
-          "ecran": "finance",
-          "lien": "/analytics"
+          "ecran": "finance"
         }
       ],
       "ecrans": {
@@ -1486,7 +1480,7 @@
             "texte": "Revenue and occupancy, with delegated access."
           }
         ],
-        "depart": "Discover a typical day with Sojori in the animated simulation."
+        "depart": "With the Sojori suite: one calendar for all your properties, field teams and the owner portal in a single tool."
       }
     ],
     "final": {

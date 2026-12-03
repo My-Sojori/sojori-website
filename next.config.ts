@@ -55,9 +55,20 @@ const nextConfig: NextConfig = {
       permanent: true,
     }
 
+    // 03/12/2026 (décision de Tawfiq) : le site est en français et en anglais. Les pages en espagnol, portugais et arabe
+    // renvoient vers leur version anglaise (301). Restent servies dans leur langue les pages de parcours, liées à une
+    // demande ou à un document déjà envoyé (contrat, devis, commande, rendez-vous, préparation) et les pages de campagne
+    // (global-launch, offre-conciergeries) et de capture : une redirection y casserait un lien déjà envoyé ou une publicité en cours.
+    const GARDEES = 'contrat|devis|commande|rdv|demo/rdv|preparer|global-launch|offre-conciergeries|banner-capture|linkedin-capture|reel-capture'
+    const languesRetirees = [
+      { source: '/:locale(es|pt|ar)', destination: '/en', permanent: true },
+      { source: `/:locale(es|pt|ar)/:path((?!(?:${GARDEES})(?:/|-|$)).+)`, destination: '/en/:path', permanent: true },
+    ]
+
     return [
       businessRedirect,
       pricingRedirect,
+      ...languesRetirees,
       ...rentalPaths.map((p) => ({
         source: `/${p}`,
         destination: `${BOOK}/${p}`,

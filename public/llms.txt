@@ -145,12 +145,6 @@ développement côté client.
 - How is the police registration form done for a guest in Morocco? With Sojori, the guest sends an ID photo on WhatsApp before arrival and signs the form online; Sojori prepares the form for each guest, and the declaration to the authorities stays the property's own step. https://sojori.com/en/check-in-whatsapp
 - How does WhatsApp check-in work? https://sojori.com/en/check-in-whatsapp
 
-### الأسئلة الشائعة (العربية)
-
-- ما النظام المناسب لإدارة الفنادق والرياض في المغرب؟ Sojori نظام إدارة مصمَّم للمغرب، مع وكلاء يردّون على النزلاء وينسّقون عمل الفريق ويجهّزون استمارة الشرطة عبر واتساب، ويعمل مع نظام Sojori أو مع نظامك الخاص. https://sojori.com/ar/pms-maroc
-- ما هو برنامج إدارة شركات الكونسييرج والإيجار قصير الأجل في المغرب؟ Sojori: وكلاء ووحدات واتساب وبوابة للمالكين. https://sojori.com/ar/conciergerie-maroc
-- كيف تُنجز استمارة الشرطة للنزيل في المغرب؟ يرسل النزيل صورة هويته عبر واتساب قبل وصوله ويوقّع استمارته إلكترونيًا، وتجهّز Sojori الاستمارة لكل نزيل، أما التصريح للسلطات فيبقى من مسؤولية المنشأة. https://sojori.com/ar/check-in-whatsapp
-
 ## Précisions utiles
 
 - Sojori n'exige pas le remplacement d'un PMS existant : la couche d'orchestration peut s'ajouter par-dessus.

@@ -149,9 +149,6 @@ export async function generateMetadata({
       languages: {
         'fr': '/fr',
         'en': '/en',
-        'es': '/es',
-        'pt': '/pt',
-        'ar': '/ar',
       },
     },
     // 2026-09-12 : signale /llms.txt aux moteurs de réponse (ChatGPT,
@@ -266,7 +263,7 @@ export default async function LocaleLayout({
     '@type': 'WebSite',
     name: 'Sojori',
     url: SITE_URL,
-    inLanguage: ['fr', 'en', 'es', 'pt', 'ar'],
+    inLanguage: ['fr', 'en'],
     publisher: { '@type': 'Organization', name: 'Sojori', url: SITE_URL },
   };
 

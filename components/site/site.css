@@ -486,7 +486,6 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 .sj3 .sj2-combo--indicatif { flex: 0 0 132px; width: 132px; }
 /* Bandeau du mode test (aperçus et local seulement) */
 .sj3 .sj2-bandeau-test { background: var(--amber-pale); color: var(--ink); border-bottom: 1px solid var(--amber); padding: 10px 22px; text-align: center; font-size: .9rem; font-weight: 600; margin: 0; }
-.sj3 .quote .trad { font-size: .82rem; font-style: italic; }
 
 /* ---------- Plateforme · les solutions en détail ---------- */
 .sj3 .solutions { display: flex; flex-direction: column; gap: 72px; margin-top: 48px; }

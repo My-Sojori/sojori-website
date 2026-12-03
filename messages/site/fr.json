@@ -1142,8 +1142,7 @@
             "Les réservations de tous les canaux au même endroit",
             "La note du séjour tenue à jour, restaurant compris"
           ],
-          "ecran": "calendrier",
-          "lien": "/pms"
+          "ecran": "calendrier"
         },
         {
           "id": "channel-manager",
@@ -1155,8 +1154,7 @@
             "Les tarifs partent vers chaque plateforme",
             "Les réservations arrivent directement dans le PMS"
           ],
-          "ecran": "canaux",
-          "lien": "/channel-manager"
+          "ecran": "canaux"
         },
         {
           "id": "site-reservation",
@@ -1216,8 +1214,7 @@
             "Des réponses préparées dans la langue du client",
             "Les e-mails critiques signalés avant l’échéance"
           ],
-          "ecran": "messages",
-          "lien": "/inbox"
+          "ecran": "messages"
         },
         {
           "id": "paiements",
@@ -1241,8 +1238,7 @@
             "Une photo pour confirmer ce qui est fait",
             "La journée replanifiée si quelqu’un est absent"
           ],
-          "ecran": "equipes",
-          "lien": "/teamflow"
+          "ecran": "equipes"
         },
         {
           "id": "tableau-financier",
@@ -1254,8 +1250,7 @@
             "Revenus par chambre, restaurant et services",
             "Dépenses et marge suivies au même endroit"
           ],
-          "ecran": "finance",
-          "lien": "/analytics"
+          "ecran": "finance"
         }
       ],
       "ecrans": {
@@ -1485,7 +1480,7 @@
             "texte": "Revenus et occupation, en accès délégué."
           }
         ],
-        "depart": "Découvrez une journée type avec Sojori dans la simulation animée."
+        "depart": "Avec la suite Sojori : un calendrier pour tous vos biens, les équipes de terrain et le portail des propriétaires dans un seul outil."
       }
     ],
     "final": {

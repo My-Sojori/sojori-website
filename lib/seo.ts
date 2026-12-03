@@ -17,11 +17,12 @@ interface SEOProps {
   image?: string;
   /** Langue pour Open Graph (défaut : français) */
   locale?: string;
-  /** Chemin SANS langue (« » pour l'accueil, « /offre ») : ajoute hreflang des 5 langues + x-default → fr. */
+  /** Chemin SANS langue (« » pour l'accueil, « /offre ») : ajoute hreflang fr et en + x-default → fr. */
   alternatesPath?: string;
 }
 
-const LANGUES = ['fr', 'en', 'es', 'pt', 'ar'];
+// Français et anglais seulement (03/12/2026) : es, pt et ar renvoient vers l'anglais (next.config.ts).
+const LANGUES = ['fr', 'en'];
 
 export function generateSEO({
   title,
