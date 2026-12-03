@@ -34,19 +34,19 @@
         "titre": "Le socle",
         "liens": [
           {
-            "ancre": "socle",
+            "ancre": "pms",
             "texte": "PMS hôtelier"
           },
           {
-            "ancre": "socle",
+            "ancre": "channel-manager",
             "texte": "Channel manager"
           },
           {
-            "ancre": "socle",
+            "ancre": "site-reservation",
             "texte": "Site et réservation directe"
           },
           {
-            "ancre": "socle",
+            "ancre": "bornes",
             "texte": "Bornes d’arrivée"
           },
           {
@@ -59,11 +59,11 @@
         "titre": "Restauration",
         "liens": [
           {
-            "ancre": "socle",
+            "ancre": "caisse",
             "texte": "Caisse restaurant et bar"
           },
           {
-            "ancre": "socle",
+            "ancre": "stocks",
             "texte": "Stocks et inventaires"
           }
         ]
@@ -72,7 +72,7 @@
         "titre": "Relation client",
         "liens": [
           {
-            "ancre": "socle",
+            "ancre": "boite",
             "texte": "Boîte de réception unifiée"
           },
           {
@@ -80,7 +80,7 @@
             "texte": "WhatsApp de l’hôtel"
           },
           {
-            "ancre": "socle",
+            "ancre": "paiements",
             "texte": "Paiements dans la conversation"
           }
         ]
@@ -106,11 +106,11 @@
         "titre": "Équipes et pilotage",
         "liens": [
           {
-            "ancre": "socle",
+            "ancre": "etages-maintenance",
             "texte": "Étages et maintenance"
           },
           {
-            "ancre": "socle",
+            "ancre": "tableau-financier",
             "texte": "Tableau de bord financier"
           },
           {
@@ -780,6 +780,40 @@
     "final": {
       "titre": "Voyez Sojori orchestrer un séjour de votre maison.",
       "texte": "Nous déroulons un séjour complet avec vos services et vos règles : de la première demande à la note de départ."
+    },
+    "faq": {
+      "surtitre": "Questions fréquentes",
+      "titre": "Ce que l’on nous demande souvent.",
+      "items": [
+        {
+          "q": "Qu’est-ce que Sojori ?",
+          "a": "Sojori est un logiciel hôtelier qui orchestre l’expérience client sur tout le séjour : PMS, channel manager, caisse restaurant et bar, stocks, boîte de réception unifiée et agents IA, sur un même dossier client. À chaque étape, une IA prépare et vos équipes décident."
+        },
+        {
+          "q": "À qui s’adresse Sojori ?",
+          "a": "Aux palaces et hôtels haut de gamme, aux resorts, aux riads premium, ainsi qu’aux hôtels indépendants, maisons d’hôtes et locations premium. Sojori est basé à Marrakech et pensé pour le Maroc d’abord."
+        },
+        {
+          "q": "Faut-il remplacer mon PMS ?",
+          "a": "Non. Sojori propose son propre PMS, ou se branche sur votre PMS actuel : les agents IA et les parcours clients fonctionnent sur les deux. Nous vérifions d’abord la compatibilité de votre PMS."
+        },
+        {
+          "q": "Que font les agents IA ?",
+          "a": "Un agent par métier : réception, réservations, coordination du séjour, étages, restaurant, tarification, marketing, commercial, comptabilité, reporting, courrier et configuration. Chacun est relié aux données de l’hôtel et aux autres agents."
+        },
+        {
+          "q": "Mes équipes gardent-elles la main ?",
+          "a": "Oui. Agent par agent, vous choisissez : en mode automatique, l’agent agit dans vos limites et vous voyez tout ; en mode approbation, il prépare et votre équipe valide d’un geste. Les cas particuliers remontent à la bonne personne."
+        },
+        {
+          "q": "Combien coûte Sojori ?",
+          "a": "Aucun prix n’est affiché sur ce site. Un conseiller prépare une proposition sur mesure après la démo, selon votre socle, votre établissement et les agents choisis."
+        },
+        {
+          "q": "Comment se passe la démo ?",
+          "a": "Dans le salon privé, vous indiquez votre nom, votre établissement et vos coordonnées. Un conseiller vous recontacte pour une démo en tête-à-tête, sur un séjour type de votre établissement."
+        }
+      ]
     }
   },
   "plateforme": {
@@ -1089,6 +1123,276 @@
     "final": {
       "titre": "Composons votre offre ensemble.",
       "texte": "Un conseiller prépare une proposition sur mesure après la démo."
+    },
+    "solutions": {
+      "surtitre": "Les solutions en détail",
+      "titre": "Chaque brique, et ce qu’elle fait pour vous.",
+      "texte": "Le socle Sojori, brique par brique. Chacune fonctionne seule et se relie aux autres sur le même dossier client.",
+      "enSavoirPlus": "En savoir plus",
+      "capReelle": "Capture réelle de la caisse Sojori.",
+      "capIllustrative": "Vue illustrative, avec des noms et des données d’exemple.",
+      "liste": [
+        {
+          "id": "pms",
+          "groupe": "Le socle",
+          "titre": "PMS hôtelier",
+          "texte": "Le cœur de l’hôtel : chambres, suites et villas par type, réservations de tous les canaux, arrivées et départs du jour, notes de séjour.",
+          "points": [
+            "Un calendrier unique pour tout l’établissement",
+            "Les réservations de tous les canaux au même endroit",
+            "La note du séjour tenue à jour, restaurant compris"
+          ],
+          "ecran": "calendrier",
+          "lien": "/pms"
+        },
+        {
+          "id": "channel-manager",
+          "groupe": "Le socle",
+          "titre": "Channel manager",
+          "texte": "Disponibilités, tarifs et réservations synchronisés avec Booking, Expedia et vos autres canaux, sans double saisie.",
+          "points": [
+            "Une chambre vendue est fermée partout",
+            "Les tarifs partent vers chaque plateforme",
+            "Les réservations arrivent directement dans le PMS"
+          ],
+          "ecran": "canaux",
+          "lien": "/channel-manager"
+        },
+        {
+          "id": "site-reservation",
+          "groupe": "Le socle",
+          "titre": "Site et réservation directe",
+          "texte": "Votre site, votre moteur de réservation et vos pages d’offres, pour vendre en direct sans commission de plateforme.",
+          "points": [
+            "Le moteur de réservation à vos couleurs",
+            "Des pages d’offres prêtes à partager",
+            "Le paiement en ligne rattaché à la réservation"
+          ],
+          "ecran": "site"
+        },
+        {
+          "id": "bornes",
+          "groupe": "Le socle",
+          "titre": "Bornes d’arrivée",
+          "texte": "Arrivée et départ en libre-service, pour les clients qui le souhaitent. La réception garde la main sur chaque séjour.",
+          "points": [
+            "Enregistrement et pièce d’identité à la borne",
+            "La chambre attribuée selon vos règles",
+            "La réception prévenue à chaque arrivée"
+          ],
+          "ecran": "borne"
+        },
+        {
+          "id": "caisse",
+          "groupe": "Restauration",
+          "titre": "Caisse restaurant et bar",
+          "texte": "Les commandes partent en cuisine dès la prise. L’addition se règle sur place ou se reporte sur la chambre en un geste.",
+          "points": [
+            "Commandes envoyées en cuisine et au bar",
+            "Règlement par carte, espèces ou sur la chambre",
+            "Chaque vente rejoint le dossier du client"
+          ],
+          "ecran": "caisse"
+        },
+        {
+          "id": "stocks",
+          "groupe": "Restauration",
+          "titre": "Stocks et inventaires",
+          "texte": "Entrées, sorties et inventaires, rapprochés des ventes de la caisse plat par plat. Les écarts sont signalés avant la clôture.",
+          "points": [
+            "Les sorties suivent les ventes de la caisse",
+            "Les inventaires comptés et comparés",
+            "Les écarts signalés à vérifier"
+          ],
+          "ecran": "stocks"
+        },
+        {
+          "id": "boite",
+          "groupe": "Relation client",
+          "titre": "Boîte de réception unifiée",
+          "texte": "Booking, Expedia, WhatsApp et e-mail arrivent au même endroit. L’IA répond aux voyageurs et signale ce qu’il ne faut pas manquer.",
+          "points": [
+            "Tous les canaux dans une seule boîte",
+            "Des réponses préparées dans la langue du client",
+            "Les e-mails critiques signalés avant l’échéance"
+          ],
+          "ecran": "messages",
+          "lien": "/inbox"
+        },
+        {
+          "id": "paiements",
+          "groupe": "Relation client",
+          "titre": "Paiements dans la conversation",
+          "texte": "Un service se réserve et se paie sans quitter la conversation : un lien de paiement, et l’encaissement rejoint la réservation.",
+          "points": [
+            "Un lien de paiement envoyé dans la conversation",
+            "L’encaissement rattaché à la réservation",
+            "La réception voit ce qui est réglé"
+          ],
+          "ecran": "paiement"
+        },
+        {
+          "id": "etages-maintenance",
+          "groupe": "Équipes et pilotage",
+          "titre": "Étages et maintenance",
+          "texte": "Chaque demande devient une tâche pour les étages, la maintenance ou le restaurant, avec la chambre déjà identifiée. La réception voit ce qui est fait.",
+          "points": [
+            "Les tâches du jour assignées par équipe",
+            "Une photo pour confirmer ce qui est fait",
+            "La journée replanifiée si quelqu’un est absent"
+          ],
+          "ecran": "equipes",
+          "lien": "/teamflow"
+        },
+        {
+          "id": "tableau-financier",
+          "groupe": "Équipes et pilotage",
+          "titre": "Tableau de bord financier",
+          "texte": "Revenus, dépenses et marge, avec les chiffres du jour, sur demande ou par message.",
+          "points": [
+            "Les chiffres du jour, chaque matin",
+            "Revenus par chambre, restaurant et services",
+            "Dépenses et marge suivies au même endroit"
+          ],
+          "ecran": "finance",
+          "lien": "/analytics"
+        }
+      ],
+      "ecrans": {
+        "canaux": {
+          "titre": "Channel manager",
+          "info": "Synchronisé · données d’exemple",
+          "colonnes": [
+            "Type",
+            "Booking",
+            "Expedia",
+            "Site"
+          ],
+          "lignes": [
+            [
+              "Suites Océan",
+              "2",
+              "2",
+              "2"
+            ],
+            [
+              "Villas privées",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "Chambres Jardin",
+              "3",
+              "3",
+              "3"
+            ]
+          ],
+          "etat": "À jour sur tous les canaux",
+          "evenement": "Réservation directe : Suite Mogador · fermée sur Booking et Expedia"
+        },
+        "site": {
+          "titre": "Votre site",
+          "info": "Réservation directe",
+          "hotel": "Votre maison",
+          "arrivee": "Arrivée",
+          "depart": "Départ",
+          "dates": [
+            "12 déc.",
+            "15 déc."
+          ],
+          "voyageurs": "2 adultes",
+          "bouton": "Voir les disponibilités",
+          "offre": "Offre · Trois nuits au calme"
+        },
+        "borne": {
+          "titre": "Borne d’arrivée",
+          "info": "Hall · libre-service",
+          "bienvenue": "Bienvenue",
+          "etapes": [
+            "Votre réservation",
+            "Votre pièce d’identité",
+            "Votre chambre"
+          ],
+          "bouton": "Commencer"
+        },
+        "stocks": {
+          "titre": "Stocks",
+          "info": "Restaurant · inventaire du jour",
+          "colonnes": [
+            "Produit",
+            "Attendu",
+            "Compté",
+            "Écart"
+          ],
+          "lignes": [
+            [
+              "Huile d’olive (L)",
+              "12",
+              "12",
+              "—"
+            ],
+            [
+              "Citrons (kg)",
+              "8",
+              "7",
+              "À vérifier"
+            ],
+            [
+              "Pain (pièces)",
+              "40",
+              "40",
+              "—"
+            ],
+            [
+              "Eau minérale",
+              "96",
+              "96",
+              "—"
+            ]
+          ]
+        },
+        "paiement": {
+          "titre": "Conversation",
+          "info": "WhatsApp · exemple",
+          "fil": [
+            {
+              "de": "client",
+              "texte": "Pouvez-vous réserver le transfert depuis l’aéroport ?"
+            },
+            {
+              "de": "hotel",
+              "texte": "Avec plaisir. Voici le lien pour le régler, le chauffeur vous attendra à l’arrivée."
+            },
+            {
+              "de": "lien",
+              "texte": "Lien de paiement · Transfert aéroport"
+            },
+            {
+              "de": "client",
+              "texte": "C’est réglé, merci !"
+            }
+          ],
+          "note": "Réglé · rattaché à la réservation"
+        },
+        "finance": {
+          "titre": "Tableau de bord",
+          "info": "Aujourd’hui · données d’exemple",
+          "kpis": [
+            "Revenus du jour",
+            "Taux d’occupation",
+            "Restaurant",
+            "Dépenses"
+          ],
+          "valeurs": [
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          "legende": "Les chiffres de votre établissement s’affichent ici."
+        }
+      }
     }
   },
   "etablissements": {
@@ -1255,15 +1559,24 @@
       "pour": "Réservée à",
       "nom": "Votre nom",
       "maison": "Votre établissement",
-      "programme": "Au programme, pour votre maison",
+      "programme": "Pendant la démo, nous vous montrons",
       "points": [
-        "Une arrivée attendue",
-        "Un dîner qui rejoint la note",
-        "Un départ sans correction"
+        {
+          "t": "L’arrivée",
+          "d": "Le client est accueilli sur WhatsApp, sa chambre est prête à l’heure."
+        },
+        {
+          "t": "Le séjour",
+          "d": "Son dîner au restaurant s’ajoute à la note de la chambre."
+        },
+        {
+          "t": "Le départ",
+          "d": "La note est juste du premier coup, sans correction à la réception."
+        }
       ],
       "email": "votre e-mail",
       "tel": "votre téléphone",
-      "signe": "Trente minutes, en tête-à-tête, avec vos règles de service."
+      "signe": "Trente minutes, en tête-à-tête, sur un séjour type de votre établissement."
     }
   }
 }

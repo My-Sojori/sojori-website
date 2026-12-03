@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
 import { Bouton, Carte, Etiquette, Section, TeteSection } from '../ui';
+import { Faq, type Question } from '../Faq';
 import { VideoAccueil } from './VideoAccueil';
 import { Etages, type Etage } from './Etages';
 import { Vues, type Vue } from './Vues';
@@ -160,6 +161,9 @@ export async function Accueil() {
           </div>
         </div>
       </Section>
+
+      {/* Questions fréquentes (référencement et moteurs de réponse : FAQPage JSON-LD) */}
+      <Faq id="faq" surtitre={t('faq.surtitre')} titre={t('faq.titre')} items={t.raw('faq.items') as Question[]} />
 
       {/* 9. Appel final vers le salon privé */}
       <section className="final">

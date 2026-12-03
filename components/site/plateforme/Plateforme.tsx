@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Bouton, Carte, Etiquette, Section, TeteSection } from '../ui';
+import { Solutions } from './Solutions';
 
 type Bloc = { titre: string; texte: string };
 type Agent = { a: string; nom: string; texte: string };
@@ -44,6 +45,8 @@ export async function Plateforme() {
           {(t.raw('socle.items') as Bloc[]).map((b) => <Carte key={b.titre}><h3>{b.titre}</h3><p>{b.texte}</p></Carte>)}
         </div>
       </Section>
+
+      <Solutions />
 
       <Section id="votre-pms">
         <div className="two">

@@ -21,7 +21,7 @@ export type TextesSalon = {
   paysTextes: { search: string; none: string; close: string };
   pret: string; accord: string; accordErr: string; envoyer: string; envoi: string; modifier: string; mention: string; erreur: string;
   merci: string; suite: string; offre: string;
-  carte: { k: string; pour: string; nom: string; maison: string; programme: string; points: string[]; email: string; tel: string; signe: string };
+  carte: { k: string; pour: string; nom: string; maison: string; programme: string; points: { t: string; d: string }[]; email: string; tel: string; signe: string };
 };
 
 type Reponses = { nom: string; maison: string; paysIso: string; dialIso: string; email: string; tel: string };
@@ -206,7 +206,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
             <p className={carteMaison ? 'house' : 'house ghost'}>{carteMaison || textes.carte.maison}</p>
             <div className="rule" />
             <p className="prog-t">{textes.carte.programme}</p>
-            <ol className="prog">{textes.carte.points.map((x) => <li key={x}>{x}</li>)}</ol>
+            <ol className="prog">{textes.carte.points.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}</ol>
             <div className="rule" />
             <p className="contact">
               <span className={carteEmail ? undefined : 'ghost'}><bdi dir="ltr">{carteEmail || textes.carte.email}</bdi></span>
