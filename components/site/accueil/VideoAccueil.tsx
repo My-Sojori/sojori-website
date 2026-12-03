@@ -1,12 +1,11 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 
 /**
- * Vidéo du premier écran : muette, elle démarre seule (sauf si le visiteur demande moins d'animations) ;
- * à la fin ou à l'arrêt, la photo d'accueil revient (`load()` réaffiche l'affiche).
- * `muted` est posé sur l'élément avant `play()` : Safari refuse la lecture automatique sinon
- * (React ne rend pas l'attribut `muted` dans le HTML).
+ * Premier écran : on arrive sur la photo ; le film (sans son) ne démarre que si le visiteur le demande, par le bouton
+ * posé sur la photo ou celui du dessous. À la fin ou à l'arrêt, la photo revient (`load()` réaffiche l'affiche).
+ * `muted` est posé sur l'élément avant `play()` (React ne rend pas l'attribut `muted` dans le HTML).
  */
 export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; legende: string; lire: string; arreter: string }) {
   const ref = useRef<HTMLVideoElement>(null);
@@ -29,11 +28,6 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
     setEnLecture(false);
   };
 
-  useEffect(() => {
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
-    lecture();
-  }, []);
-
   return (
     <div>
       <div className="hero-photo">
@@ -41,7 +35,7 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
           ref={ref}
           muted
           playsInline
-          preload="metadata"
+          preload="none"
           poster="/site/accueil-concierge.jpg"
           aria-label={aria}
           onPlaying={() => setEnLecture(true)}
@@ -51,6 +45,11 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
         >
           <source src="/site/film-arrivee-atlass.mp4" type="video/mp4" />
         </video>
+        {enLecture || indisponible ? null : (
+          <button type="button" className="vplay" onClick={lecture} aria-label={lire}>
+            <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg>
+          </button>
+        )}
       </div>
       <div className="vrow">
         <p className="vcap">{legende}</p>

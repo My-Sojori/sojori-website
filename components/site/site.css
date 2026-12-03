@@ -607,3 +607,6 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 }
 @media (prefers-reduced-motion: reduce) { .sj3 .benef__carte { animation: none; } }
 .sj3 .ref .go { font-weight: 700; color: var(--amber-deep); text-decoration: none; margin-top: auto; }
+/* Bouton de lecture posé sur la photo du premier écran */
+.sj3 .vplay { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; border: 0; background: var(--amber); color: var(--ink); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 14px 34px -10px rgba(20,17,10,.55), 0 0 0 8px rgba(255,255,255,.55); }
+.sj3 .vplay:hover { background: var(--amber-hover); }
