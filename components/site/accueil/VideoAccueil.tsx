@@ -43,7 +43,7 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
           onEnded={arret}
           onError={() => setIndisponible(true)}
         >
-          <source src="/site/film-arrivee-atlass.mp4" type="video/mp4" />
+          <source src="/site/film-arrivee-atlass-v11.mp4" type="video/mp4" />
         </video>
         {enLecture || indisponible ? null : (
           <button type="button" className="vplay" onClick={lecture} aria-label={lire}>
