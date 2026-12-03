@@ -18,6 +18,8 @@ export function messagesClient<T extends Arbre>(m: T): T {
   const o: Arbre = { ...m };
   delete o.seoPages;
   delete o.metadata;
+  // Pages claires : tout est rendu côté serveur, les composants client reçoivent leurs textes en props.
+  delete o.site;
   if (o.pageBodies) o.pageBodies = garder(o.pageBodies, PAGES_CLIENT);
   if (o.faqPages) o.faqPages = garder(o.faqPages, ['title', ...PAGES_CLIENT]);
   const r = o.refonte as Arbre | undefined;

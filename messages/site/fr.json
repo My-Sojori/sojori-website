@@ -1,0 +1,783 @@
+{
+  "nav": {
+    "main": "Navigation principale",
+    "homeAria": "Sojori, accueil",
+    "skip": "Aller au contenu",
+    "who": "À qui s’adresse Sojori",
+    "solutions": "Nos solutions",
+    "clients": "Clients",
+    "demo": "Démo privée",
+    "whoItems": [
+      {
+        "id": "palaces",
+        "titre": "Palaces et hôtels haut de gamme",
+        "texte": "Chaque service garde sa signature"
+      },
+      {
+        "id": "resorts",
+        "titre": "Resorts",
+        "texte": "Plusieurs lieux, un seul dossier client"
+      },
+      {
+        "id": "riads",
+        "titre": "Riads premium",
+        "texte": "Une petite équipe, une présence constante"
+      },
+      {
+        "id": "autres",
+        "titre": "Autres établissements",
+        "texte": "Hôtels indépendants et locations premium"
+      }
+    ],
+    "solGroupes": [
+      {
+        "titre": "Le socle",
+        "liens": [
+          {
+            "ancre": "socle",
+            "texte": "PMS hôtelier"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Channel manager"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Site et réservation directe"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Bornes d’arrivée"
+          },
+          {
+            "ancre": "votre-pms",
+            "texte": "Sur votre PMS actuel"
+          }
+        ]
+      },
+      {
+        "titre": "Restauration",
+        "liens": [
+          {
+            "ancre": "socle",
+            "texte": "Caisse restaurant et bar"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Stocks et inventaires"
+          }
+        ]
+      },
+      {
+        "titre": "Relation client",
+        "liens": [
+          {
+            "ancre": "socle",
+            "texte": "Boîte de réception unifiée"
+          },
+          {
+            "ancre": "whatsapp",
+            "texte": "WhatsApp de l’hôtel"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Paiements dans la conversation"
+          }
+        ]
+      },
+      {
+        "titre": "Intelligence",
+        "liens": [
+          {
+            "ancre": "agents",
+            "texte": "Agents IA"
+          },
+          {
+            "ancre": "controle",
+            "texte": "Auto ou manuel : vous décidez"
+          },
+          {
+            "ancre": "tarification",
+            "texte": "Tarification dynamique"
+          }
+        ]
+      },
+      {
+        "titre": "Équipes et pilotage",
+        "liens": [
+          {
+            "ancre": "socle",
+            "texte": "Étages et maintenance"
+          },
+          {
+            "ancre": "socle",
+            "texte": "Tableau de bord financier"
+          },
+          {
+            "ancre": "offre",
+            "texte": "Votre offre"
+          }
+        ]
+      }
+    ],
+    "solTout": {
+      "titre": "Toute la plateforme",
+      "texte": "Le PMS Sojori, ou le vôtre"
+    }
+  },
+  "footer": {
+    "tagline": "Logiciel hôtelier · PMS, caisse restaurant, agents IA"
+  },
+  "commun": {
+    "demander": "Demander une démo privée",
+    "ia": "IA",
+    "equipe": "Votre équipe",
+    "resultat": "Résultat"
+  },
+  "accueil": {
+    "meta": {
+      "title": "Sojori — Votre art de recevoir, orchestré à chaque instant du séjour",
+      "description": "Logiciel hôtelier pour palaces, resorts et riads : réservation, accueil, services, restaurant et facturation reliés en un seul fil. Une IA dans chaque métier, vos équipes décident."
+    },
+    "hero": {
+      "surtitre": "Logiciel hôtelier · Palaces, resorts et riads",
+      "titre": "Votre art de recevoir, orchestré à chaque instant du séjour.",
+      "texte": "Sojori relie la réservation, l’accueil, les services, le restaurant et la facturation en un seul fil. À chaque étape, une IA prépare et vos équipes décident.",
+      "legende": [
+        {
+          "tag": "ia",
+          "label": "IA",
+          "texte": "prépare, répond et transmet selon vos règles"
+        },
+        {
+          "tag": "equipe",
+          "label": "Votre équipe",
+          "texte": "ajuste, valide, reprend la main et accueille"
+        },
+        {
+          "tag": "sojori",
+          "label": "Sojori relie",
+          "texte": "PMS, messages, restaurant et paiements dans un même dossier"
+        }
+      ],
+      "etages": "Ouvrir les étages de l’hôtel",
+      "pile": "PMS · Caisse restaurant · Agents IA, dans un seul logiciel",
+      "videoAria": "Vidéo d’illustration : une famille attendue à l’hôtel. À l’arrêt, photo d’une concierge accueillant un couple.",
+      "videoLegende": "Vidéo d’illustration · Expérience client",
+      "lire": "Lire la vidéo",
+      "arreter": "Arrêter la vidéo"
+    },
+    "generations": {
+      "surtitre": "Le logiciel hôtelier de nouvelle génération",
+      "titre": "Le logiciel hôtelier a parcouru un long chemin.",
+      "items": [
+        {
+          "k": "1re génération",
+          "titre": "Des outils simples",
+          "texte": "Registre, tableur, téléphone. Les équipes font tout le travail à la main."
+        },
+        {
+          "k": "2e génération",
+          "titre": "De meilleurs outils",
+          "texte": "PMS, channel manager, caisse : des logiciels qui aident les équipes, mais qu’elles doivent encore alimenter et relier entre eux."
+        },
+        {
+          "k": "Nouvelle génération · Sojori",
+          "titre": "L’IA fait les tâches. Vos équipes reçoivent.",
+          "texte": "Une seule plateforme pour tout l’hôtel, avec un agent IA dans chaque métier. Vos équipes décident et se consacrent aux clients."
+        }
+      ],
+      "avant": "Les équipes font tout",
+      "apres": "Les équipes accueillent"
+    },
+    "etages": {
+      "surtitre": "Une IA dans chaque métier de l’hôtel",
+      "titre": "L’intelligence est à chaque étage. Vos équipes aussi.",
+      "texte": "Marketing, commercial, réservations, réception, étages, restaurant, finance. Ouvrez un étage : voyez ce que l’IA y prépare et ce que votre équipe décide.",
+      "etage": "Étage",
+      "liste": [
+        {
+          "n": 7,
+          "nom": "Marketing",
+          "dedans": "L’offre attend votre accord",
+          "titre": "Lancer une offre sans attendre une agence",
+          "moment": "Une période calme approche et vous voulez remplir le calendrier.",
+          "ia": "Construit la page de l’offre à vos couleurs et prépare les messages pour vos anciens clients.",
+          "equipe": "Relit, ajuste et approuve la mise en ligne.",
+          "res": "Chaque campagne est rapprochée des réservations qu’elle apporte."
+        },
+        {
+          "n": 6,
+          "nom": "Commercial",
+          "dedans": "Le devis du séminaire est prêt",
+          "titre": "Chaque demande de groupe a une prochaine étape",
+          "moment": "Une entreprise demande des chambres et une salle pour un séminaire.",
+          "ia": "Trouve des prospects, tient le pipeline, prépare le devis et le contrat.",
+          "equipe": "Fixe le prix, négocie et valide l’envoi.",
+          "res": "Le paiement est encaissé et les chambres sont bloquées."
+        },
+        {
+          "n": 5,
+          "nom": "Réservations et plateformes",
+          "dedans": "Booking, Expedia : chaque message a sa réponse",
+          "titre": "Aucun message Booking ou Expedia ne reste sans réponse",
+          "moment": "Les plateformes attendent une réponse rapide, de jour comme de nuit.",
+          "ia": "Répond aux voyageurs dans les délais et propose chaque jour des tarifs selon la demande.",
+          "equipe": "Traite les cas particuliers et valide les tarifs sensibles.",
+          "res": "Aucune relance oubliée, des canaux toujours synchronisés."
+        },
+        {
+          "n": 4,
+          "nom": "Réception et conciergerie",
+          "dedans": "La réponse attend la validation",
+          "titre": "La concierge garde la main sur chaque mot",
+          "moment": "Un couple annonce son arrivée vers 22 h et demande s’il pourra dîner.",
+          "ia": "Retrouve le séjour et prépare la réponse.",
+          "equipe": "La concierge vérifie avec le restaurant, ajuste et confirme la table.",
+          "res": "Le client se sent attendu avant même d’arriver."
+        },
+        {
+          "n": 3,
+          "nom": "Étages",
+          "dedans": "La tâche part chez la gouvernante",
+          "titre": "La demande du client devient une tâche, au bon étage",
+          "moment": "Un lit bébé est demandé depuis une réservation Booking.com.",
+          "ia": "Confirme, crée la tâche avec la chambre déjà identifiée, et replanifie la journée si quelqu’un est absent.",
+          "equipe": "La gouvernante installe le lit et envoie une photo.",
+          "res": "La réception voit que c’est fait avant l’arrivée."
+        },
+        {
+          "n": 2,
+          "nom": "Restaurant et bar",
+          "dedans": "La commande est en cuisine",
+          "titre": "Du service à la note de chambre, en un geste",
+          "moment": "Le couple dîne en terrasse et souhaite régler avec sa chambre.",
+          "ia": "Transmet la commande en cuisine dès la prise et suit le service.",
+          "equipe": "Le maître d’hôtel accueille, le serveur reporte l’addition sur la chambre.",
+          "res": "Le dîner apparaît sur la note du séjour."
+        },
+        {
+          "n": 1,
+          "nom": "Finance et stocks",
+          "dedans": "Stocks et ventes sont rapprochés",
+          "titre": "Les écarts sont visibles avant la clôture",
+          "moment": "Chaque nuit, la journée doit tomber juste.",
+          "ia": "Rapproche les stocks et les ventes plat par plat, et signale les écarts.",
+          "equipe": "Contrôle les écarts et clôture.",
+          "res": "Une note juste au départ, des chiffres du jour sur demande."
+        }
+      ]
+    },
+    "vues": {
+      "surtitre": "L’orchestration de l’expérience client",
+      "titre": "Sojori relie chaque moment du parcours client.",
+      "texte": "La salle IA, le calendrier, les messages, la caisse et WhatsApp travaillent comme un seul moteur. Chambres, restaurant, services et équipes partagent le même dossier client, en temps réel.",
+      "groupe": "Les vues de Sojori",
+      "precedente": "Vue précédente",
+      "suivante": "Vue suivante",
+      "dansLeParcours": "Dans le parcours client :",
+      "illustrative": "Vue illustrative, avec des noms et des données d’exemple.",
+      "liste": [
+        {
+          "id": "salle",
+          "tab": "La salle IA",
+          "titre": "La salle : vos 14 agents, un interrupteur chacun",
+          "texte": "Chaque agent travaille dans son métier. Vous réglez son autonomie d’un geste : en auto, il agit et vous voyez tout ; en manuel, il prépare et vous validez.",
+          "ou": "chaque demande trouve le bon agent, puis la bonne équipe."
+        },
+        {
+          "id": "calendrier",
+          "tab": "Calendrier",
+          "titre": "Le calendrier : tout l’hôtel d’un regard",
+          "texte": "Suites, villas et chambres par type, avec les réservations de tous les canaux. Les plateformes restent synchronisées, sans double saisie.",
+          "ou": "de la réservation à la note de départ."
+        },
+        {
+          "id": "messages",
+          "tab": "Messages",
+          "titre": "Tous les messages, y compris ceux qu’il ne faut pas manquer",
+          "texte": "Booking, Expedia, WhatsApp et e-mail arrivent au même endroit. L’IA répond aux voyageurs et signale un e-mail critique avant qu’il ne coûte cher.",
+          "ou": "aucune relance ni échéance oubliée."
+        },
+        {
+          "id": "caisse",
+          "tab": "Caisse",
+          "titre": "La caisse du restaurant et du bar",
+          "cap": "Capture réelle de la caisse Sojori.",
+          "texte": "Les commandes partent en cuisine dès la prise. L’addition se reporte sur la chambre en un geste.",
+          "ou": "le dîner rejoint la note du séjour."
+        },
+        {
+          "id": "whatsapp",
+          "tab": "WhatsApp",
+          "titre": "WhatsApp : ce que la conversation fait pour l’hôtel",
+          "texte": "Enregistrement, conciergerie, paiements, tâches des équipes : tout passe par le numéro de l’hôtel et rejoint le PMS. Vous mesurez ce que la conversation rapporte.",
+          "ou": "avant, pendant et après le séjour."
+        },
+        {
+          "id": "equipes",
+          "tab": "Équipes",
+          "titre": "Chaque tâche arrive au bon service",
+          "texte": "Une demande client devient une tâche pour les étages, la maintenance ou le restaurant. La réception voit ce qui est fait.",
+          "ou": "la chambre est prête avant l’arrivée."
+        }
+      ],
+      "ecrans": {
+        "salle": {
+          "titre": "La salle",
+          "info": "14 agents · 8 en auto · 6 en manuel",
+          "familles": {
+            "clients": "Clients",
+            "sejour": "Séjour",
+            "commercial": "Commercial",
+            "revenu": "Revenu et pilotage",
+            "config": "Configuration"
+          },
+          "auto": "Auto",
+          "manuel": "Manuel",
+          "agents": [
+            {
+              "f": "clients",
+              "nom": "Réceptionniste",
+              "fait": "Répond à un voyageur",
+              "auto": true
+            },
+            {
+              "f": "clients",
+              "nom": "Réservations",
+              "fait": "Confirme une réservation",
+              "auto": true
+            },
+            {
+              "f": "clients",
+              "nom": "Site web",
+              "fait": "Publie les disponibilités",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Coordinateur",
+              "fait": "Suit 27 séjours",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Gouvernante",
+              "fait": "Replanifie les étages",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Restaurant",
+              "fait": "Rapproche stocks et ventes",
+              "auto": true
+            },
+            {
+              "f": "sejour",
+              "nom": "Courrier",
+              "fait": "Lit les e-mails reçus",
+              "auto": true
+            },
+            {
+              "f": "commercial",
+              "nom": "Prospection",
+              "fait": "Prépare 4 contacts",
+              "auto": false
+            },
+            {
+              "f": "commercial",
+              "nom": "Ventes",
+              "fait": "Devis séminaire prêt",
+              "auto": false
+            },
+            {
+              "f": "commercial",
+              "nom": "Marketing",
+              "fait": "Offre à valider",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Tarification",
+              "fait": "Prix de demain proposés",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Comptabilité",
+              "fait": "Reversements préparés",
+              "auto": false
+            },
+            {
+              "f": "revenu",
+              "nom": "Reporting",
+              "fait": "Chiffres du jour prêts",
+              "auto": true
+            },
+            {
+              "f": "config",
+              "nom": "Studio",
+              "fait": "Réglages de l’hôtel",
+              "auto": false
+            }
+          ],
+          "vous": {
+            "nom": "Vous",
+            "fait": "6 actions préparées attendent votre accord",
+            "action": "Valider"
+          }
+        },
+        "calendrier": {
+          "titre": "Calendrier",
+          "info": "Décembre · 7 hébergements · 3 types",
+          "canaux": {
+            "d": "Réservation directe",
+            "b": "Booking",
+            "e": "Expedia",
+            "w": "WhatsApp"
+          },
+          "jours": [
+            "J",
+            "V",
+            "S",
+            "D",
+            "L",
+            "M",
+            "M",
+            "J",
+            "V",
+            "S",
+            "D",
+            "L",
+            "M",
+            "M"
+          ],
+          "groupes": [
+            {
+              "nom": "Suites Océan",
+              "chambres": [
+                {
+                  "nom": "Suite Atlantique",
+                  "resas": [
+                    {
+                      "k": "d",
+                      "de": 2,
+                      "a": 6,
+                      "qui": "Famille Laurent"
+                    },
+                    {
+                      "k": "b",
+                      "de": 8,
+                      "a": 13,
+                      "qui": "M. et Mme Berrada"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Suite Mogador",
+                  "resas": [
+                    {
+                      "k": "w",
+                      "de": 3,
+                      "a": 9,
+                      "qui": "S. Keller"
+                    },
+                    {
+                      "k": "d",
+                      "de": 11,
+                      "a": 16,
+                      "qui": "A. Rossi"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nom": "Villas privées",
+              "chambres": [
+                {
+                  "nom": "Villa Jasmin",
+                  "resas": [
+                    {
+                      "k": "b",
+                      "de": 2,
+                      "a": 8,
+                      "qui": "Famille Okafor"
+                    },
+                    {
+                      "k": "d",
+                      "de": 10,
+                      "a": 16,
+                      "qui": "Mariage El Fassi"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Villa des Oliviers",
+                  "resas": [
+                    {
+                      "k": "e",
+                      "de": 5,
+                      "a": 12,
+                      "qui": "J. Whitmore"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nom": "Chambres Jardin",
+              "chambres": [
+                {
+                  "nom": "Bougainvillier",
+                  "resas": [
+                    {
+                      "k": "b",
+                      "de": 2,
+                      "a": 4,
+                      "qui": "L. Moreau"
+                    },
+                    {
+                      "k": "d",
+                      "de": 5,
+                      "a": 10,
+                      "qui": "C. Tazi"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Palmeraie",
+                  "resas": [
+                    {
+                      "k": "w",
+                      "de": 7,
+                      "a": 14,
+                      "qui": "Séminaire Atlas"
+                    }
+                  ]
+                },
+                {
+                  "nom": "Patio Andalou",
+                  "resas": [
+                    {
+                      "k": "d",
+                      "de": 3,
+                      "a": 7,
+                      "qui": "N. Haddad"
+                    },
+                    {
+                      "k": "b",
+                      "de": 9,
+                      "a": 13,
+                      "qui": "P. Lindqvist"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "messages": {
+          "titre": "Messages",
+          "info": "Booking · Expedia · WhatsApp · E-mail",
+          "fils": [
+            {
+              "k": "e",
+              "canal": "E-mail",
+              "qui": "Booking.com · Finance",
+              "texte": "Paiement en attente : votre compte risque d’être suspendu"
+            },
+            {
+              "k": "b",
+              "canal": "Booking",
+              "qui": "Famille Okafor",
+              "texte": "Peut-on avoir un lit bébé dans la villa ?"
+            },
+            {
+              "k": "d",
+              "canal": "WhatsApp",
+              "qui": "M. et Mme Berrada",
+              "texte": "Nous arriverons vers 22 h, pourra-t-on dîner ?"
+            },
+            {
+              "k": "e",
+              "canal": "Expedia",
+              "qui": "J. Whitmore",
+              "texte": "Is airport pickup available on the 6th?"
+            },
+            {
+              "k": "d",
+              "canal": "WhatsApp",
+              "qui": "S. Keller",
+              "texte": "Merci pour la table, c’était parfait"
+            }
+          ],
+          "detail": {
+            "etiquette": "E-mail reçu · exemple",
+            "objet": "Paiement en attente : votre compte risque d’être suspendu",
+            "texte": "Une facture de commission reste impayée. Sans règlement avant l’échéance, vos annonces peuvent être désactivées.",
+            "iaTag": "IA Courrier · alerte",
+            "ia": "Échéance dans 48 h. La facture est retrouvée et le règlement est préparé.",
+            "iaSuite": "À valider par la direction →",
+            "equipeTag": "Équipe",
+            "equipe": "La direction valide. La réception est prévenue que les annonces restent en ligne."
+          }
+        },
+        "caisse": {
+          "alt": "Écran de règlement de la caisse Sojori, avec l’option Chambre parmi les moyens de paiement"
+        },
+        "whatsapp": {
+          "titre": "WhatsApp de l’hôtel",
+          "info": "Aujourd’hui · données d’exemple",
+          "liste": "Ce qui passe par WhatsApp",
+          "items": [
+            "Enregistrement en ligne",
+            "Demandes de conciergerie",
+            "Transferts réservés et payés",
+            "Tâches envoyées aux équipes",
+            "Réservations directes"
+          ]
+        },
+        "equipes": {
+          "titre": "Équipes",
+          "info": "Tâches du jour",
+          "taches": [
+            {
+              "ou": "Suite 02",
+              "quoi": "Lit bébé à installer avant 15 h",
+              "etat": "fait",
+              "label": "Fait · photo reçue"
+            },
+            {
+              "ou": "Chambre 11",
+              "quoi": "Départ, ménage complet",
+              "etat": "cours",
+              "label": "En cours"
+            },
+            {
+              "ou": "Chambre 14",
+              "quoi": "Arrivée tardive, 22 h",
+              "etat": "attente",
+              "label": "À préparer"
+            },
+            {
+              "ou": "Villa",
+              "quoi": "Climatisation à vérifier",
+              "etat": "attente",
+              "label": "Maintenance"
+            },
+            {
+              "ou": "Terrasse",
+              "quoi": "Table gardée à 22 h 15",
+              "etat": "fait",
+              "label": "Confirmé"
+            }
+          ]
+        }
+      }
+    },
+    "relie": {
+      "surtitre": "Une plateforme, pas une pile d’outils",
+      "titre": "Ce qui change quand tout est relié.",
+      "trio": [
+        {
+          "titre": "Une seule mémoire du client",
+          "texte": "Le numéro WhatsApp du client devient son identité. Le PMS, la caisse et les messages parlent du même séjour : personne ne redemande ce que l’hôtel sait déjà."
+        },
+        {
+          "titre": "Une IA dans chaque métier",
+          "texte": "Réception, réservations, étages, restaurant, marketing, commercial, finance : un agent par rôle, relié aux données de l’hôtel et aux autres agents."
+        },
+        {
+          "titre": "Vous fixez le niveau d’autonomie",
+          "texte": "Agent par agent, vous choisissez : l’IA agit seule et vous voyez tout, ou elle prépare et votre équipe valide d’un geste."
+        }
+      ],
+      "agentsAria": "Les agents IA",
+      "agents": [
+        "Réceptionniste",
+        "Réservations",
+        "Coordinateur de séjour",
+        "Étages",
+        "Tarifs",
+        "Marketing",
+        "Commercial",
+        "Comptabilité",
+        "Reporting",
+        "Restaurant",
+        "Courrier",
+        "Configuration"
+      ],
+      "modes": [
+        {
+          "tag": "equipe",
+          "label": "Mode approbation",
+          "titre": "L’IA prépare, votre équipe valide",
+          "texte": "Le travail arrive prêt. Un collaborateur corrige, approuve d’un geste ou reprend la conversation."
+        },
+        {
+          "tag": "ia",
+          "label": "Mode automatique",
+          "titre": "L’IA agit, vous voyez tout",
+          "texte": "Pour les demandes simples et répétitives. Chaque action reste visible et vos équipes peuvent intervenir."
+        }
+      ]
+    },
+    "pourQui": {
+      "surtitre": "À qui s’adresse Sojori",
+      "titre": "Pensé pour les maisons où l’accueil est un métier.",
+      "voir": "Voir la page dédiée",
+      "items": [
+        {
+          "id": "palaces",
+          "titre": "Palaces et hôtels haut de gamme",
+          "texte": "Conciergerie, restaurants, spa : chaque service garde sa signature, et le client sent une seule maison."
+        },
+        {
+          "id": "resorts",
+          "titre": "Resorts",
+          "texte": "Piscine, spa, restaurant, événements : plusieurs lieux, un seul dossier client et des équipes coordonnées."
+        },
+        {
+          "id": "riads",
+          "titre": "Riads premium",
+          "texte": "Une petite équipe, une présence de chaque instant : l’IA tient les messages, la maison garde son âme."
+        },
+        {
+          "id": "autres",
+          "titre": "Autres établissements",
+          "texte": "Hôtels indépendants, maisons d’hôtes, locations premium : votre entrée est ici."
+        }
+      ]
+    },
+    "commencer": {
+      "surtitre": "Sans tout changer d’un coup",
+      "titre": "Deux façons de commencer.",
+      "items": [
+        {
+          "titre": "Vous gardez votre PMS",
+          "texte": "Nous démarrons par un agent sur votre système actuel, par exemple la relation client avant et pendant le séjour. Vous mesurez le gain, puis vous élargissez. Nous vérifions d’abord la compatibilité de votre PMS."
+        },
+        {
+          "titre": "Vous adoptez la suite Sojori",
+          "texte": "PMS, réservations directes, caisse restaurant, stocks et agents IA dans un même cœur, pour une ouverture ou un changement de logiciel."
+        }
+      ]
+    },
+    "clients": {
+      "surtitre": "Ils reçoivent avec Sojori",
+      "titre": "Ce qu’en disent nos clients.",
+      "citation": "« L’intelligence artificielle est entrée dans tous les services de notre resort. Elle soutient nos équipes au quotidien, améliore l’expérience de nos clients et fait progresser nos revenus. »",
+      "auteur": "Ali",
+      "role": "Hotel Director",
+      "lieu": "Nommos Beach Resort, Marrakech",
+      "logoAlt": "Logo Nommos Beach Resort & Pool Club Restaurant",
+      "nom": "Nommos Beach Resort",
+      "texte": "Resort à Marrakech. Déploiement de Sojori en cours depuis décembre 2026."
+    },
+    "final": {
+      "titre": "Voyez Sojori orchestrer un séjour de votre maison.",
+      "texte": "Nous déroulons un séjour complet avec vos services et vos règles : de la première demande à la note de départ."
+    }
+  }
+}
