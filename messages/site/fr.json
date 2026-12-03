@@ -1187,5 +1187,83 @@
     "final": {
       "titre": "Voyez Sojori orchestrer un séjour de votre maison."
     }
+  },
+  "salon": {
+    "meta": {
+      "title": "Le salon privé Sojori — Demander une démo privée",
+      "description": "Cinq réponses pour composer votre invitation : une démo privée de Sojori, en tête-à-tête, avec vos services et vos règles."
+    },
+    "surtitre": "Le salon privé Sojori",
+    "aide": "Cinq réponses suffisent. Votre invitation se compose à mesure que vous écrivez.",
+    "continuer": "Continuer",
+    "etapes": [
+      {
+        "k": "nom",
+        "q": "Bienvenue. À qui avons-nous le plaisir ?",
+        "lab": "Votre nom et prénom",
+        "ph": "Nom et prénom",
+        "err": "Indiquez votre nom et votre prénom."
+      },
+      {
+        "k": "maison",
+        "q": "Enchanté, {prenom}. Quelle maison dirigez-vous ?",
+        "lab": "Le nom de votre établissement",
+        "ph": "Nom de l’établissement",
+        "err": "Indiquez le nom de votre établissement."
+      },
+      {
+        "k": "pays",
+        "q": "Dans quel pays se trouve-t-elle ?",
+        "lab": "Le pays de votre établissement",
+        "ph": "",
+        "err": "Choisissez le pays de votre établissement."
+      },
+      {
+        "k": "email",
+        "q": "Où pouvons-nous vous écrire ?",
+        "lab": "Votre adresse e-mail",
+        "ph": "nom@votre-maison.com",
+        "err": "Cette adresse e-mail semble incomplète."
+      },
+      {
+        "k": "tel",
+        "q": "Et à quel numéro vous joindre ?",
+        "lab": "Votre numéro de téléphone",
+        "ph": "6 12 34 56 78",
+        "err": "Indiquez un numéro de téléphone valide."
+      }
+    ],
+    "indicatif": "Indicatif",
+    "paysTextes": {
+      "search": "Rechercher un pays ou un indicatif",
+      "none": "Aucun pays trouvé",
+      "close": "Fermer"
+    },
+    "pret": "Votre invitation est prête, {prenom}.",
+    "accord": "J’accepte de recevoir des messages de Sojori (e-mail, WhatsApp, SMS) au sujet de ma demande.",
+    "accordErr": "Cochez l’accord pour envoyer votre demande.",
+    "envoyer": "Envoyer ma demande",
+    "envoi": "Envoi…",
+    "modifier": "Modifier mes réponses",
+    "mention": "Vos coordonnées servent uniquement à organiser votre démo privée.",
+    "erreur": "L’envoi n’a pas abouti. Réessayez dans un instant, ou écrivez-nous à commercial@sojori.com.",
+    "merci": "Merci, {prenom}. Votre demande est envoyée.",
+    "suite": "Un conseiller vous écrit très vite pour fixer votre démo privée.",
+    "offre": "Composer mon offre dès maintenant",
+    "carte": {
+      "k": "Invitation · Démo privée",
+      "pour": "Réservée à",
+      "nom": "Votre nom",
+      "maison": "Votre établissement",
+      "programme": "Au programme, pour votre maison",
+      "points": [
+        "Une arrivée attendue",
+        "Un dîner qui rejoint la note",
+        "Un départ sans correction"
+      ],
+      "email": "votre e-mail",
+      "tel": "votre téléphone",
+      "signe": "Trente minutes, en tête-à-tête, avec vos règles de service."
+    }
   }
 }
