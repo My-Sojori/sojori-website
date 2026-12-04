@@ -1,5 +1,7 @@
 "use client";
 
+import { enTest } from './demoTest';
+
 /**
  * Événements custom envoyés à GA4 (gtag) et Meta Pixel (fbq) en parallèle — les deux
  * scripts sont déjà chargés globalement dans app/[locale]/layout.tsx. Pas de no-op silencieux
@@ -83,4 +85,15 @@ export function installDemoCtaClickTracking() {
     },
     { capture: true },
   );
+}
+
+/** Film d'accueil et salon privé : où les visiteurs vont et où ils s'arrêtent. Jamais de nom, d'adresse ni de texte saisi. */
+export function trackFilm(action: 'lecture' | 'progression' | 'fin' | 'son', valeur?: string | number) {
+  gtagEvent(`film_${action}`, valeur === undefined ? undefined : { valeur });
+}
+
+export function trackSalon(action: 'etape' | 'question' | 'fin', etape?: string, reponse?: string) {
+  // Le mode test des aperçus ne compte pas.
+  if (enTest()) return;
+  gtagEvent(`salon_${action}`, { etape, reponse });
 }

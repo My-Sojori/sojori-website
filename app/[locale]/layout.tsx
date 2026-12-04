@@ -1,3 +1,5 @@
+import { Consentement } from '@/components/Consentement';
+import { SCRIPT_MESURE } from '@/lib/mesure';
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, IBM_Plex_Sans_Arabic } from "next/font/google";
 import { NextIntlClientProvider } from 'next-intl';
@@ -278,24 +280,15 @@ export default async function LocaleLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
-        {/* Scripts de mesure (Meta, Google) : chargés quand la page est chargée et le navigateur au repos (au plus 3 s après),
-            ou TOUT DE SUITE dès que le visiteur agit (défilement, toucher, clic, touche). Ils ne se disputent plus le
-            processeur avec l'hydratation sur téléphone. Les appels `fbq` et `gtag` faits avant sont mis en file. */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d){var done=false,evs=['scroll','touchstart','pointerdown','keydown'];var add=function(u){var s=d.createElement('script');s.src=u;s.async=true;(d.head||d.documentElement).appendChild(s)};var go=function(){if(done)return;done=true;evs.forEach(function(e){w.removeEventListener(e,go,true)});add('https://connect.facebook.net/en_US/fbevents.js');add('https://www.googletagmanager.com/gtag/js?id=G-KCVTT735EZ')};evs.forEach(function(e){w.addEventListener(e,go,{capture:true,passive:true})});var idle=function(){(w.requestIdleCallback||function(c){setTimeout(c,300)})(go,{timeout:3000})};d.readyState==='complete'?idle():w.addEventListener('load',idle);!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(w,d);w.fbq('init','1039671441788657');w.fbq('track','PageView');w.dataLayer=w.dataLayer||[];w.gtag=function(){w.dataLayer.push(arguments)};w.gtag('js',new Date());w.gtag('config','G-KCVTT735EZ')})(window,document);`,
-          }}
-        />
-        <noscript>
-          <img height="1" width="1" style={{ display: 'none' }} alt=""
-            src="https://www.facebook.com/tr?id=1039671441788657&ev=PageView&noscript=1" />
-        </noscript>
+        {/* Mesure (Google, Meta) : seulement après accord du visiteur, voir lib/mesure.ts. */}
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_MESURE }} />
       </head>
       {/* Aurora Soft — light theme. NE PAS mettre bg-bg-0 ni text-white ici. */}
       <body className="antialiased">
         <NextIntlClientProvider messages={messagesClient(messages)}>
           <AnalyticsBootstrap />
           {children}
+          <Consentement />
         </NextIntlClientProvider>
       </body>
     </html>

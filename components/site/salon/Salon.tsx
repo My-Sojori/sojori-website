@@ -8,7 +8,7 @@ import { EMAIL, champsIdentite, paysInitial } from '@/lib/refonte/identiteDemand
 import { dialDeIso, formaterNumero } from '@/lib/refonte/pays';
 import { normalizeDemoBackendResponse, demoResponseErrorMessage } from '@/lib/demoApiResponse';
 import { enTetesDemande } from '@/lib/demoTest';
-import { trackDemoLead } from '@/lib/analytics';
+import { trackDemoLead, trackSalon } from '@/lib/analytics';
 import { garderDemande } from '@/lib/refonte/demandeEnCours';
 import { useHydrate } from '@/lib/useHydrate';
 
@@ -85,6 +85,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
     e.preventDefault();
     if (!valide[etape.k](r)) { setErreur(etape.err); champ.current?.focus(); return; }
     setErreur('');
+    trackSalon('etape', etape.k);
     if (i < textes.etapes.length - 1) setI(i + 1);
     else setFini(true);
   };

@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
+import { trackFilm } from '@/lib/analytics';
 
 /**
  * Premier écran : on arrive sur la photo ; le film ne démarre que si le visiteur le demande, par le bouton posé sur la
@@ -14,6 +15,13 @@ export function VideoAccueil({ film, aria, legende, lire, arreter, couperSon, ac
   const [enLecture, setEnLecture] = useState(false);
   const [indisponible, setIndisponible] = useState(false);
   const [son, setSon] = useState(true);
+  /** Jalons déjà comptés pour la lecture en cours (0 = lancement). */
+  const jalons = useRef(new Set<number>());
+  const compter = (jalon: number) => {
+    if (jalons.current.has(jalon)) return;
+    jalons.current.add(jalon);
+    if (jalon === 0) trackFilm('lecture'); else trackFilm('progression', jalon);
+  };
 
   const lecture = () => {
     const v = ref.current;
@@ -33,12 +41,14 @@ export function VideoAccueil({ film, aria, legende, lire, arreter, couperSon, ac
     const v = ref.current;
     if (v) v.muted = son;
     setSon(!son);
+    trackFilm('son', son ? 'coupe' : 'remis');
   };
   const arret = () => {
     const v = ref.current;
     if (!v) return;
     v.pause();
     v.load();
+    jalons.current.clear();
     setEnLecture(false);
   };
 
@@ -51,9 +61,13 @@ export function VideoAccueil({ film, aria, legende, lire, arreter, couperSon, ac
           preload="none"
           poster="/site/accueil-concierge.jpg"
           aria-label={aria}
-          onPlaying={() => setEnLecture(true)}
+          onPlaying={() => { setEnLecture(true); compter(0); }}
+          onTimeUpdate={(e) => {
+            const { currentTime, duration } = e.currentTarget;
+            for (const j of [25, 50, 75]) if (duration && currentTime / duration >= j / 100) compter(j);
+          }}
           onPause={() => setEnLecture(false)}
-          onEnded={arret}
+          onEnded={() => { trackFilm('fin'); arret(); }}
           onError={() => setIndisponible(true)}
         >
           <source src={film} type="video/mp4" />
