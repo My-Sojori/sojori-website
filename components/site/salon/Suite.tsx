@@ -10,7 +10,7 @@ export type TextesSuite = {
   type: { q: string; aide: string; choix: Choix[] };
   problemes: { q: string; aide: string; champs: string[]; ph: string };
   raison: { q: string; choix: Choix[] };
-  fin: { q: string; texte: string };
+  fin: { surtitre: string; q: string; texte: string };
 };
 
 /** Ce que lit le commercial dans le CRM : toujours en français, quelle que soit la langue du visiteur. */
@@ -31,7 +31,7 @@ const RAISONS: Record<string, string> = {
 };
 
 /** Ce que la carte d'invitation affiche, dans la langue du visiteur. */
-export type Apercu = { type: string; problemes: string[]; raison: string };
+export type Apercu = { type: string; problemes: string[]; raison: string; termine: boolean };
 
 type Reponses = { type: string; typeAutre: string; problemes: string[]; raison: string; raisonAutre: string };
 
@@ -55,9 +55,9 @@ export function corpsSuite(r: Reponses) {
  * Après l'envoi : trois questions simples (type d'établissement, trois problèmes en saisie libre, pourquoi maintenant).
  * La demande existe déjà : chaque question peut être passée, et rien n'est perdu si le visiteur s'arrête.
  */
-type Props = { textes: TextesSuite; id: string; jeton: string; merci: string; suite: string; onApercu: (a: Apercu) => void };
+type Props = { textes: TextesSuite; id: string; jeton: string; merci: string; onApercu: (a: Apercu) => void };
 
-export function Suite({ textes, id, jeton, merci, suite, onApercu }: Props) {
+export function Suite({ textes, id, jeton, merci, onApercu }: Props) {
   const [etape, setEtape] = useState(0);
   const [r, setR] = useState<Reponses>({ type: '', typeAutre: '', problemes: ['', '', ''], raison: '', raisonAutre: '' });
   const [envoi, setEnvoi] = useState(false);
@@ -71,8 +71,9 @@ export function Suite({ textes, id, jeton, merci, suite, onApercu }: Props) {
       type: libelle(textes.type.choix, r.type, r.typeAutre),
       problemes: r.problemes.map((x) => x.trim()),
       raison: libelle(textes.raison.choix, r.raison, r.raisonAutre),
+      termine: etape === 3,
     });
-  }, [r, textes, onApercu]);
+  }, [r, etape, textes, onApercu]);
 
   const envoyer = async (reponses: Reponses) => {
     const corps = corpsSuite(reponses);
@@ -126,37 +127,51 @@ export function Suite({ textes, id, jeton, merci, suite, onApercu }: Props) {
 
   const question = etape === 0 ? textes.type.q : etape === 1 ? textes.problemes.q : etape === 2 ? textes.raison.q : textes.fin.q;
 
+  if (etape === 3) {
+    return (
+      <div className="fin">
+        <div className="coche" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="104" height="104">
+            <circle className="coche__fond" cx="50" cy="50" r="40" />
+            <circle className="coche__tour" cx="50" cy="50" r="46" />
+            <path className="coche__trait" d="M31 52l13 13 26-28" />
+          </svg>
+          {Array.from({ length: 10 }, (_, k) => <i key={k} style={{ ['--a' as string]: `${k * 36}deg` }} />)}
+        </div>
+        <p className="eyebrow">{textes.fin.surtitre}</p>
+        <h1 ref={titre} tabIndex={-1} className="pop">{question}</h1>
+        <p className="lead" role="status">{textes.fin.texte}</p>
+      </div>
+    );
+  }
+
   return (
     <>
-      <p className="eyebrow">{etape < 3 ? textes.surtitre : merci}</p>
+      <p className="eyebrow">{textes.surtitre}</p>
       <h1 ref={titre} tabIndex={-1} key={question} className="pop">{question}</h1>
       {etape === 0 ? <p className="lead">{merci} {textes.type.aide}</p> : null}
       {etape === 1 ? <p className="lead">{textes.problemes.aide}</p> : null}
 
-      {etape < 3 ? (
-        <form onSubmit={suivant} noValidate>
-          {etape === 0 ? choix('type', textes.type.choix, textes.type.q) : null}
-          {etape === 1 ? (
-            <div className="trois">
-              {textes.problemes.champs.map((lab, k) => (
-                <label key={lab}>
-                  <span>{lab}</span>
-                  <input className="libre" type="text" maxLength={300} placeholder={k === 0 ? textes.problemes.ph : ''} value={r.problemes[k]}
-                    onChange={(e) => { const v = e.target.value; setR((x) => ({ ...x, problemes: x.problemes.map((p, j) => (j === k ? v : p)) })); }} />
-                </label>
-              ))}
-            </div>
-          ) : null}
-          {etape === 2 ? choix('raison', textes.raison.choix, textes.raison.q) : null}
-          <div className="row row--suite">
-            <button className="btn" type="submit" disabled={envoi}>{envoi ? textes.envoi : etape < 2 ? textes.continuer : textes.terminer}</button>
-            <button className="btn btn--ligne" type="button" onClick={passer} disabled={envoi}>{textes.passer}</button>
+      <form onSubmit={suivant} noValidate>
+        {etape === 0 ? choix('type', textes.type.choix, textes.type.q) : null}
+        {etape === 1 ? (
+          <div className="trois">
+            {textes.problemes.champs.map((lab, k) => (
+              <label key={lab}>
+                <span>{lab}</span>
+                <input className="libre" type="text" maxLength={300} placeholder={k === 0 ? textes.problemes.ph : ''} value={r.problemes[k]}
+                  onChange={(e) => { const v = e.target.value; setR((x) => ({ ...x, problemes: x.problemes.map((p, j) => (j === k ? v : p)) })); }} />
+              </label>
+            ))}
           </div>
-          <p className="err" role="alert">{erreur}</p>
-        </form>
-      ) : (
-        <div className="done"><p className="lead">{textes.fin.texte} {suite}</p></div>
-      )}
+        ) : null}
+        {etape === 2 ? choix('raison', textes.raison.choix, textes.raison.q) : null}
+        <div className="row row--suite">
+          <button className="btn" type="submit" disabled={envoi}>{envoi ? textes.envoi : etape < 2 ? textes.continuer : textes.terminer}</button>
+          <button className="btn btn--ligne" type="button" onClick={passer} disabled={envoi}>{textes.passer}</button>
+        </div>
+        <p className="err" role="alert">{erreur}</p>
+      </form>
 
       <div className="dots" aria-hidden="true">{[0, 1, 2].map((k) => <i key={k} className={k <= etape ? 'on' : undefined} />)}</div>
     </>

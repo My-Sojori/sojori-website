@@ -25,7 +25,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     paysTextes: t.raw('paysTextes') as TextesSalon['paysTextes'],
     pret: t.raw('pret') as string, accord: t('accord'), accordErr: t('accordErr'), envoyer: t('envoyer'), envoi: t('envoi'),
     modifier: t('modifier'), mention: t('mention'), erreur: t('erreur'),
-    merci: t.raw('merci') as string, suite: t('suite'), suivi: t.raw('suivi') as TextesSalon['suivi'],
+    merci: t.raw('merci') as string, suivi: t.raw('suivi') as TextesSalon['suivi'],
     carte: t.raw('carte') as TextesSalon['carte'],
   };
   return (
