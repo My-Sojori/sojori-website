@@ -3,22 +3,36 @@
 import { useRef, useState } from 'react';
 
 /**
- * Premier écran : on arrive sur la photo ; le film (sans son) ne démarre que si le visiteur le demande, par le bouton
- * posé sur la photo ou celui du dessous. À la fin ou à l'arrêt, la photo revient (`load()` réaffiche l'affiche).
- * `muted` est posé sur l'élément avant `play()` (React ne rend pas l'attribut `muted` dans le HTML).
+ * Premier écran : on arrive sur la photo ; le film ne démarre que si le visiteur le demande, par le bouton posé sur la
+ * photo ou celui du dessous. Il démarre avec sa musique, qu'un bouton coupe ou remet. Si le navigateur refuse la lecture
+ * avec le son, le film démarre sans son. À la fin ou à l'arrêt, la photo revient (`load()` réaffiche l'affiche).
  */
-export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; legende: string; lire: string; arreter: string }) {
+type Textes = { aria: string; legende: string; lire: string; arreter: string; couperSon: string; activerSon: string };
+
+export function VideoAccueil({ aria, legende, lire, arreter, couperSon, activerSon }: Textes) {
   const ref = useRef<HTMLVideoElement>(null);
   const [enLecture, setEnLecture] = useState(false);
   const [indisponible, setIndisponible] = useState(false);
+  const [son, setSon] = useState(true);
 
   const lecture = () => {
     const v = ref.current;
     if (!v) return;
-    v.muted = true;
-    v.defaultMuted = true;
+    v.muted = !son;
     const p = v.play();
-    if (p && typeof p.catch === 'function') p.catch(() => setEnLecture(false));
+    if (p && typeof p.catch === 'function') {
+      p.catch(() => {
+        if (v.muted) return setEnLecture(false);
+        v.muted = true;
+        setSon(false);
+        v.play().catch(() => setEnLecture(false));
+      });
+    }
+  };
+  const basculerSon = () => {
+    const v = ref.current;
+    if (v) v.muted = son;
+    setSon(!son);
   };
   const arret = () => {
     const v = ref.current;
@@ -33,7 +47,6 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
       <div className="hero-photo">
         <video
           ref={ref}
-          muted
           playsInline
           preload="none"
           poster="/site/accueil-concierge.jpg"
@@ -43,7 +56,7 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
           onEnded={arret}
           onError={() => setIndisponible(true)}
         >
-          <source src="/site/film-arrivee-atlass.mp4" type="video/mp4" />
+          <source src="/site/film-arrivee-atlass-v13.mp4" type="video/mp4" />
         </video>
         {enLecture || indisponible ? null : (
           <button type="button" className="vplay" onClick={lecture} aria-label={lire}>
@@ -54,9 +67,14 @@ export function VideoAccueil({ aria, legende, lire, arreter }: { aria: string; l
       <div className="vrow">
         <p className="vcap">{legende}</p>
         {indisponible ? null : (
-          <button type="button" className="vbtn" onClick={() => (enLecture ? arret() : lecture())}>
-            {enLecture ? arreter : lire}
-          </button>
+          <div className="vactions">
+            <button type="button" className="vbtn" onClick={basculerSon}>
+              {son ? couperSon : activerSon}
+            </button>
+            <button type="button" className="vbtn" onClick={() => (enLecture ? arret() : lecture())}>
+              {enLecture ? arreter : lire}
+            </button>
+          </div>
         )}
       </div>
     </div>
