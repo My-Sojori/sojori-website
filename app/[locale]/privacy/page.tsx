@@ -1,5 +1,6 @@
 'use client';
 
+import { BoutonCookies } from '@/components/Consentement';
 import { BackgroundEffects } from '@/components/BackgroundEffects';
 import { PageHeader, PageFooter } from '@/components/SharedComponents';
 import { Link } from '@/i18n/routing';
@@ -105,6 +106,7 @@ export default function PrivacyPage() {
           <div className="legal-contact-box">
             <span>{t('privacy.contact')}</span>
             <span>{t('privacy.dpo')}</span>
+            <BoutonCookies />
           </div>
         </div>
       </main>

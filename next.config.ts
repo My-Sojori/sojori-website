@@ -65,9 +65,20 @@ const nextConfig: NextConfig = {
       { source: `/:locale(es|pt|ar)/:path((?!(?:${GARDEES})(?:/|-|$)).+)`, destination: '/en/:path', permanent: true },
     ]
 
+    // 04/12/2026 : adresses sans langue que Google signale introuvables (Search Console, « Not found ») — l'ancien site
+    // les servait sans préfixe. 301 vers la version française ; /demo compris.
+    const SANS_LANGUE = 'about|agents|analyse-concurrents|channel-manager|check-in-whatsapp|clients|comparatif-pms-maroc|conciergerie-agadir|conciergerie-casablanca|conciergerie-maroc|conciergerie-marrakech|conciergerie-rabat|conciergerie-tanger|demo|dynamic-pricing|etablissements|facture-electronique-maroc|fiche-de-police-maroc|gestion-locative-agadir|gestion-locative-casablanca|gestion-locative-marrakech|gestion-locative-rabat|gestion-locative-tanger|guest-experience|inbox|integrations|mcp|offre|orchestration|owner-portal|plateforme|pms|pms-agadir|pms-casablanca|pms-maroc|pms-marrakech|pms-rabat|pms-tanger|privacy|taxe-de-sejour-maroc|teamflow|terms|whatsapp'
+    const adressesAnciennes = [
+      { source: `/:page(${SANS_LANGUE})`, destination: '/fr/:page', permanent: true },
+      { source: '/privacyPolicy', destination: '/fr/privacy', permanent: true },
+      { source: '/:locale(fr|en)/privacyPolicy', destination: '/:locale/privacy', permanent: true },
+      { source: '/:locale(fr|en)/company', destination: '/:locale/about', permanent: true },
+    ]
+
     return [
       businessRedirect,
       pricingRedirect,
+      ...adressesAnciennes,
       ...languesRetirees,
       ...rentalPaths.map((p) => ({
         source: `/${p}`,

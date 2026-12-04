@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { enTetesDemande } from '@/lib/demoTest';
+import { trackSalon } from '@/lib/analytics';
 import { normalizeDemoBackendResponse } from '@/lib/demoApiResponse';
 
 type Choix = { k: string; t: string };
@@ -65,6 +66,14 @@ export function Suite({ textes, id, jeton, merci, onApercu }: Props) {
   const titre = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => { titre.current?.focus(); }, [etape]);
+  useEffect(() => { if (etape === 3) trackSalon('fin'); }, [etape]);
+
+  /** La clé choisie (type, raison) ou « saisie » / « passee » : jamais le texte écrit. */
+  const noter = (reponses: Reponses) => {
+    const q = (['type', 'problemes', 'raison'] as const)[etape];
+    const valeur = q === 'problemes' ? (reponses.problemes.some((x) => x.trim()) ? 'saisie' : '') : reponses[q];
+    trackSalon('question', q, valeur || 'passee');
+  };
   useEffect(() => {
     const libelle = (liste: Choix[], k: string, autre: string) => (k === 'autre' && autre.trim() ? autre.trim() : liste.find((c) => c.k === k)?.t ?? '');
     onApercu({
@@ -98,12 +107,14 @@ export function Suite({ textes, id, jeton, merci, onApercu }: Props) {
 
   const suivant = (e: React.FormEvent) => {
     e.preventDefault();
+    noter(r);
     if (etape < 2) setEtape(etape + 1);
     else void envoyer(r);
   };
   const passer = () => {
     const vide: Reponses = etape === 0 ? { ...r, type: '', typeAutre: '' } : etape === 1 ? { ...r, problemes: ['', '', ''] } : { ...r, raison: '', raisonAutre: '' };
     setR(vide);
+    noter(vide);
     if (etape < 2) setEtape(etape + 1);
     else void envoyer(vide);
   };

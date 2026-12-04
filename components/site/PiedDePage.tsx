@@ -1,3 +1,4 @@
+import { BoutonCookies } from '@/components/Consentement';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { SojoriMark } from '@/components/Logo';
@@ -66,6 +67,8 @@ export function PiedDePage() {
             <Link href="/terms" prefetch={false}>{t('terms')}</Link>
             {' · '}
             <Link href="/privacy" prefetch={false}>{t('privacy')}</Link>
+            {' · '}
+            <BoutonCookies />
           </span>
         </div>
       </div>
