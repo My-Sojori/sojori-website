@@ -453,6 +453,7 @@ html[dir='rtl'] .sj3 .pager button { transform: scaleX(-1); }
 .sj3 .accord input { flex: none; width: 22px; height: 22px; margin-top: 2px; accent-color: var(--amber); }
 .sj3 .btn:disabled { opacity: .6; cursor: default; }
 .sj3 .choix { border: 0; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 10px; min-width: 0; }
+.sj3 .conv form label.puce { display: inline-flex; margin: 0; }
 .sj3 .puce { position: relative; display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--white); font-weight: 600; cursor: pointer; margin: 0 !important; }
 .sj3 .puce input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; cursor: pointer; }
 .sj3 .puce.on { border-color: var(--ink); background: var(--amber); }
