@@ -1779,7 +1779,6 @@
     "mention": "Your details are only used to arrange your private demo. After the demo, an advisor sends you a proposal tailored to your property.",
     "erreur": "Sending failed. Please try again in a moment, or write to us at commercial@sojori.com.",
     "merci": "Thank you, {prenom}. Your request has been sent.",
-    "suite": "An advisor will write to you very soon to schedule your private demo.",
     "suivi": {
       "surtitre": "To prepare your demo · 3 questions",
       "passer": "Skip",
@@ -1854,8 +1853,9 @@
         ]
       },
       "fin": {
-        "q": "Noted, thank you.",
-        "texte": "We will build the demo around your answers."
+        "surtitre": "All done",
+        "q": "We have received your request.",
+        "texte": "We will contact you as soon as possible."
       }
     },
     "carte": {
@@ -1864,6 +1864,7 @@
       "nom": "Your name",
       "maison": "Your property",
       "priorites": "Your priorities for the demo",
+      "recue": "Request received",
       "maintenant": "Why now:",
       "programme": "During the demo, we show you",
       "points": [

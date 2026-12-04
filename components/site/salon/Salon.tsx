@@ -20,8 +20,8 @@ export type TextesSalon = {
   surtitre: string; aide: string; continuer: string; etapes: Etape[]; indicatif: string;
   paysTextes: { search: string; none: string; close: string };
   pret: string; accord: string; accordErr: string; envoyer: string; envoi: string; modifier: string; mention: string; erreur: string;
-  merci: string; suite: string; suivi: TextesSuite;
-  carte: { k: string; pour: string; nom: string; maison: string; programme: string; priorites: string; maintenant: string; points: { t: string; d: string }[]; email: string; tel: string; signe: string };
+  merci: string; suivi: TextesSuite;
+  carte: { k: string; pour: string; nom: string; maison: string; programme: string; priorites: string; maintenant: string; recue: string; points: { t: string; d: string }[]; email: string; tel: string; signe: string };
 };
 
 type Reponses = { nom: string; maison: string; paysIso: string; dialIso: string; email: string; tel: string };
@@ -64,7 +64,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
   const [tente, setTente] = useState(false);
   const [envoi, setEnvoi] = useState(false);
   const [envoye, setEnvoye] = useState<{ id: string; jeton: string } | null>(null);
-  const [apercu, setApercu] = useState<Apercu>({ type: '', problemes: [], raison: '' });
+  const [apercu, setApercu] = useState<Apercu>({ type: '', problemes: [], raison: '', termine: false });
   const titre = useRef<HTMLHeadingElement>(null);
   const champ = useRef<HTMLInputElement>(null);
   const premier = useRef(true);
@@ -149,7 +149,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
     <section className="salon">
       <div className="wrap sal">
         <div className="conv">
-          {envoye ? <Suite textes={textes.suivi} id={envoye.id} jeton={envoye.jeton} merci={avec(textes.merci)} suite={textes.suite} onApercu={setApercu} /> : (<>
+          {envoye ? <Suite textes={textes.suivi} id={envoye.id} jeton={envoye.jeton} merci={avec(textes.merci)} onApercu={setApercu} /> : (<>
           <p className="eyebrow">{textes.surtitre}</p>
           <h1 ref={titre} tabIndex={-1} key={question} className="pop">{question}</h1>
           {i === 0 && !fini ? <p className="lead">{textes.aide}</p> : null}
@@ -212,6 +212,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
           <div className="flotte">
             <div className={fini ? 'invite sealed' : 'invite'}>
               <div className="seal" aria-hidden="true"><SojoriMark size={46} /></div>
+              {apercu.termine ? <p className="recue">✓ {textes.carte.recue}</p> : null}
               <p className="k">{textes.carte.k}</p>
               <p className="for">{textes.carte.pour}</p>
               <p className={carteNom ? 'name' : 'name ghost'}>{carteNom || textes.carte.nom}</p>

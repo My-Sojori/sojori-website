@@ -1779,7 +1779,6 @@
     "mention": "Vos coordonnées servent uniquement à organiser votre démo privée. Après la démo, un conseiller vous adresse une proposition adaptée à votre établissement.",
     "erreur": "L’envoi n’a pas abouti. Réessayez dans un instant, ou écrivez-nous à commercial@sojori.com.",
     "merci": "Merci, {prenom}. Votre demande est envoyée.",
-    "suite": "Un conseiller vous écrit très vite pour fixer votre démo privée.",
     "suivi": {
       "surtitre": "Pour préparer votre démo · 3 questions",
       "passer": "Passer",
@@ -1854,8 +1853,9 @@
         ]
       },
       "fin": {
-        "q": "C’est noté, merci.",
-        "texte": "Nous préparerons la démo autour de vos réponses."
+        "surtitre": "Terminé",
+        "q": "Nous avons bien reçu votre demande.",
+        "texte": "Nous allons vous contacter dans les plus brefs délais."
       }
     },
     "carte": {
@@ -1864,6 +1864,7 @@
       "nom": "Votre nom",
       "maison": "Votre établissement",
       "priorites": "Vos priorités pour la démo",
+      "recue": "Demande reçue",
       "maintenant": "Pourquoi maintenant :",
       "programme": "Pendant la démo, nous vous montrons",
       "points": [
