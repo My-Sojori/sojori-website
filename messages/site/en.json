@@ -164,10 +164,12 @@
       ],
       "etages": "Open the hotel’s floors",
       "pile": "PMS · Restaurant POS · AI agents, in one software",
-      "videoAria": "Illustrative video: a father gives his arrival details from the hotel menu, then the family is welcomed. When stopped, a photo of a concierge welcoming a couple.",
+      "videoAria": "Illustrative video in French, with music: a booking with a child’s bed request, arrival details given from the hotel menu, a flight delay passed to the driver and the front desk, then the family welcomed and the room ready. When stopped, a photo of a concierge welcoming a couple.",
       "videoLegende": "Illustrative video · Guest experience",
       "lire": "Play the video",
-      "arreter": "Stop the video"
+      "arreter": "Stop the video",
+      "couperSon": "Turn sound off",
+      "activerSon": "Turn sound on"
     },
     "generations": {
       "surtitre": "Next-generation hotel software",
