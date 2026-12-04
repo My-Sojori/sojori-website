@@ -1780,12 +1780,91 @@
     "erreur": "Sending failed. Please try again in a moment, or write to us at commercial@sojori.com.",
     "merci": "Thank you, {prenom}. Your request has been sent.",
     "suite": "An advisor will write to you very soon to schedule your private demo.",
-    "offre": "Build my offer now",
+    "suivi": {
+      "surtitre": "To prepare your demo · 3 questions",
+      "passer": "Skip",
+      "continuer": "Continue",
+      "terminer": "Finish",
+      "envoi": "Sending…",
+      "erreur": "Your answers could not be saved. Please try again; your request itself has been sent.",
+      "precisez": "Please specify",
+      "type": {
+        "q": "What kind of property?",
+        "aide": "Three questions to prepare your demo.",
+        "choix": [
+          {
+            "k": "hotel",
+            "t": "Hotel"
+          },
+          {
+            "k": "resort",
+            "t": "Resort"
+          },
+          {
+            "k": "riad",
+            "t": "Riad"
+          },
+          {
+            "k": "independant",
+            "t": "Independent hotel"
+          },
+          {
+            "k": "conciergerie",
+            "t": "Concierge / property manager"
+          },
+          {
+            "k": "autre",
+            "t": "Other"
+          }
+        ]
+      },
+      "problemes": {
+        "q": "Your three biggest problems?",
+        "aide": "In your own words. One is enough.",
+        "champs": [
+          "Problem 1",
+          "Problem 2",
+          "Problem 3"
+        ],
+        "ph": "For example: guests wait at the front desk"
+      },
+      "raison": {
+        "q": "Why are you looking now?",
+        "choix": [
+          {
+            "k": "ouverture",
+            "t": "An opening"
+          },
+          {
+            "k": "remplacement",
+            "t": "Replacing our current system"
+          },
+          {
+            "k": "agrandissement",
+            "t": "A new property or an extension"
+          },
+          {
+            "k": "experience",
+            "t": "Improving the guest experience"
+          },
+          {
+            "k": "autre",
+            "t": "Another reason"
+          }
+        ]
+      },
+      "fin": {
+        "q": "Noted, thank you.",
+        "texte": "We will build the demo around your answers."
+      }
+    },
     "carte": {
       "k": "Invitation · Private demo",
       "pour": "Reserved for",
       "nom": "Your name",
       "maison": "Your property",
+      "priorites": "Your priorities for the demo",
+      "maintenant": "Why now:",
       "programme": "During the demo, we show you",
       "points": [
         {

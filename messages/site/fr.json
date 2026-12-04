@@ -1780,12 +1780,91 @@
     "erreur": "L’envoi n’a pas abouti. Réessayez dans un instant, ou écrivez-nous à commercial@sojori.com.",
     "merci": "Merci, {prenom}. Votre demande est envoyée.",
     "suite": "Un conseiller vous écrit très vite pour fixer votre démo privée.",
-    "offre": "Composer mon offre dès maintenant",
+    "suivi": {
+      "surtitre": "Pour préparer votre démo · 3 questions",
+      "passer": "Passer",
+      "continuer": "Continuer",
+      "terminer": "Terminer",
+      "envoi": "Envoi…",
+      "erreur": "Vos réponses n’ont pas pu être enregistrées. Réessayez ; votre demande, elle, est bien envoyée.",
+      "precisez": "Précisez",
+      "type": {
+        "q": "Quel type d’établissement ?",
+        "aide": "Trois questions pour préparer votre démo.",
+        "choix": [
+          {
+            "k": "hotel",
+            "t": "Hôtel"
+          },
+          {
+            "k": "resort",
+            "t": "Resort"
+          },
+          {
+            "k": "riad",
+            "t": "Riad"
+          },
+          {
+            "k": "independant",
+            "t": "Hôtel indépendant"
+          },
+          {
+            "k": "conciergerie",
+            "t": "Conciergerie"
+          },
+          {
+            "k": "autre",
+            "t": "Autre"
+          }
+        ]
+      },
+      "problemes": {
+        "q": "Vos trois problèmes les plus importants ?",
+        "aide": "Écrivez-les avec vos mots. Un seul suffit.",
+        "champs": [
+          "Problème 1",
+          "Problème 2",
+          "Problème 3"
+        ],
+        "ph": "Par exemple : les clients attendent à la réception"
+      },
+      "raison": {
+        "q": "Pourquoi chercher maintenant ?",
+        "choix": [
+          {
+            "k": "ouverture",
+            "t": "Une ouverture"
+          },
+          {
+            "k": "remplacement",
+            "t": "Remplacer notre outil actuel"
+          },
+          {
+            "k": "agrandissement",
+            "t": "Un nouvel établissement ou un agrandissement"
+          },
+          {
+            "k": "experience",
+            "t": "Améliorer l’expérience client"
+          },
+          {
+            "k": "autre",
+            "t": "Autre raison"
+          }
+        ]
+      },
+      "fin": {
+        "q": "C’est noté, merci.",
+        "texte": "Nous préparerons la démo autour de vos réponses."
+      }
+    },
     "carte": {
       "k": "Invitation · Démo privée",
       "pour": "Réservée à",
       "nom": "Votre nom",
       "maison": "Votre établissement",
+      "priorites": "Vos priorités pour la démo",
+      "maintenant": "Pourquoi maintenant :",
       "programme": "Pendant la démo, nous vous montrons",
       "points": [
         {

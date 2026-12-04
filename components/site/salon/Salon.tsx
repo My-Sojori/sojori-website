@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Link } from '@/i18n/routing';
+import { Suite, type Apercu, type TextesSuite } from './Suite';
 import { SojoriMark } from '@/components/Logo';
 import { ChampPays } from '@/components/refonte/ChampPays';
 import { EMAIL, champsIdentite, paysInitial } from '@/lib/refonte/identiteDemande';
@@ -20,8 +20,8 @@ export type TextesSalon = {
   surtitre: string; aide: string; continuer: string; etapes: Etape[]; indicatif: string;
   paysTextes: { search: string; none: string; close: string };
   pret: string; accord: string; accordErr: string; envoyer: string; envoi: string; modifier: string; mention: string; erreur: string;
-  merci: string; suite: string; offre: string;
-  carte: { k: string; pour: string; nom: string; maison: string; programme: string; points: { t: string; d: string }[]; email: string; tel: string; signe: string };
+  merci: string; suite: string; suivi: TextesSuite;
+  carte: { k: string; pour: string; nom: string; maison: string; programme: string; priorites: string; maintenant: string; points: { t: string; d: string }[]; email: string; tel: string; signe: string };
 };
 
 type Reponses = { nom: string; maison: string; paysIso: string; dialIso: string; email: string; tel: string };
@@ -34,10 +34,22 @@ const valide: Record<Cle, (r: Reponses) => boolean> = {
   tel: (r) => r.tel.replace(/\D/g, '').length >= 8,
 };
 
+/** La carte suit doucement la souris (écran avec souris seulement, jamais si le visiteur demande moins d'animations). */
+const pencher = (e: React.PointerEvent<HTMLDivElement>) => {
+  if (e.pointerType !== 'mouse' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const z = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--ry', `${(((e.clientX - z.left) / z.width) - .5) * 14}deg`);
+  e.currentTarget.style.setProperty('--rx', `${(.5 - ((e.clientY - z.top) / z.height)) * 10}deg`);
+};
+const redresser = (e: React.PointerEvent<HTMLDivElement>) => {
+  e.currentTarget.style.removeProperty('--ry');
+  e.currentTarget.style.removeProperty('--rx');
+};
+
 /**
  * Le salon privé : la demande de démo en conversation (nom, établissement, pays, e-mail, téléphone), avec le carton d'invitation
  * qui se compose à mesure. L'envoi crée la demande dans le CRM (même circuit que l'ancien /demo : POST /api/v1/demo/request),
- * puis y ajoute le nom de l'établissement (PATCH …/qualify, comme le fait /offre). `?test=1` : mode test, rien ne part au CRM.
+ * puis y ajoute le nom de l'établissement (PATCH …/qualify). Après l'envoi, trois questions simples (`Suite`). `?test=1` : mode test, rien ne part au CRM.
  */
 export function Salon({ textes, locale }: { textes: TextesSalon; locale: string }) {
   const hydrate = useHydrate();
@@ -51,7 +63,8 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
   const [accord, setAccord] = useState(false);
   const [tente, setTente] = useState(false);
   const [envoi, setEnvoi] = useState(false);
-  const [envoye, setEnvoye] = useState(false);
+  const [envoye, setEnvoye] = useState<{ id: string; jeton: string } | null>(null);
+  const [apercu, setApercu] = useState<Apercu>({ type: '', problemes: [], raison: '' });
   const titre = useRef<HTMLHeadingElement>(null);
   const champ = useRef<HTMLInputElement>(null);
   const premier = useRef(true);
@@ -114,7 +127,7 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
       } catch { /* la demande reste enregistrée sans le nom de l'établissement */ }
       garderDemande({ id, jeton, prenom, activiteId: '', typeLibelle: '', segment: '', currentPMS: '', typeAutre: '', dejaDemo: true });
       if (!data.data.test) trackDemoLead(source);
-      setEnvoye(true);
+      setEnvoye({ id, jeton });
     } catch {
       setErreur(textes.erreur);
     } finally {
@@ -129,12 +142,14 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
   const carteEmail = vu('email') && r.email.trim() ? r.email.trim() : '';
   const carteTel = vu('tel') && r.tel.trim() ? `${dialDeIso(r.dialIso)} ${r.tel}` : '';
 
-  const question = envoye ? avec(textes.merci) : fini ? avec(textes.pret) : avec(etape.q);
+  const question = fini ? avec(textes.pret) : avec(etape.q);
+  const priorites = apercu.problemes.map((t, k) => ({ k, t })).filter((x) => x.t);
 
   return (
     <section className="salon">
       <div className="wrap sal">
         <div className="conv">
+          {envoye ? <Suite textes={textes.suivi} id={envoye.id} jeton={envoye.jeton} merci={avec(textes.merci)} suite={textes.suite} onApercu={setApercu} /> : (<>
           <p className="eyebrow">{textes.surtitre}</p>
           <h1 ref={titre} tabIndex={-1} key={question} className="pop">{question}</h1>
           {i === 0 && !fini ? <p className="lead">{textes.aide}</p> : null}
@@ -173,11 +188,6 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
               </div>
               <p className="err" role="alert">{erreur}</p>
             </form>
-          ) : envoye ? (
-            <div className="done">
-              <p className="lead">{textes.suite}</p>
-              <Link className="btn btn--ligne" href="/offre" prefetch={false}>{textes.offre}</Link>
-            </div>
           ) : (
             <div className="done">
               <label className="accord">
@@ -195,24 +205,38 @@ export function Salon({ textes, locale }: { textes: TextesSalon; locale: string 
           <div className="dots" aria-hidden="true">
             {textes.etapes.map((x, k) => <i key={x.k} className={fini || k <= i ? 'on' : undefined} />)}
           </div>
+          </>)}
         </div>
 
-        <div className="scene">
-          <div className={fini ? 'invite sealed' : 'invite'}>
-            <div className="seal" aria-hidden="true"><SojoriMark size={46} /></div>
-            <p className="k">{textes.carte.k}</p>
-            <p className="for">{textes.carte.pour}</p>
-            <p className={carteNom ? 'name' : 'name ghost'}>{carteNom || textes.carte.nom}</p>
-            <p className={carteMaison ? 'house' : 'house ghost'}>{carteMaison || textes.carte.maison}</p>
-            <div className="rule" />
-            <p className="prog-t">{textes.carte.programme}</p>
-            <ol className="prog">{textes.carte.points.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}</ol>
-            <div className="rule" />
-            <p className="contact">
-              <span className={carteEmail ? undefined : 'ghost'}><bdi dir="ltr">{carteEmail || textes.carte.email}</bdi></span>
-              <span className={carteTel ? undefined : 'ghost'}><bdi dir="ltr">{carteTel || textes.carte.tel}</bdi></span>
-            </p>
-            <p className="sign">{textes.carte.signe}</p>
+        <div className="scene" onPointerMove={pencher} onPointerLeave={redresser}>
+          <div className="flotte">
+            <div className={fini ? 'invite sealed' : 'invite'}>
+              <div className="seal" aria-hidden="true"><SojoriMark size={46} /></div>
+              <p className="k">{textes.carte.k}</p>
+              <p className="for">{textes.carte.pour}</p>
+              <p className={carteNom ? 'name' : 'name ghost'}>{carteNom || textes.carte.nom}</p>
+              <p className={carteMaison ? 'house' : 'house ghost'}>{carteMaison || textes.carte.maison}</p>
+              {apercu.type ? <p className="genre">{apercu.type}</p> : null}
+              <div className="rule" />
+              {priorites.length ? (
+                <>
+                  <p className="prog-t">{textes.carte.priorites}</p>
+                  <ol className="prog prog--vos">{priorites.map((x) => <li key={x.k}><b>{x.t}</b></li>)}</ol>
+                </>
+              ) : (
+                <>
+                  <p className="prog-t">{textes.carte.programme}</p>
+                  <ol className="prog">{textes.carte.points.map((x) => <li key={x.t}><b>{x.t}</b><span>{x.d}</span></li>)}</ol>
+                </>
+              )}
+              {apercu.raison ? <p className="quand"><span>{textes.carte.maintenant}</span> {apercu.raison}</p> : null}
+              <div className="rule" />
+              <p className="contact">
+                <span className={carteEmail ? undefined : 'ghost'}><bdi dir="ltr">{carteEmail || textes.carte.email}</bdi></span>
+                <span className={carteTel ? undefined : 'ghost'}><bdi dir="ltr">{carteTel || textes.carte.tel}</bdi></span>
+              </p>
+              <p className="sign">{textes.carte.signe}</p>
+            </div>
           </div>
         </div>
       </div>
