@@ -4,12 +4,12 @@ import { useRef, useState } from 'react';
 
 /**
  * Premier écran : on arrive sur la photo ; le film ne démarre que si le visiteur le demande, par le bouton posé sur la
- * photo ou celui du dessous. Il démarre avec sa musique, qu'un bouton coupe ou remet. Si le navigateur refuse la lecture
+ * photo ou celui du dessous. Chaque langue a son film (`film`). Il démarre avec sa musique, qu'un bouton coupe ou remet. Si le navigateur refuse la lecture
  * avec le son, le film démarre sans son. À la fin ou à l'arrêt, la photo revient (`load()` réaffiche l'affiche).
  */
-type Textes = { aria: string; legende: string; lire: string; arreter: string; couperSon: string; activerSon: string };
+type Textes = { film: string; aria: string; legende: string; lire: string; arreter: string; couperSon: string; activerSon: string };
 
-export function VideoAccueil({ aria, legende, lire, arreter, couperSon, activerSon }: Textes) {
+export function VideoAccueil({ film, aria, legende, lire, arreter, couperSon, activerSon }: Textes) {
   const ref = useRef<HTMLVideoElement>(null);
   const [enLecture, setEnLecture] = useState(false);
   const [indisponible, setIndisponible] = useState(false);
@@ -56,7 +56,7 @@ export function VideoAccueil({ aria, legende, lire, arreter, couperSon, activerS
           onEnded={arret}
           onError={() => setIndisponible(true)}
         >
-          <source src="/site/film-arrivee-atlass-v13.mp4" type="video/mp4" />
+          <source src={film} type="video/mp4" />
         </video>
         {enLecture || indisponible ? null : (
           <button type="button" className="vplay" onClick={lecture} aria-label={lire}>

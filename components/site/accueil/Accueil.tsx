@@ -56,7 +56,7 @@ export async function Accueil() {
           </div>
           <p className="stack">{t('hero.pile')}</p>
         </div>
-        <VideoAccueil aria={t('hero.videoAria')} legende={t('hero.videoLegende')} lire={t('hero.lire')} arreter={t('hero.arreter')} couperSon={t('hero.couperSon')} activerSon={t('hero.activerSon')} />
+        <VideoAccueil film={t('hero.film')} aria={t('hero.videoAria')} legende={t('hero.videoLegende')} lire={t('hero.lire')} arreter={t('hero.arreter')} couperSon={t('hero.couperSon')} activerSon={t('hero.activerSon')} />
       </div>
 
       {/* Preuve tout de suite après la promesse : témoignage Nommos (seul client cité, avec son accord) */}
